@@ -1,0 +1,80 @@
+Iteration Tile 0 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 1 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 2 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 3 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 4 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 5 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 6 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 7 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 8 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 9 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 10 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 11 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 12 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 13 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 14 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 15 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 16 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 17 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 18 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 19 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 20 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 21 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 22 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 23 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 24 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 25 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 26 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 27 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 28 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 29 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 30 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 31 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 32 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 33 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 34 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 35 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 36 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 37 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 38 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 39 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 40 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 41 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 42 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 43 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 44 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 45 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 46 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 47 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 48 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 49 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 50 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 51 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 52 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 53 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 54 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 55 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 56 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 57 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 58 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 59 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 60 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 61 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 62 | PLoss: -4.618 dB | SNR: -38.6696 dB
+Iteration Tile 63 | PLoss: -4.618 dB | SNR: -38.6696 dB
+
+--- Final Result ---
+Best WC Power Loss: -4.618 dB
+Corresponding SNR:  -38.6696 dB
+5	27	35	43	53	58	61	63	
+0	20	28	36	45	51	57	62	
+1	14	21	29	38	46	52	59	
+2	10	15	22	31	39	47	54	
+3	8	11	16	23	30	37	44	
+4	9	13	19	26	34	42	50	
+6	12	18	25	33	40	48	56	
+7	17	24	32	41	49	55	60	
+
+real	0m6.235s
+user	0m6.181s
+sys	0m0.052s

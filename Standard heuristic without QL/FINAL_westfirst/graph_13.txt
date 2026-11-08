@@ -1,0 +1,229 @@
+Graph 13: 30 tasks on a 5x6 mesh (30 cores)
+step 2 done
+OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph13_loss.txt
+OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph13_valid.txt
+OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph13_crosstalk.txt
+step 1 done
+1	2	5	6	8	10	
+0	3	4	7	9	11	
+16	19	22	24	13	12	
+17	20	23	25	14	15	
+18	21	26	27	28	29	
+Mapping Cost (powerloss)= -2.196
+step 1 done
+10	1	2	5	6	8	
+11	0	3	4	7	9	
+12	13	16	19	22	24	
+15	14	17	20	23	25	
+26	27	18	21	28	29	
+Mapping Cost (powerloss)= -2.196
+step 1 done
+10	2	1	5	6	8	
+11	3	0	4	7	9	
+12	13	16	19	22	24	
+15	14	17	20	23	25	
+26	27	18	21	28	29	
+Mapping Cost (powerloss)= -2.196
+step 1 done
+5	6	8	1	2	10	
+4	7	9	0	3	11	
+16	19	22	24	13	12	
+17	20	23	25	14	15	
+18	21	26	27	28	29	
+Mapping Cost (powerloss)= -2.196
+step 1 done
+8	6	5	2	1	10	
+9	7	4	3	0	11	
+16	19	22	24	13	12	
+17	20	23	25	14	15	
+18	21	26	27	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+5	6	8	10	2	1	
+4	7	9	11	3	0	
+16	19	13	12	22	24	
+17	20	14	15	23	25	
+18	21	26	27	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+2	3	8	10	16	17	
+1	9	6	11	13	18	
+0	7	5	12	14	19	
+22	24	4	15	26	20	
+23	25	28	29	27	21	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+16	2	3	8	6	5	
+17	1	19	9	7	4	
+18	0	20	10	22	24	
+26	21	13	11	23	25	
+27	14	15	12	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+5	6	2	3	16	19	
+4	7	1	10	17	18	
+9	8	0	11	13	20	
+22	24	26	12	14	21	
+23	25	27	15	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	10	11	2	3	19	
+5	7	12	1	22	20	
+6	9	13	0	23	21	
+8	14	15	16	24	26	
+28	29	18	17	25	27	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	10	11	13	0	16	
+5	7	12	14	1	17	
+6	9	15	3	2	18	
+8	19	22	24	26	28	
+21	20	23	25	27	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	10	11	13	16	0	
+5	7	12	14	17	1	
+6	9	15	18	3	2	
+8	19	22	24	26	28	
+21	20	23	25	27	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	11	12	15	16	19	
+2	3	13	14	17	20	
+1	8	22	23	18	21	
+0	6	9	24	26	28	
+4	5	7	25	27	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	6	8	10	16	19	
+5	2	13	11	17	20	
+3	1	9	12	18	21	
+7	0	14	15	22	24	
+26	27	28	29	23	25	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	10	11	12	15	16	
+5	7	0	13	14	17	
+6	9	1	3	19	18	
+8	24	2	26	20	28	
+22	23	25	27	21	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+6	8	9	10	11	13	
+5	7	16	0	12	14	
+4	18	17	1	15	19	
+22	24	3	2	26	20	
+23	25	28	29	27	21	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+6	8	9	10	16	17	
+5	7	13	11	0	18	
+4	14	15	12	1	19	
+22	24	26	3	2	20	
+23	25	27	28	29	21	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+8	6	16	13	11	10	
+7	5	17	14	12	0	
+9	4	18	19	15	1	
+22	24	26	20	3	2	
+23	25	27	21	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	13	14	8	6	5	
+11	12	15	9	7	4	
+2	3	16	19	22	24	
+1	26	17	20	23	25	
+0	27	18	21	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+6	8	9	15	12	16	
+5	7	14	13	11	17	
+4	0	19	20	10	18	
+22	1	3	21	24	26	
+23	2	28	29	25	27	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	10	11	13	14	16	
+5	7	12	15	19	17	
+6	9	0	22	20	18	
+8	24	1	23	21	26	
+25	3	2	28	29	27	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+5	6	8	16	18	10	
+4	7	9	17	13	11	
+19	22	24	0	14	12	
+20	23	25	1	3	15	
+21	26	27	2	28	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	4	11	13	16	19	
+7	5	12	14	17	18	
+9	6	15	22	0	20	
+24	8	26	23	1	3	
+25	28	27	29	2	21	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	16	17	19	22	23	
+11	13	18	20	21	24	
+12	14	26	8	25	2	
+15	27	9	6	3	1	
+28	29	7	5	4	0	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	16	17	18	8	6	
+11	13	14	9	7	5	
+12	15	19	22	24	4	
+0	3	20	23	25	26	
+1	2	21	28	29	27	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+4	10	11	12	15	16	
+5	7	9	13	14	17	
+6	8	19	22	24	18	
+3	0	20	23	25	26	
+2	1	21	28	29	27	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	11	12	15	16	19	
+8	9	13	14	17	20	
+6	7	22	23	18	21	
+5	3	0	24	26	28	
+4	2	1	25	27	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+6	8	9	10	16	19	
+5	7	13	11	17	20	
+4	14	15	12	18	21	
+22	24	26	0	3	28	
+23	25	27	1	2	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+6	8	9	10	16	19	
+5	7	13	11	17	20	
+4	14	15	12	18	21	
+22	24	26	3	0	28	
+23	25	27	2	1	29	
+Mapping Cost (powerloss)= -1.751
+step 1 done
+10	11	13	14	16	19	
+8	12	15	22	17	20	
+6	9	24	23	18	21	
+5	7	25	26	3	0	
+4	28	29	27	2	1	
+Mapping Cost (powerloss)= -1.751
+
+
+************** Final mapping ****************
+8	6	5	2	1	10	
+9	7	4	3	0	11	
+16	19	22	24	13	12	
+17	20	23	25	14	15	
+18	21	26	27	28	29	
+Mapping Cost (powerloss)= -1.751
+Mapping Cost (powerloss)= -1.751
+
+real	0m0.145s
+user	0m0.137s
+sys	0m0.008s

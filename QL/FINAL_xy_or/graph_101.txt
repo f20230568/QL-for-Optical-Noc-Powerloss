@@ -1,0 +1,9 @@
+Error: Graph ID 101 is not configured in graph.c mapping table.
+Error: Cannot open powerloss file OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph101_loss.txt
+Error: Cannot open validcomm file OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph101_valid.txt
+Error: Cannot open crosstalk file OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph101_crosstalk.txt
+Weights not found!
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

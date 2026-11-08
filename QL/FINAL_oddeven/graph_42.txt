@@ -1,0 +1,90 @@
+Start Tile 0 | PLoss: -6.804 | SNR: -26.2053
+Start Tile 1 | PLoss: -6.564 | SNR: -26.2525
+Start Tile 2 | PLoss: -6.564 | SNR: -26.4797
+Start Tile 3 | PLoss: -6.804 | SNR: -26.1064
+Start Tile 4 | PLoss: -8.547 | SNR: -27.7775
+Start Tile 5 | PLoss: -6.969 | SNR: -26.4666
+Start Tile 6 | PLoss: -10.759 | SNR: -29.1566
+Start Tile 7 | PLoss: -8.075 | SNR: -28.6066
+Start Tile 8 | PLoss: -9.567 | SNR: -28.8139
+Start Tile 9 | PLoss: -6.564 | SNR: -26.5663
+Start Tile 10 | PLoss: -7.029 | SNR: -26.3253
+Start Tile 11 | PLoss: -6.564 | SNR: -25.7825
+Start Tile 12 | PLoss: -6.804 | SNR: -25.877
+Start Tile 13 | PLoss: -10.013 | SNR: -29.8387
+Start Tile 14 | PLoss: -7.029 | SNR: -26.431
+Start Tile 15 | PLoss: -9.267 | SNR: -28.4102
+Start Tile 16 | PLoss: -6.969 | SNR: -27.0565
+Start Tile 17 | PLoss: -6.718 | SNR: -27.51
+Start Tile 18 | PLoss: -6.804 | SNR: -27.1466
+Start Tile 19 | PLoss: -6.283 | SNR: -26.4339
+Start Tile 20 | PLoss: -6.283 | SNR: -26.2849
+Start Tile 21 | PLoss: -6.804 | SNR: -26.3623
+Start Tile 22 | PLoss: -7.029 | SNR: -26.1743
+Start Tile 23 | PLoss: -9.042 | SNR: -27.8588
+Start Tile 24 | PLoss: -7.715 | SNR: -27.1126
+Start Tile 25 | PLoss: -9.567 | SNR: -29.8615
+Start Tile 26 | PLoss: -10.013 | SNR: -29.0505
+Start Tile 27 | PLoss: -7.775 | SNR: -27.6003
+Start Tile 28 | PLoss: -7.029 | SNR: -27.1409
+Start Tile 29 | PLoss: -7.775 | SNR: -27.6019
+Start Tile 30 | PLoss: -6.058 | SNR: -25.7532
+Start Tile 31 | PLoss: -6.309 | SNR: -26.8903
+Start Tile 32 | PLoss: -5.563 | SNR: -25.4843
+Start Tile 33 | PLoss: -8.461 | SNR: -27.8584
+Start Tile 34 | PLoss: -8.821 | SNR: -27.692
+Start Tile 35 | PLoss: -8.521 | SNR: -28.0672
+Start Tile 36 | PLoss: -7.055 | SNR: -27.2418
+Start Tile 37 | PLoss: -7.775 | SNR: -26.2984
+Start Tile 38 | PLoss: -7.029 | SNR: -26.5279
+Start Tile 39 | PLoss: -5.717 | SNR: -25.7652
+Start Tile 40 | PLoss: -5.717 | SNR: -25.3443
+Start Tile 41 | PLoss: -6.583 | SNR: -26.7138
+Start Tile 42 | PLoss: -8.075 | SNR: -28.7576
+Start Tile 43 | PLoss: -10.313 | SNR: -29.9065
+Start Tile 44 | PLoss: -7.329 | SNR: -26.9707
+Start Tile 45 | PLoss: -7.55 | SNR: -26.7958
+Start Tile 46 | PLoss: -7.55 | SNR: -26.7169
+Start Tile 47 | PLoss: -6.283 | SNR: -26.6986
+Start Tile 48 | PLoss: -8.075 | SNR: -26.6814
+Start Tile 49 | PLoss: -8.547 | SNR: -26.6843
+Start Tile 50 | PLoss: -7.55 | SNR: -27.713
+Start Tile 51 | PLoss: -7.329 | SNR: -27.9736
+Start Tile 52 | PLoss: -9.567 | SNR: -28.6016
+Start Tile 53 | PLoss: -7.329 | SNR: -26.9181
+Start Tile 54 | PLoss: -7.775 | SNR: -28.4207
+Start Tile 55 | PLoss: -7.55 | SNR: -27.3358
+Start Tile 56 | PLoss: -5.717 | SNR: -25.971
+Start Tile 57 | PLoss: -6.804 | SNR: -26.3017
+Start Tile 58 | PLoss: -6.583 | SNR: -26.9
+Start Tile 59 | PLoss: -7.029 | SNR: -26.9888
+Start Tile 60 | PLoss: -8.075 | SNR: -27.5427
+Start Tile 61 | PLoss: -7.329 | SNR: -26.6777
+Start Tile 62 | PLoss: -6.564 | SNR: -26.7283
+Start Tile 63 | PLoss: -6.804 | SNR: -26.666
+Start Tile 64 | PLoss: -7.029 | SNR: -27.5994
+Start Tile 65 | PLoss: -6.583 | SNR: -26.5853
+Start Tile 66 | PLoss: -7.775 | SNR: -28.1109
+Start Tile 67 | PLoss: -7.329 | SNR: -26.9247
+Start Tile 68 | PLoss: -8.056 | SNR: -26.7557
+Start Tile 69 | PLoss: -8.802 | SNR: -27.9265
+Start Tile 70 | PLoss: -6.583 | SNR: -26.4453
+Start Tile 71 | PLoss: -6.583 | SNR: -26.2252
+
+Optimization Complete.
+Best Worst-Case Power Loss: -5.563 dB
+SNR at this Power Loss: -25.4843 dB
+
+Mapping: 
+[  43] [  45] [  34] [  46] [  39] [  61] [  36] [  54] [  48] 
+[  33] [  20] [  56] [  64] [  42] [  21] [  69] [  51] [  41] 
+[  25] [  18] [   9] [  24] [  32] [   6] [   8] [  62] [  50] 
+[  58] [  44] [  11] [   1] [   0] [   4] [  10] [  28] [  71] 
+[  40] [   3] [   2] [   5] [  23] [   7] [  13] [  27] [  52] 
+[  26] [  12] [  65] [  30] [  22] [  31] [  15] [  70] [  37] 
+[  66] [  47] [  63] [  19] [  59] [  29] [  35] [  49] [  55] 
+[  60] [  68] [  67] [  16] [  17] [  57] [  53] [  14] [  38] 
+
+real	0m2.794s
+user	0m2.701s
+sys	0m0.092s

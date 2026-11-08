@@ -1,0 +1,33 @@
+Error: Cannot open powerloss file OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph1_loss.txt
+Error: Cannot open validcomm file OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph1_valid.txt
+Error: Cannot open crosstalk file OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph1_crosstalk.txt
+Start Tile 0 | PLoss: 0 | SNR: 100
+Start Tile 1 | PLoss: 0 | SNR: 100
+Start Tile 2 | PLoss: 0 | SNR: 100
+Start Tile 3 | PLoss: 0 | SNR: 100
+Start Tile 4 | PLoss: 0 | SNR: 100
+Start Tile 5 | PLoss: 0 | SNR: 100
+Start Tile 6 | PLoss: 0 | SNR: 100
+Start Tile 7 | PLoss: 0 | SNR: 100
+Start Tile 8 | PLoss: 0 | SNR: 100
+Start Tile 9 | PLoss: 0 | SNR: 100
+Start Tile 10 | PLoss: 0 | SNR: 100
+Start Tile 11 | PLoss: 0 | SNR: 100
+Start Tile 12 | PLoss: 0 | SNR: 100
+Start Tile 13 | PLoss: 0 | SNR: 100
+Start Tile 14 | PLoss: 0 | SNR: 100
+Start Tile 15 | PLoss: 0 | SNR: 100
+
+Optimization Complete.
+Best Worst-Case Power Loss: 0 dB
+SNR at this Power Loss: 100 dB
+
+Mapping: 
+[   7] [   8] [   9] [   6] 
+[   5] [   4] [   3] [   2] 
+[   1] [  15] [   0] [  11] 
+[  10] [  12] [  13] [  14] 
+
+real	0m0.002s
+user	0m0.002s
+sys	0m0.000s

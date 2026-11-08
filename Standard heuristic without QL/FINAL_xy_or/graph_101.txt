@@ -1,0 +1,8 @@
+Graph 101: 64 tasks on a 8x8 mesh (64 cores)
+step 2 done
+OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph101_loss.txt
+file can't be opened: OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph101_loss.txt
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

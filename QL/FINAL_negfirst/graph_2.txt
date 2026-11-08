@@ -1,0 +1,26 @@
+Start Tile 0 | PLoss: -3.859 | SNR: -12.665
+Start Tile 1 | PLoss: -3.014 | SNR: -11.595
+Start Tile 2 | PLoss: -4.703 | SNR: -12.2126
+Start Tile 3 | PLoss: -3.634 | SNR: -13.1764
+Start Tile 4 | PLoss: -3.493 | SNR: -12.184
+Start Tile 5 | PLoss: -4.073 | SNR: -13.5229
+Start Tile 6 | PLoss: -3.549 | SNR: -12.5621
+Start Tile 7 | PLoss: -4.073 | SNR: -12.8985
+Start Tile 8 | PLoss: -3.578 | SNR: -11.4699
+Start Tile 9 | PLoss: -3.229 | SNR: -11.595
+Start Tile 10 | PLoss: -3.634 | SNR: -12.184
+Start Tile 11 | PLoss: -4.073 | SNR: -12.31
+
+Optimization Complete.
+Best Worst-Case Power Loss: -3.014 dB
+SNR at this Power Loss: -11.595 dB
+
+Mapping: 
+[   3] [   4] [   2] 
+[   0] [   1] [  11] 
+[  10] [   9] [   6] 
+[   5] [   8] [   7] 
+
+real	0m0.004s
+user	0m0.000s
+sys	0m0.004s

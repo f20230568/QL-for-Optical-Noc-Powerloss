@@ -1,0 +1,9 @@
+Graph 62: 64 tasks on a 8x8 mesh (64 cores)
+step 2 done
+OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph62_loss.txt
+OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph62_valid.txt
+Error: OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph62_valid.txt is missing 7902346 values
+
+real	0m0.435s
+user	0m0.422s
+sys	0m0.008s

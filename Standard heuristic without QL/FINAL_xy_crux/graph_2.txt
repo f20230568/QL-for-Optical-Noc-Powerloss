@@ -1,0 +1,90 @@
+Graph 2: 12 tasks on a 4x3 mesh (12 cores)
+step 2 done
+OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph2_loss.txt
+OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph2_valid.txt
+OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph2_crosstalk.txt
+step 1 done
+4	1	8	
+0	9	10	
+2	3	6	
+5	11	7	
+Mapping Cost (powerloss)= -2.63
+step 1 done
+1	4	2	
+3	0	5	
+11	8	10	
+7	9	6	
+Mapping Cost (powerloss)= -2.63
+step 1 done
+8	1	4	
+9	3	0	
+6	10	2	
+7	11	5	
+Mapping Cost (powerloss)= -2.63
+step 1 done
+0	5	11	
+4	2	3	
+1	9	10	
+8	7	6	
+Mapping Cost (powerloss)= -2.555
+step 1 done
+3	0	11	
+2	4	8	
+5	1	10	
+7	9	6	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+10	5	0	
+3	2	4	
+6	9	1	
+7	11	8	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+8	11	7	
+0	3	6	
+4	2	9	
+1	5	10	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+11	9	7	
+3	0	6	
+2	4	8	
+5	1	10	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+6	7	8	
+10	3	0	
+9	2	4	
+11	5	1	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+5	11	7	
+2	9	6	
+0	3	10	
+4	1	8	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+6	9	7	
+10	3	11	
+8	0	5	
+1	4	2	
+Mapping Cost (powerloss)= -2.315
+step 1 done
+7	11	5	
+6	3	2	
+10	9	0	
+8	1	4	
+Mapping Cost (powerloss)= -2.315
+
+
+************** Final mapping ****************
+3	0	11	
+2	4	8	
+5	1	10	
+7	9	6	
+Mapping Cost (powerloss)= -2.315
+Mapping Cost (powerloss)= -2.315
+
+real	0m0.004s
+user	0m0.004s
+sys	0m0.000s

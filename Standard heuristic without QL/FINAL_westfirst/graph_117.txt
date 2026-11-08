@@ -1,0 +1,8 @@
+Graph 117: 64 tasks on a 8x8 mesh (64 cores)
+step 2 done
+OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph117_loss.txt
+file can't be opened: OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph117_loss.txt
+
+real	0m0.002s
+user	0m0.002s
+sys	0m0.000s

@@ -1,0 +1,7 @@
+Error: Graph ID 112 is not configured in graph.c mapping table.
+Error: Cannot open validcomm file OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph112_valid.txt
+Weights not found!
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

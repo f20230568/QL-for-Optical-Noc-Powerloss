@@ -1,0 +1,9 @@
+Error: Unknown graph choice '110'.
+
+--- Final Result ---
+Best WC Power Loss: -9999 dB
+Corresponding SNR:  100 dB
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

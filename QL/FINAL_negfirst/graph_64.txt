@@ -1,0 +1,9 @@
+Error: Graph ID 64 is not configured in graph.c mapping table.
+Error: Cannot open powerloss file OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph64_loss.txt
+Error: Cannot open validcomm file OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph64_valid.txt
+Error: Cannot open crosstalk file OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph64_crosstalk.txt
+Weights not found!
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

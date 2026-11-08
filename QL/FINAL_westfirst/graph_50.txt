@@ -1,0 +1,103 @@
+Error: Cannot open powerloss file OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph50_loss.txt
+Error: Cannot open validcomm file OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph50_valid.txt
+Error: Cannot open crosstalk file OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph50_crosstalk.txt
+Start Tile 0 | PLoss: 0 | SNR: 100
+Start Tile 1 | PLoss: 0 | SNR: 100
+Start Tile 2 | PLoss: 0 | SNR: 100
+Start Tile 3 | PLoss: 0 | SNR: 100
+Start Tile 4 | PLoss: 0 | SNR: 100
+Start Tile 5 | PLoss: 0 | SNR: 100
+Start Tile 6 | PLoss: 0 | SNR: 100
+Start Tile 7 | PLoss: 0 | SNR: 100
+Start Tile 8 | PLoss: 0 | SNR: 100
+Start Tile 9 | PLoss: 0 | SNR: 100
+Start Tile 10 | PLoss: 0 | SNR: 100
+Start Tile 11 | PLoss: 0 | SNR: 100
+Start Tile 12 | PLoss: 0 | SNR: 100
+Start Tile 13 | PLoss: 0 | SNR: 100
+Start Tile 14 | PLoss: 0 | SNR: 100
+Start Tile 15 | PLoss: 0 | SNR: 100
+Start Tile 16 | PLoss: 0 | SNR: 100
+Start Tile 17 | PLoss: 0 | SNR: 100
+Start Tile 18 | PLoss: 0 | SNR: 100
+Start Tile 19 | PLoss: 0 | SNR: 100
+Start Tile 20 | PLoss: 0 | SNR: 100
+Start Tile 21 | PLoss: 0 | SNR: 100
+Start Tile 22 | PLoss: 0 | SNR: 100
+Start Tile 23 | PLoss: 0 | SNR: 100
+Start Tile 24 | PLoss: 0 | SNR: 100
+Start Tile 25 | PLoss: 0 | SNR: 100
+Start Tile 26 | PLoss: 0 | SNR: 100
+Start Tile 27 | PLoss: 0 | SNR: 100
+Start Tile 28 | PLoss: 0 | SNR: 100
+Start Tile 29 | PLoss: 0 | SNR: 100
+Start Tile 30 | PLoss: 0 | SNR: 100
+Start Tile 31 | PLoss: 0 | SNR: 100
+Start Tile 32 | PLoss: 0 | SNR: 100
+Start Tile 33 | PLoss: 0 | SNR: 100
+Start Tile 34 | PLoss: 0 | SNR: 100
+Start Tile 35 | PLoss: 0 | SNR: 100
+Start Tile 36 | PLoss: 0 | SNR: 100
+Start Tile 37 | PLoss: 0 | SNR: 100
+Start Tile 38 | PLoss: 0 | SNR: 100
+Start Tile 39 | PLoss: 0 | SNR: 100
+Start Tile 40 | PLoss: 0 | SNR: 100
+Start Tile 41 | PLoss: 0 | SNR: 100
+Start Tile 42 | PLoss: 0 | SNR: 100
+Start Tile 43 | PLoss: 0 | SNR: 100
+Start Tile 44 | PLoss: 0 | SNR: 100
+Start Tile 45 | PLoss: 0 | SNR: 100
+Start Tile 46 | PLoss: 0 | SNR: 100
+Start Tile 47 | PLoss: 0 | SNR: 100
+Start Tile 48 | PLoss: 0 | SNR: 100
+Start Tile 49 | PLoss: 0 | SNR: 100
+Start Tile 50 | PLoss: 0 | SNR: 100
+Start Tile 51 | PLoss: 0 | SNR: 100
+Start Tile 52 | PLoss: 0 | SNR: 100
+Start Tile 53 | PLoss: 0 | SNR: 100
+Start Tile 54 | PLoss: 0 | SNR: 100
+Start Tile 55 | PLoss: 0 | SNR: 100
+Start Tile 56 | PLoss: 0 | SNR: 100
+Start Tile 57 | PLoss: 0 | SNR: 100
+Start Tile 58 | PLoss: 0 | SNR: 100
+Start Tile 59 | PLoss: 0 | SNR: 100
+Start Tile 60 | PLoss: 0 | SNR: 100
+Start Tile 61 | PLoss: 0 | SNR: 100
+Start Tile 62 | PLoss: 0 | SNR: 100
+Start Tile 63 | PLoss: 0 | SNR: 100
+Start Tile 64 | PLoss: 0 | SNR: 100
+Start Tile 65 | PLoss: 0 | SNR: 100
+Start Tile 66 | PLoss: 0 | SNR: 100
+Start Tile 67 | PLoss: 0 | SNR: 100
+Start Tile 68 | PLoss: 0 | SNR: 100
+Start Tile 69 | PLoss: 0 | SNR: 100
+Start Tile 70 | PLoss: 0 | SNR: 100
+Start Tile 71 | PLoss: 0 | SNR: 100
+Start Tile 72 | PLoss: 0 | SNR: 100
+Start Tile 73 | PLoss: 0 | SNR: 100
+Start Tile 74 | PLoss: 0 | SNR: 100
+Start Tile 75 | PLoss: 0 | SNR: 100
+Start Tile 76 | PLoss: 0 | SNR: 100
+Start Tile 77 | PLoss: 0 | SNR: 100
+Start Tile 78 | PLoss: 0 | SNR: 100
+Start Tile 79 | PLoss: 0 | SNR: 100
+Start Tile 80 | PLoss: 0 | SNR: 100
+
+Optimization Complete.
+Best Worst-Case Power Loss: 0 dB
+SNR at this Power Loss: 100 dB
+
+Mapping: 
+[   1] [  11] [   2] [   3] [  24] [   0] [  28] [  66] [  22] 
+[  26] [  40] [  58] [   8] [  12] [   4] [   5] [   9] [  44] 
+[  10] [   6] [   7] [  31] [  32] [  70] [  23] [  65] [  18] 
+[  59] [  47] [  76] [  67] [  53] [  57] [  19] [  15] [  29] 
+[  21] [  13] [  16] [  27] [  42] [  17] [  74] [  36] [  20] 
+[  55] [  73] [  56] [  75] [  50] [  62] [  30] [  68] [  79] 
+[  78] [  25] [  33] [  51] [  64] [  39] [  77] [  60] [  35] 
+[  71] [  63] [  80] [  52] [  61] [  45] [  38] [  14] [  37] 
+[  49] [  48] [  43] [  69] [  54] [  34] [  72] [  41] [  46] 
+
+real	0m0.164s
+user	0m0.068s
+sys	0m0.096s

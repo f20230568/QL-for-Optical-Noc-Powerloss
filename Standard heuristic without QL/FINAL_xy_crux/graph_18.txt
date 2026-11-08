@@ -1,0 +1,9 @@
+Graph 18: 64 tasks on a 8x8 mesh (64 cores)
+step 2 done
+OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph18_loss.txt
+OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph18_valid.txt
+file can't be opened: OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph18_valid.txt
+
+real	0m0.014s
+user	0m0.005s
+sys	0m0.009s

@@ -1,0 +1,100 @@
+Start Tile 0 | PLoss: -3.574 | SNR: -25.8241
+Start Tile 1 | PLoss: -4.225 | SNR: -26.3785
+Start Tile 2 | PLoss: -3.776 | SNR: -25.5301
+Start Tile 3 | PLoss: -3.978 | SNR: -25.9267
+Start Tile 4 | PLoss: -3.619 | SNR: -25.8675
+Start Tile 5 | PLoss: -3.821 | SNR: -25.5579
+Start Tile 6 | PLoss: -3.821 | SNR: -25.9916
+Start Tile 7 | PLoss: -4.023 | SNR: -26.5185
+Start Tile 8 | PLoss: -3.821 | SNR: -26.1827
+Start Tile 9 | PLoss: -4.023 | SNR: -26.265
+Start Tile 10 | PLoss: -3.821 | SNR: -26.1526
+Start Tile 11 | PLoss: -4.023 | SNR: -25.8645
+Start Tile 12 | PLoss: -3.418 | SNR: -25.4967
+Start Tile 13 | PLoss: -3.821 | SNR: -25.999
+Start Tile 14 | PLoss: -4.023 | SNR: -25.7578
+Start Tile 15 | PLoss: -4.225 | SNR: -25.9041
+Start Tile 16 | PLoss: -3.821 | SNR: -25.847
+Start Tile 17 | PLoss: -4.023 | SNR: -25.8448
+Start Tile 18 | PLoss: -3.574 | SNR: -25.937
+Start Tile 19 | PLoss: -4.023 | SNR: -25.9772
+Start Tile 20 | PLoss: -4.023 | SNR: -25.8472
+Start Tile 21 | PLoss: -4.023 | SNR: -25.9821
+Start Tile 22 | PLoss: -4.023 | SNR: -25.7669
+Start Tile 23 | PLoss: -4.023 | SNR: -25.6194
+Start Tile 24 | PLoss: -4.023 | SNR: -25.6801
+Start Tile 25 | PLoss: -3.821 | SNR: -26.0805
+Start Tile 26 | PLoss: -3.821 | SNR: -25.5228
+Start Tile 27 | PLoss: -4.023 | SNR: -26.2231
+Start Tile 28 | PLoss: -4.495 | SNR: -26.7528
+Start Tile 29 | PLoss: -3.776 | SNR: -25.9566
+Start Tile 30 | PLoss: -4.696 | SNR: -27.4144
+Start Tile 31 | PLoss: -3.619 | SNR: -26.1813
+Start Tile 32 | PLoss: -3.821 | SNR: -25.9768
+Start Tile 33 | PLoss: -4.023 | SNR: -25.579
+Start Tile 34 | PLoss: -3.619 | SNR: -25.8055
+Start Tile 35 | PLoss: -3.619 | SNR: -25.5203
+Start Tile 36 | PLoss: -4.426 | SNR: -26.2172
+Start Tile 37 | PLoss: -4.426 | SNR: -26.1638
+Start Tile 38 | PLoss: -4.628 | SNR: -26.218
+Start Tile 39 | PLoss: -4.426 | SNR: -25.536
+Start Tile 40 | PLoss: -4.426 | SNR: -26.2203
+Start Tile 41 | PLoss: -4.023 | SNR: -25.7347
+Start Tile 42 | PLoss: -3.619 | SNR: -26.076
+Start Tile 43 | PLoss: -3.978 | SNR: -25.8287
+Start Tile 44 | PLoss: -3.821 | SNR: -25.7806
+Start Tile 45 | PLoss: -3.776 | SNR: -26.1582
+Start Tile 46 | PLoss: -4.495 | SNR: -26.9009
+Start Tile 47 | PLoss: -4.023 | SNR: -26.1848
+Start Tile 48 | PLoss: -4.225 | SNR: -26.023
+Start Tile 49 | PLoss: -4.628 | SNR: -26.7268
+Start Tile 50 | PLoss: -3.373 | SNR: -25.9832
+Start Tile 51 | PLoss: -3.574 | SNR: -25.5947
+Start Tile 52 | PLoss: -3.619 | SNR: -25.9725
+Start Tile 53 | PLoss: -3.978 | SNR: -25.8263
+Start Tile 54 | PLoss: -3.688 | SNR: -26.3376
+Start Tile 55 | PLoss: -3.688 | SNR: -25.6373
+Start Tile 56 | PLoss: -3.821 | SNR: -25.8707
+Start Tile 57 | PLoss: -4.091 | SNR: -26.9466
+Start Tile 58 | PLoss: -3.821 | SNR: -25.8999
+Start Tile 59 | PLoss: -3.821 | SNR: -25.8371
+Start Tile 60 | PLoss: -3.574 | SNR: -25.3531
+Start Tile 61 | PLoss: -4.023 | SNR: -25.9009
+Start Tile 62 | PLoss: -3.776 | SNR: -25.7932
+Start Tile 63 | PLoss: -3.688 | SNR: -25.9924
+Start Tile 64 | PLoss: -4.225 | SNR: -25.4911
+Start Tile 65 | PLoss: -3.821 | SNR: -25.9382
+Start Tile 66 | PLoss: -4.426 | SNR: -25.9831
+Start Tile 67 | PLoss: -4.023 | SNR: -25.5523
+Start Tile 68 | PLoss: -3.776 | SNR: -25.8004
+Start Tile 69 | PLoss: -3.821 | SNR: -25.6541
+Start Tile 70 | PLoss: -4.023 | SNR: -25.8745
+Start Tile 71 | PLoss: -4.023 | SNR: -25.8827
+Start Tile 72 | PLoss: -3.688 | SNR: -25.7884
+Start Tile 73 | PLoss: -3.821 | SNR: -25.5134
+Start Tile 74 | PLoss: -3.889 | SNR: -26.3474
+Start Tile 75 | PLoss: -4.426 | SNR: -26.4437
+Start Tile 76 | PLoss: -3.776 | SNR: -25.4897
+Start Tile 77 | PLoss: -3.889 | SNR: -26.1582
+Start Tile 78 | PLoss: -3.821 | SNR: -26.1787
+Start Tile 79 | PLoss: -4.023 | SNR: -26.2541
+Start Tile 80 | PLoss: -3.574 | SNR: -25.5315
+
+Optimization Complete.
+Best Worst-Case Power Loss: -3.373 dB
+SNR at this Power Loss: -25.9832 dB
+
+Mapping: 
+[  72] [  71] [  50] [  29] [  19] [   6] [  40] [  32] [  23] 
+[  43] [  61] [  52] [  15] [  57] [  44] [  26] [  58] [  31] 
+[  48] [  80] [  79] [  27] [  59] [  10] [  22] [   4] [   7] 
+[  35] [  64] [  73] [  16] [  47] [   2] [  66] [   8] [  76] 
+[  49] [  39] [  75] [  13] [  53] [  11] [  24] [  28] [  70] 
+[  69] [  77] [  78] [  21] [  42] [   1] [   3] [   0] [  67] 
+[  60] [  33] [  25] [  36] [  17] [   9] [  12] [   5] [  65] 
+[  34] [  54] [  38] [  63] [  51] [  18] [  20] [  55] [  74] 
+[  46] [  41] [  37] [  45] [  14] [  68] [  56] [  62] [  30] 
+
+real	0m4.200s
+user	0m4.075s
+sys	0m0.120s
