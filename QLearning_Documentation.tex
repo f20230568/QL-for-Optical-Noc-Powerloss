@@ -1,0 +1,762 @@
+% =============================================================================
+%  Q-Learning Optimized SNR-Aware Task-to-Tile Mapping for Optical
+%  Networks-on-Chip: Detailed Technical Documentation
+% =============================================================================
+%
+%  This document provides a comprehensive, research-paper-ready description
+%  of the Q-Learning optimization integrated into the Composite Heuristics
+%  framework for ONoC task mapping.
+%
+%  Compile with: pdflatex QLearning_Documentation.tex
+% =============================================================================
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{algorithm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{array}
+
+\geometry{margin=1in}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{blue}\bfseries,
+  commentstyle=\color{gray}\itshape,
+  stringstyle=\color{red},
+  breaklines=true,
+  frame=single,
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  language=C++,
+  tabsize=4
+}
+
+\title{Q-Learning Optimized SNR-Aware Task-to-Tile Mapping\\for Optical Networks-on-Chip\\[0.5em]\large Detailed Technical Documentation}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+% =============================================================================
+\section{Introduction and Motivation}
+% =============================================================================
+
+\subsection{Problem Context}
+
+Optical Networks-on-Chip (ONoC) architectures route inter-core communication through optical waveguides on a mesh of processing tiles.
+The task-to-tile mapping problem assigns $N$ application tasks (IP cores) to $N$ physical tiles on an $R \times C$ mesh such that the worst-case Signal-to-Noise Ratio (SNR) across all communication edges is maximized.
+Maximizing worst-case SNR is critical because the optical link with the lowest SNR determines the overall reliability of the communication fabric.
+
+The mapping decision must simultaneously account for three competing physical phenomena:
+\begin{itemize}
+    \item \textbf{Power loss} ($P_{\text{loss}}$): Signal attenuation along the optical path between two tiles, dependent on path length and the number of intermediate optical components (couplers, crossings, bends).
+    \item \textbf{Crosstalk} ($X_t$): Electromagnetic interference injected into a signal's waveguide by co-propagating or crossing signals from other communication pairs. Crosstalk is a function of \emph{all} active communication pairs, making it a global property of the mapping.
+    \item \textbf{Signal-to-Noise Ratio}: $\text{SNR}_{e} = P_{\text{loss}}(e) - X_t(e)$ (in dB), where $e$ is a communication edge. The optimization target is $\max \min_{e \in E} \text{SNR}_e$.
+\end{itemize}
+
+\subsection{The Computational Bottleneck in the Baseline Algorithm}
+
+The baseline composite heuristic (Action~2) employs a constructive greedy algorithm with predictive lookahead.
+At each step $k$ (mapping the $k$-th task), when multiple candidate tile positions are equally ranked by the greedy SNR heuristic (\texttt{find\_min\_SNR\_pos}), the algorithm invokes a \emph{prediction phase} (\texttt{predict\_best\_pos\_SNR}) that:
+
+\begin{enumerate}
+    \item For each of the $P$ candidate positions, creates a \emph{complete} temporary copy of the current mapping state.
+    \item Greedily completes the remaining $N - k$ task placements using the SNR-aware heuristic.
+    \item Evaluates the worst-case SNR of each completed mapping via \texttt{evaluateSNR}.
+    \item Selects the candidate whose completed mapping yields the highest worst-case SNR.
+\end{enumerate}
+
+This prediction phase is invoked at each of the $N$ mapping steps, and the \texttt{evaluateSNR} evaluation itself iterates over all $E$ edges with their crosstalk interactions.
+
+\subsection{Complexity Analysis of the Baseline Prediction}
+
+Let $N$ denote the number of tasks/tiles, $E$ the number of communication edges, and $P$ the number of candidate positions at a given step (typically $P \leq N$).
+
+\begin{itemize}
+    \item \textbf{Per candidate rollout}: The greedy completion maps $N - k$ remaining tasks. At each sub-step, \texttt{find\_min\_SNR\_pos} evaluates $O(N)$ tile positions, each requiring an \texttt{evaluateSNR} call over $O(E)$ edges. Cost: $O((N - k) \cdot N \cdot E)$.
+    \item \textbf{Per decision step}: $P$ candidates are evaluated: $O(P \cdot (N - k) \cdot N \cdot E)$.
+    \item \textbf{Total across all $N$ steps}: $\sum_{k=1}^{N} O(P \cdot (N - k) \cdot N \cdot E) = O(P \cdot N^3 \cdot E)$.
+    \item \textbf{Across all starting positions}: The outer loop tries all $N$ starting tiles (parallelized via threads), so total work is $O(N \cdot P \cdot N^3 \cdot E) = O(P \cdot N^4 \cdot E)$.
+\end{itemize}
+
+For a typical 8$\times$8 mesh ($N = 64$) with $E \approx 200$ edges and $P \approx 5$:
+$$\text{Baseline per mapping} \approx 5 \times 64^3 \times 200 \approx 2.62 \times 10^8 \text{ operations}$$
+
+\subsection{Objective of Q-Learning Optimization}
+
+The Q-Learning optimization replaces the expensive predictive lookahead with a \emph{learned value function} that estimates the quality of each candidate tile placement in constant time per candidate (modulo feature extraction).
+This reduces the per-decision cost from $O(P \cdot N^2 \cdot E)$ to $O(P \cdot N)$, and the total per-mapping cost from $O(P \cdot N^3 \cdot E)$ to $O(P \cdot N^2)$---an asymptotic improvement by a factor of $O(N \cdot E)$.
+
+% =============================================================================
+\section{Reinforcement Learning Formulation}
+% =============================================================================
+
+\subsection{Markov Decision Process (MDP) Definition}
+
+The task-to-tile mapping problem is formulated as a finite-horizon, episodic MDP $\mathcal{M} = \langle \mathcal{S}, \mathcal{A}, \mathcal{T}, \mathcal{R}, \gamma \rangle$:
+
+\begin{itemize}
+    \item \textbf{State space} $\mathcal{S}$: A state $s_k$ at step $k$ represents the current partial mapping---which tasks have been placed on which tiles, along with the communication graph structure and physical layer parameters. The state is not stored explicitly but is encoded via a feature vector $\boldsymbol{\phi}(s, a)$ (Section~\ref{sec:features}).
+
+    \item \textbf{Action space} $\mathcal{A}(s_k)$: At state $s_k$, the action set consists of the candidate tile positions $\{p_1, p_2, \ldots, p_{P_k}\}$ returned by the SNR-aware greedy heuristic \texttt{find\_min\_SNR\_pos}. These are the tiles that locally minimize power loss and crosstalk for the task being mapped. The Q-learning agent selects among these pre-filtered candidates, preserving the domain-specific heuristic as a ``candidate generator.''
+
+    \item \textbf{Transition function} $\mathcal{T}$: Deterministic. Placing task $t$ at tile $p$ updates the mapping, marking the tile as occupied and the task as mapped, and advances to the next unmapped task (selected by the edge-priority ordering).
+
+    \item \textbf{Reward function} $\mathcal{R}$: Sparse, terminal reward only.
+    \begin{equation}
+        r_k = \begin{cases}
+            0 & \text{if } k < N \text{ (non-terminal step)} \\
+            \text{SNR}_{\text{wc}} & \text{if } k = N \text{ (episode complete)}
+        \end{cases}
+    \end{equation}
+    where $\text{SNR}_{\text{wc}} = \min_{e \in E} \text{SNR}_e$ is the worst-case SNR of the complete mapping, computed by \texttt{evaluateSNR}.
+
+    \item \textbf{Discount factor} $\gamma = 1.0$: Undiscounted, since the episode has a fixed finite horizon ($N$ steps) and we care about the terminal outcome.
+\end{itemize}
+
+\subsection{Why Q-Learning?}
+
+Q-learning is well-suited to this problem for several reasons:
+
+\begin{enumerate}
+    \item \textbf{Model-free}: No explicit transition model is needed. The physical layer dynamics (power loss, crosstalk interactions) are complex and captured implicitly through the simulator.
+    \item \textbf{Off-policy}: Q-learning can learn from exploratory actions without requiring the training data to follow the optimal policy, enabling efficient exploration of the candidate space.
+    \item \textbf{Value function approximation}: The state space (all possible partial mappings of $N$ tasks to $N$ tiles) is combinatorially vast ($O(N!)$). Linear function approximation with domain-informed features provides generalization across unseen states.
+    \item \textbf{Lightweight inference}: Once trained, the Q-function evaluates to a single dot product per candidate---ideal for the tight inner loop of the mapping algorithm.
+\end{enumerate}
+
+% =============================================================================
+\section{State Representation and Feature Engineering}
+\label{sec:features}
+% =============================================================================
+
+\subsection{Design Philosophy}
+
+Direct tabular representation of the state is infeasible: for $N = 64$ tasks and tiles, the number of distinct partial mappings is superexponential.
+Instead, we employ a \emph{feature-based state-action representation} $\boldsymbol{\phi}(s_k, a) \in \mathbb{R}^{12}$ that encodes the salient properties of the partial mapping $s_k$ and the candidate action $a$ (placing task $t$ at tile $p$).
+
+The features are designed to capture the key factors that influence final worst-case SNR:
+communication locality (hop distance), power loss exposure, mapping progress, tile geometry, and placement flexibility.
+All features are normalized to $[0, 1]$ to ensure stable gradient updates.
+
+\subsection{Feature Vector Definition}
+
+Given state $s_k$ (partial mapping with $k$ tasks placed) and action $a$ (place task $t$ at tile $p$), the 12-dimensional feature vector $\boldsymbol{\phi}(s_k, a) = [\phi_0, \phi_1, \ldots, \phi_{11}]$ is defined as follows:
+
+\begin{table}[h!]
+\centering
+\caption{Feature vector $\boldsymbol{\phi}(s_k, a)$ definition. $N$ = total tasks, $R$ = mesh rows, $C$ = mesh columns, $\mathcal{N}(t)$ = communication neighbors of task $t$, $\mathcal{N}_m(t) = \{i \in \mathcal{N}(t) : i \text{ is mapped}\}$.}
+\label{tab:features}
+\small
+\begin{tabular}{@{}clp{7.5cm}c@{}}
+\toprule
+\textbf{Index} & \textbf{Name} & \textbf{Definition} & \textbf{Range} \\
+\midrule
+$\phi_0$ & Bias & Constant $1.0$ & $\{1\}$ \\[4pt]
+
+$\phi_1$ & Mapping Progress & $\displaystyle\frac{k}{N}$ & $[0, 1]$ \\[8pt]
+
+$\phi_2$ & Quadratic Progress & $\displaystyle\left(\frac{k}{N}\right)^2$ & $[0, 1]$ \\[8pt]
+
+$\phi_3$ & Mapped Neighbor Ratio & $\displaystyle\frac{|\mathcal{N}_m(t)|}{|\mathcal{N}(t)|}$ & $[0, 1]$ \\[8pt]
+
+$\phi_4$ & Communication Weight & $\displaystyle\frac{\sum_{i \in \mathcal{N}_m(t)} (w_{ti} + w_{it})}{10N + 1}$ & $[0, 1]$ \\[8pt]
+
+$\phi_5$ & Avg. Hop Distance & $\displaystyle\frac{1}{|\mathcal{N}_m(t)|} \sum_{i \in \mathcal{N}_m(t)} \frac{d_{\text{hop}}(p, \tau(i))}{R + C - 1}$ & $[0, 1]$ \\[8pt]
+
+$\phi_6$ & Min. Hop Distance & $\displaystyle\frac{\min_{i \in \mathcal{N}_m(t)} d_{\text{hop}}(p, \tau(i))}{R + C - 1}$ & $[0, 1]$ \\[8pt]
+
+$\phi_7$ & Worst-Case Power Loss & $\displaystyle\frac{\max_{i \in \mathcal{N}_m(t)} P_{\text{loss}}(p, \tau(i))}{100}$ & $\approx[0, 1]$ \\[8pt]
+
+$\phi_8$ & Tile Centrality & $\displaystyle 1 - \frac{|r_p - \frac{R-1}{2}| + |c_p - \frac{C-1}{2}|}{\frac{R-1}{2} + \frac{C-1}{2} + 1}$ & $[0, 1]$ \\[8pt]
+
+$\phi_9$ & Placement Flexibility & $\displaystyle\frac{|\{\text{free adjacent tiles of } p\}|}{4}$ & $[0, 1]$ \\[8pt]
+
+$\phi_{10}$ & Comm-Weighted Hop & $\displaystyle\frac{\sum_{i \in \mathcal{N}_m(t)} (w_{ti} + w_{it}) \cdot d_{\text{hop}}(p, \tau(i))}{100N + 1}$ & $[0, 1]$ \\[8pt]
+
+$\phi_{11}$ & Max. Hop Distance & $\displaystyle\frac{\max_{i \in \mathcal{N}_m(t)} d_{\text{hop}}(p, \tau(i))}{R + C - 1}$ & $[0, 1]$ \\[4pt]
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent Where:
+\begin{itemize}
+    \item $d_{\text{hop}}(p, q)$ is the Manhattan distance between tiles $p$ and $q$: $|r_p - r_q| + |c_p - c_q|$
+    \item $\tau(i)$ is the tile to which task $i$ is mapped (i.e., $\text{inv\_map}[i]$)
+    \item $w_{ij}$ is the communication weight from task $i$ to task $j$ in the application graph $G$
+    \item $P_{\text{loss}}(p, q)$ is the optical power loss (in dB) between tiles $p$ and $q$, read from the pre-computed power loss matrix
+    \item $r_p, c_p$ are the row and column coordinates of tile $p$ on the mesh
+\end{itemize}
+
+\subsection{Feature Design Rationale}
+
+Each feature captures a distinct physical or structural property relevant to SNR optimization:
+
+\begin{enumerate}
+    \item[$\phi_0$] \textbf{Bias}: Provides a learnable offset, ensuring the Q-function can represent non-zero baseline values independent of state.
+
+    \item[$\phi_1, \phi_2$] \textbf{Mapping progress (linear and quadratic)}: The importance of each placement decision changes as the mapping progresses. Early decisions have higher downstream impact but less information; late decisions are more constrained. The quadratic term captures this non-linearity: the model can learn different weight regimes for early vs.\ late mapping stages.
+
+    \item[$\phi_3$] \textbf{Mapped neighbor ratio}: Tasks with more already-mapped neighbors have more constrained and informative placement decisions. A higher ratio means the SNR impact of this placement can be estimated more reliably, as more communication edges become ``active'' (both endpoints mapped).
+
+    \item[$\phi_4$] \textbf{Communication weight to mapped neighbors}: Captures the total communication bandwidth at stake. Placing a heavily-communicating task far from its partners degrades SNR through increased power loss and crosstalk exposure.
+
+    \item[$\phi_5, \phi_6, \phi_{11}$] \textbf{Hop distance statistics (average, minimum, maximum)}: Manhattan distance directly influences optical path length, and hence power loss ($P_{\text{loss}}$ increases with hop count) and crosstalk exposure (longer paths cross more waveguides). The minimum captures best-case proximity to any neighbor; the average captures overall locality; the maximum captures worst-case path length that could dominate the worst-case SNR edge.
+
+    \item[$\phi_7$] \textbf{Worst-case power loss}: Directly measures the physical layer cost of this placement. Since the optimization target is worst-case SNR, a placement that introduces a high power-loss link is likely to degrade the objective.
+
+    \item[$\phi_8$] \textbf{Tile centrality}: Central tiles in the mesh have shorter average path lengths to all other tiles, resulting in lower average power loss and potentially less crosstalk. This captures the geometric advantage of central placement.
+
+    \item[$\phi_9$] \textbf{Placement flexibility}: The number of free adjacent tiles indicates how much freedom remains for future placements. Occupying a tile whose neighbors are all taken may ``corner'' future tasks into sub-optimal positions.
+
+    \item[$\phi_{10}$] \textbf{Communication-weighted hop product}: A composite feature that combines communication intensity with distance. It directly approximates the communication cost function $\sum w_{ij} \cdot d_{\text{hop}}$, which is a proxy for power loss on weighted edges.
+\end{enumerate}
+
+\subsection{Computational Cost of Feature Extraction}
+
+Feature extraction requires a single pass over the $N$ tasks to identify mapped neighbors and compute hop distances, power losses, and communication weights.
+
+\begin{equation}
+    T_{\text{features}}(s_k, a) = O(N)
+\end{equation}
+
+This is a key advantage: the features summarize the relevant mapping state in $O(N)$ time, avoiding the $O(N^2 \cdot E)$ cost of a full greedy rollout.
+
+% =============================================================================
+\section{Q-Value Function Approximation}
+% =============================================================================
+
+\subsection{Linear Architecture}
+
+We employ a linear function approximation for the Q-value:
+
+\begin{equation}
+    Q(s, a; \mathbf{w}) = \mathbf{w}^\top \boldsymbol{\phi}(s, a) = \sum_{i=0}^{11} w_i \cdot \phi_i(s, a)
+    \label{eq:qfunction}
+\end{equation}
+
+where $\mathbf{w} \in \mathbb{R}^{12}$ is the learned weight vector.
+
+\subsubsection{Justification for Linear Approximation}
+
+\begin{itemize}
+    \item \textbf{Computational efficiency}: Evaluating $Q(s, a)$ requires a single dot product ($O(d)$ where $d = 12$), making it negligible compared to even the feature extraction cost.
+    \item \textbf{Stability}: Linear function approximation with fixed features avoids the convergence issues that plague nonlinear approximators (e.g., neural networks) in Q-learning~\cite{tsitsiklis1997analysis}. With well-designed features, linear Q-learning is guaranteed to converge under standard conditions.
+    \item \textbf{Interpretability}: Each weight $w_i$ directly indicates the importance and direction (positive/negative) of the corresponding feature for SNR optimization. This is valuable for understanding which physical factors most influence mapping quality.
+    \item \textbf{Sample efficiency}: With only 12 parameters to learn, the model requires relatively few training episodes to converge, which is important since each training episode involves running the full mapping algorithm.
+\end{itemize}
+
+\subsection{Weight Initialization}
+
+Weights are initialized to small random values drawn uniformly from $[-0.005, 0.005]$:
+
+\begin{equation}
+    w_i \sim \mathcal{U}(-0.005, 0.005), \quad i = 0, 1, \ldots, 11
+\end{equation}
+
+This breaks symmetry while keeping initial Q-values near zero, preventing large initial biases from dominating early exploration.
+
+% =============================================================================
+\section{Training Algorithm}
+% =============================================================================
+
+\subsection{Overview}
+
+Training follows an \emph{episodic Monte Carlo Q-learning} approach with linear function approximation and $\varepsilon$-greedy exploration.
+Each training episode corresponds to one complete mapping of all $N$ tasks to tiles, starting from a specific initial tile position.
+
+\subsection{Episode Structure}
+
+An episode proceeds as follows:
+
+\begin{enumerate}
+    \item \textbf{Initialization}: Select a starting tile $p_0$. Map the highest-communication task to $p_0$.
+    \item \textbf{Sequential placement} (steps $k = 1, 2, \ldots, N-1$):
+    \begin{enumerate}
+        \item Select the next task $t_k$ using edge-priority ordering (the task connected to already-mapped tasks via the highest-weight unmapped edge).
+        \item Compute candidate tiles $\{p_1, \ldots, p_{P_k}\}$ via \texttt{find\_min\_SNR\_pos}.
+        \item If $P_k > 1$: use $\varepsilon$-greedy to select a tile. If $P_k = 1$: deterministically place at the only candidate.
+        \item Extract and record the feature vector $\boldsymbol{\phi}(s_k, a_k)$ for the chosen state-action pair.
+        \item Execute the placement and apply local improvement (swapping poorly-performing cores).
+    \end{enumerate}
+    \item \textbf{Terminal evaluation}: Compute $\text{SNR}_{\text{wc}}$ of the complete mapping via \texttt{evaluateSNR}.
+    \item \textbf{Weight update}: Apply Monte Carlo update using $\text{SNR}_{\text{wc}}$ as the return for all steps.
+\end{enumerate}
+
+\subsection{Exploration Strategy: $\varepsilon$-Greedy}
+
+At each decision step during training, the agent selects its action according to:
+
+\begin{equation}
+    a_k = \begin{cases}
+        \text{random action from } \mathcal{A}(s_k) & \text{with probability } \varepsilon \\
+        \displaystyle\arg\max_{a \in \mathcal{A}(s_k)} Q(s_k, a; \mathbf{w}) & \text{with probability } 1 - \varepsilon
+    \end{cases}
+\end{equation}
+
+The exploration rate $\varepsilon$ decays multiplicatively after each episode:
+
+\begin{equation}
+    \varepsilon_{n+1} = \max(0.05, \; 0.995 \cdot \varepsilon_n)
+\end{equation}
+
+with initial value $\varepsilon_0 = 0.3$. This schedule ensures:
+\begin{itemize}
+    \item Sufficient early exploration ($\varepsilon = 0.3$): approximately 30\% of decisions explore random candidates.
+    \item Gradual shift to exploitation: after $\sim$120 episodes, $\varepsilon$ reaches 0.16; after $\sim$350 episodes, $\varepsilon$ decays to the floor of 0.05.
+    \item Residual exploration ($\varepsilon_{\min} = 0.05$): prevents the policy from becoming completely greedy, allowing continued discovery of better mappings.
+\end{itemize}
+
+\subsection{Monte Carlo Weight Update}
+
+After each episode, the weight vector is updated using the \emph{every-visit Monte Carlo} method with semi-gradient descent.
+Since the reward is sparse (only at the terminal step) and the discount factor $\gamma = 1.0$, the return for every step $t$ in the episode equals the terminal reward:
+
+\begin{equation}
+    G_t = \text{SNR}_{\text{wc}} \quad \forall \; t \in \{0, 1, \ldots, T-1\}
+\end{equation}
+
+The weight update rule for each recorded step $t$ is:
+
+\begin{equation}
+    \mathbf{w} \leftarrow \mathbf{w} + \alpha \left(G_t - Q(s_t, a_t; \mathbf{w})\right) \nabla_{\mathbf{w}} Q(s_t, a_t; \mathbf{w})
+\end{equation}
+
+Since $Q$ is linear (Equation~\ref{eq:qfunction}), the gradient is simply the feature vector:
+
+\begin{equation}
+    \nabla_{\mathbf{w}} Q(s_t, a_t; \mathbf{w}) = \boldsymbol{\phi}(s_t, a_t)
+\end{equation}
+
+Therefore:
+
+\begin{equation}
+    \boxed{\mathbf{w} \leftarrow \mathbf{w} + \alpha \left(\text{SNR}_{\text{wc}} - \mathbf{w}^\top \boldsymbol{\phi}(s_t, a_t)\right) \boldsymbol{\phi}(s_t, a_t)}
+    \label{eq:update}
+\end{equation}
+
+This update drives the Q-function to predict the expected final worst-case SNR, given that action $a_t$ is taken in state $s_t$.
+
+\subsection{Hyperparameters}
+
+\begin{table}[h!]
+\centering
+\caption{Training hyperparameters and their values.}
+\label{tab:hyperparams}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Parameter} & \textbf{Symbol} & \textbf{Value} \\
+\midrule
+Learning rate & $\alpha$ & $0.001$ \\
+Initial exploration rate & $\varepsilon_0$ & $0.3$ \\
+Exploration decay factor & --- & $0.995$ per episode \\
+Minimum exploration rate & $\varepsilon_{\min}$ & $0.05$ \\
+Discount factor & $\gamma$ & $1.0$ (undiscounted) \\
+Number of features & $d$ & $12$ \\
+Default training episodes & --- & $5 \times R \times C$ \\
+Weight initialization & --- & $\mathcal{U}(-0.005, 0.005)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Starting Position Curriculum}
+
+During training, episodes systematically explore different starting tile positions:
+
+\begin{equation}
+    p_0^{(n)} = \begin{cases}
+        n & \text{if } n < R \times C \text{ (first pass: cover all tiles)} \\
+        \text{random}(0, R \times C - 1) & \text{otherwise}
+    \end{cases}
+\end{equation}
+
+This ensures that the Q-function learns from mappings initiated at every tile position (important since starting position significantly impacts final mapping quality), followed by random sampling for further refinement.
+
+\subsection{Training Algorithm Pseudocode}
+
+\begin{algorithm}[H]
+\caption{Q-Learning Training for SNR-Aware Task Mapping}
+\label{alg:training}
+\begin{algorithmic}[1]
+\REQUIRE Application graph $G = (V, E)$, mesh dimensions $R \times C$, power loss matrix $P$, crosstalk data, number of episodes $M$
+\ENSURE Learned weight vector $\mathbf{w}$
+\STATE Initialize $\mathbf{w} \sim \mathcal{U}(-0.005, 0.005)^{12}$
+\STATE $\varepsilon \leftarrow 0.3$, $\alpha \leftarrow 0.001$
+\FOR{episode $n = 1$ to $M$}
+    \STATE Select starting tile $p_0^{(n)}$ (curriculum strategy)
+    \STATE Initialize partial mapping: place highest-comm task at $p_0^{(n)}$
+    \STATE $\texttt{buffer} \leftarrow \emptyset$ \COMMENT{Episode experience buffer}
+    \FOR{$k = 1$ to $N - 1$}
+        \STATE Select next task $t_k$ by edge-priority ordering
+        \STATE $\texttt{candidates} \leftarrow \texttt{find\_min\_SNR\_pos}(t_k)$
+        \IF{$|\texttt{candidates}| > 1$}
+            \STATE Draw $u \sim \mathcal{U}(0, 1)$
+            \IF{$u < \varepsilon$}
+                \STATE $a_k \leftarrow$ random candidate from $\texttt{candidates}$
+            \ELSE
+                \STATE $a_k \leftarrow \arg\max_{p \in \texttt{candidates}} \mathbf{w}^\top \boldsymbol{\phi}(s_k, p)$
+            \ENDIF
+            \STATE $\texttt{buffer}.\text{append}(\boldsymbol{\phi}(s_k, a_k))$
+        \ELSE
+            \STATE $a_k \leftarrow \texttt{candidates}[0]$ \COMMENT{Only one option}
+        \ENDIF
+        \STATE Execute placement: map $t_k \to a_k$
+        \STATE Apply local improvement (core swap heuristic)
+    \ENDFOR
+    \STATE $\text{SNR}_{\text{wc}} \leftarrow \texttt{evaluateSNR}(\text{complete mapping})$
+    \FOR{each $\boldsymbol{\phi}_t \in \texttt{buffer}$} \COMMENT{Monte Carlo update}
+        \STATE $\delta \leftarrow \text{SNR}_{\text{wc}} - \mathbf{w}^\top \boldsymbol{\phi}_t$
+        \STATE $\mathbf{w} \leftarrow \mathbf{w} + \alpha \cdot \delta \cdot \boldsymbol{\phi}_t$
+    \ENDFOR
+    \STATE $\varepsilon \leftarrow \max(0.05, \; 0.995 \cdot \varepsilon)$
+\ENDFOR
+\STATE Save $\mathbf{w}$ to disk
+\end{algorithmic}
+\end{algorithm}
+
+% =============================================================================
+\section{Inference Algorithm}
+% =============================================================================
+
+\subsection{Overview}
+
+During inference, the trained weight vector $\mathbf{w}$ is loaded from disk.
+The mapping algorithm proceeds identically to the baseline (Action~2), except that the expensive \texttt{predict\_best\_pos\_SNR} call is replaced by a Q-value comparison:
+
+\begin{equation}
+    a^* = \arg\max_{p \in \texttt{candidates}} Q(s, p; \mathbf{w}) = \arg\max_{p \in \texttt{candidates}} \mathbf{w}^\top \boldsymbol{\phi}(s, p)
+\end{equation}
+
+\subsection{Inference Algorithm Pseudocode}
+
+\begin{algorithm}[H]
+\caption{Q-Learning Inference for SNR-Aware Task Mapping}
+\label{alg:inference}
+\begin{algorithmic}[1]
+\REQUIRE Application graph $G$, mesh dimensions, physical layer data, trained weights $\mathbf{w}$
+\ENSURE Best mapping $M^*$ and its worst-case SNR
+\STATE Load $\mathbf{w}$ from disk
+\STATE $\text{SNR}_{\text{best}} \leftarrow -\infty$
+\FOR{each starting tile $p_0 \in \{0, 1, \ldots, R \times C - 1\}$ \textbf{in parallel}}
+    \STATE Initialize mapping: place highest-comm task at $p_0$
+    \FOR{$k = 1$ to $N - 1$}
+        \STATE Select next task $t_k$ by edge-priority ordering
+        \STATE $\texttt{candidates} \leftarrow \texttt{find\_min\_SNR\_pos}(t_k)$
+        \IF{$|\texttt{candidates}| > 1$}
+            \STATE $a_k \leftarrow \arg\max_{p \in \texttt{candidates}} \mathbf{w}^\top \boldsymbol{\phi}(s_k, p)$ \COMMENT{\textbf{O(P$\cdot$N)} replaces O(P$\cdot$N$^2 \cdot$E)}
+        \ELSE
+            \STATE $a_k \leftarrow \texttt{candidates}[0]$
+        \ENDIF
+        \STATE Execute placement: map $t_k \to a_k$
+        \STATE Apply local improvement
+    \ENDFOR
+    \STATE $\text{SNR}_k \leftarrow \texttt{evaluateSNR}(\text{complete mapping})$
+    \IF{$\text{SNR}_k > \text{SNR}_{\text{best}}$}
+        \STATE $M^* \leftarrow \text{current mapping}$, $\text{SNR}_{\text{best}} \leftarrow \text{SNR}_k$
+    \ENDIF
+\ENDFOR
+\RETURN $M^*$, $\text{SNR}_{\text{best}}$
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Multi-threaded Parallel Execution}
+
+Inference is parallelized identically to the baseline Action~2.
+The $R \times C$ starting tile positions are partitioned into chunks assigned to $T$ worker threads.
+Each thread holds a \emph{read-only reference} to the shared weight vector $\mathbf{w}$---no synchronization is needed since weights are not modified during inference.
+The only synchronization is for file output and console logging (mutex-protected).
+
+% =============================================================================
+\section{Complexity Analysis}
+% =============================================================================
+
+\subsection{Time Complexity Comparison}
+
+\begin{table}[h!]
+\centering
+\caption{Time complexity comparison between baseline Action~2 and Q-Learning optimized variants. $N$ = tasks/tiles, $E$ = edges, $P$ = candidates per step, $d$ = number of features ($d = 12$), $M$ = training episodes.}
+\label{tab:complexity}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Operation} & \textbf{Baseline (Action 2)} & \textbf{Q-Learning (Action 4)} \\
+\midrule
+Feature extraction per action & --- & $O(N)$ \\
+Q-value per action & --- & $O(d) = O(1)$ \\
+Prediction per candidate & $O(N^2 \cdot E)$ & --- \\
+\midrule
+\textbf{Per decision step} & $O(P \cdot N^2 \cdot E)$ & $O(P \cdot N)$ \\
+\textbf{Per complete mapping} & $O(P \cdot N^3 \cdot E)$ & $O(P \cdot N^2)$ \\
+\textbf{All starting positions} & $O(P \cdot N^4 \cdot E)$ & $O(P \cdot N^3)$ \\
+\midrule
+\textbf{Speedup factor} & \multicolumn{2}{c}{$O(N \cdot E)$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Numerical Example}
+
+For an $8 \times 8$ mesh ($N = 64$, $R = C = 8$) with $E = 200$ edges and average $P = 5$ candidates:
+
+\begin{table}[h!]
+\centering
+\caption{Estimated operation counts for a single complete mapping.}
+\label{tab:numerical}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Metric} & \textbf{Baseline} & \textbf{Q-Learning} \\
+\midrule
+Operations per decision & $5 \times 64^2 \times 200 = 4.10 \times 10^6$ & $5 \times 64 \times 12 = 3{,}840$ \\
+Operations per mapping & $\approx 2.62 \times 10^8$ & $\approx 2.46 \times 10^5$ \\
+Operations all start pos. & $\approx 1.68 \times 10^{10}$ & $\approx 1.57 \times 10^7$ \\
+\midrule
+\textbf{Estimated speedup} & \multicolumn{2}{c}{$\approx 1{,}068 \times$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Training Cost}
+
+Training is a one-time offline cost:
+
+\begin{equation}
+    T_{\text{train}} = M \times O(P \cdot N^2) = O(M \cdot P \cdot N^2)
+\end{equation}
+
+With default $M = 5 \times N$ episodes, the total training cost is $O(P \cdot N^3)$---comparable to a \emph{single} baseline mapping run across all starting positions. Training can be amortized: once weights are learned for an application graph, inference can be run repeatedly at negligible cost.
+
+\subsection{Space Complexity}
+
+\begin{table}[h!]
+\centering
+\caption{Space complexity comparison.}
+\label{tab:space}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Component} & \textbf{Baseline} & \textbf{Q-Learning} \\
+\midrule
+Mapping arrays (per thread) & $O(N)$ & $O(N)$ \\
+Temporary prediction arrays & $O(N)$ per candidate & None \\
+Q-function weights & None & $O(d) = O(1)$ \\
+Episode buffer (training only) & None & $O(N \cdot d)$ \\
+Memoization cache & $O(2^{16})$ & None needed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The Q-Learning approach uses slightly less memory during inference (no temporary arrays for prediction rollouts, no memoization cache) while adding only a 12-element weight vector.
+
+% =============================================================================
+\section{Architecture and Implementation Details}
+% =============================================================================
+
+\subsection{Software Architecture}
+
+The Q-Learning module is implemented as a standalone C/C++ component integrated into the existing Composite Heuristics framework:
+
+\begin{table}[h!]
+\centering
+\caption{Source file organization.}
+\label{tab:files}
+\begin{tabular}{@{}llp{7.5cm}@{}}
+\toprule
+\textbf{File} & \textbf{Type} & \textbf{Purpose} \\
+\midrule
+\texttt{qlearning.h} & Header & Agent struct, feature constants ($d = 12$, max episode steps $= 256$), experience buffer struct, function declarations \\
+\texttt{qlearning.cpp} & Implementation & Feature extraction, Q-value computation, $\varepsilon$-greedy action selection, Monte Carlo weight update, weight save/load \\
+\texttt{predictiveOptical.cpp} & Modified & New function \texttt{map\_graph\_qlearn} (Q-learning mapping variant), \texttt{ql\_worker} (thread worker for inference), choice 3/4 handlers in \texttt{main()} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Key Data Structures}
+
+\begin{lstlisting}[caption={Q-Learning agent structure.}]
+struct QLearningAgent {
+    double weights[12];        // Learned weight vector w
+    double learning_rate;      // alpha = 0.001
+    double epsilon;            // exploration rate (decaying)
+    double discount;           // gamma = 1.0
+    QLExperience episode[256]; // Episode buffer for MC update
+    int episode_len;           // Steps recorded this episode
+    int episodes_trained;      // Cumulative training count
+};
+
+struct QLExperience {
+    double features[12];       // phi(s_t, a_t) snapshot
+};
+\end{lstlisting}
+
+\subsection{Integration with Existing Heuristic Pipeline}
+
+The Q-Learning module is integrated as a \emph{drop-in replacement} for the prediction phase, preserving all other components of the baseline algorithm:
+
+\begin{enumerate}
+    \item \textbf{Candidate generation} (\texttt{find\_min\_SNR\_pos}): Unchanged. The SNR-aware heuristic still filters tile candidates based on local power loss and crosstalk evaluation. This domain knowledge is preserved.
+    \item \textbf{Candidate selection}: \textbf{Changed}. Instead of \texttt{predict\_best\_pos\_SNR} (full rollout), the Q-learning agent evaluates $Q(s, a; \mathbf{w})$ for each candidate.
+    \item \textbf{Local improvement} (\texttt{improvement}): Unchanged. Core swapping based on worst-case SNR edge still runs on partial mappings.
+    \item \textbf{Task ordering}: Unchanged. Tasks are still selected by edge-priority ordering.
+    \item \textbf{Starting position enumeration}: Unchanged. All $R \times C$ starting positions are evaluated (in parallel during inference).
+\end{enumerate}
+
+This design ensures that the Q-Learning optimization \emph{complements} rather than replaces the existing domain-specific heuristics. The heuristic provides a high-quality candidate set; Q-learning learns to pick the best among them.
+
+\subsection{Thread Safety}
+
+\begin{itemize}
+    \item \textbf{Training} (choice 3): Single-threaded. The agent's weights and episode buffer are modified sequentially.
+    \item \textbf{Inference} (choice 4): Multi-threaded. Each worker thread receives a \emph{read-only pointer} to the shared \texttt{QLearningAgent}. Since $\varepsilon = 0$ and learning rate $= 0$ during inference, no writes occur to the agent struct. Feature extraction uses only thread-local arrays and read-only shared data (graph, power loss matrix, mesh structure).
+\end{itemize}
+
+\subsection{Weight Persistence}
+
+Trained weights are saved in a human-readable text format:
+
+\begin{lstlisting}[language={},caption={Weight file format (\texttt{results/qweights\_Graph\{N\}.txt}).}]
+12 320                  // num_features, episodes_trained
+1.234567890123456e-02   // w_0 (bias)
+-5.678901234567890e-03  // w_1 (mapping progress)
+...                     // w_2 through w_10
+3.456789012345678e-03   // w_11 (max hop distance)
+5.000000000000000e-02   // final epsilon value
+\end{lstlisting}
+
+This enables:
+\begin{itemize}
+    \item \textbf{Resumable training}: Loading existing weights and continuing training with additional episodes.
+    \item \textbf{Cross-session inference}: Training once, then running fast inference in any subsequent session.
+    \item \textbf{Weight inspection}: Direct examination of learned feature importances for interpretability analysis.
+\end{itemize}
+
+% =============================================================================
+\section{Usage and Workflow}
+% =============================================================================
+
+\subsection{Compilation}
+
+\begin{lstlisting}[language=bash,caption={Compilation command.}]
+g++ -O2 -pthread predictiveOptical.cpp graph.c optical.c qlearning.cpp -lm
+\end{lstlisting}
+
+\subsection{Two-Phase Workflow}
+
+\subsubsection{Phase 1: Training (Choice 3)}
+
+\begin{lstlisting}[language=bash,caption={Training execution.}]
+# Train with default episodes (5 * total_tiles)
+./a.out 40 3
+
+# Train with custom number of episodes
+./a.out 40 3 500
+\end{lstlisting}
+
+Output: Learned weights saved to \texttt{results/qweights\_Graph40.txt}.
+Training can be resumed by re-running with choice 3; existing weights are loaded and training continues.
+
+\subsubsection{Phase 2: Inference (Choice 4)}
+
+\begin{lstlisting}[language=bash,caption={Inference execution.}]
+# Fast inference using learned Q-values (auto-detect threads)
+./a.out 40 4
+
+# Inference with custom thread count
+./a.out 40 4 8
+\end{lstlisting}
+
+Output: Best mapping and SNR saved to \texttt{results/result\_Graph40\_SNR\_QLinfer.txt}.
+
+\subsection{Comparison with Baseline}
+
+\begin{lstlisting}[language=bash,caption={Timing comparison.}]
+# Baseline: full prediction (slow)
+time ./a.out 40 2
+
+# Q-Learning: fast inference
+time ./a.out 40 4
+\end{lstlisting}
+
+% =============================================================================
+\section{Theoretical Foundations and Convergence}
+% =============================================================================
+
+\subsection{Convergence of Linear Monte Carlo Q-Learning}
+
+Under the following conditions, linear Monte Carlo Q-learning with function approximation converges to a fixed point:
+
+\begin{enumerate}
+    \item The feature vectors $\boldsymbol{\phi}(s, a)$ are linearly independent (no redundant features).
+    \item The learning rate $\alpha$ satisfies the Robbins-Monro conditions: $\sum_n \alpha_n = \infty$ and $\sum_n \alpha_n^2 < \infty$. A constant $\alpha = 0.001$ provides an approximation to this in practice.
+    \item All state-action pairs are visited infinitely often under the behavior policy (ensured by $\varepsilon$-greedy with $\varepsilon_{\min} > 0$).
+\end{enumerate}
+
+The fixed point satisfies:
+
+\begin{equation}
+    \mathbf{w}^* = \arg\min_{\mathbf{w}} \sum_{(s,a)} d(s,a) \left(Q^{\pi}(s, a) - \mathbf{w}^\top \boldsymbol{\phi}(s, a)\right)^2
+\end{equation}
+
+where $d(s,a)$ is the state-action visitation distribution under the $\varepsilon$-greedy policy and $Q^{\pi}$ is the true action-value function under policy $\pi$.
+
+\subsection{Approximation Quality vs.\ Exact Lookahead}
+
+The Q-learning approach trades exactness for speed.
+The baseline prediction phase computes the \emph{exact} greedy completion cost for each candidate, while the Q-function provides an \emph{approximate} estimate.
+The quality of this approximation depends on:
+
+\begin{itemize}
+    \item \textbf{Feature expressiveness}: Whether the 12 features capture the relevant factors for SNR prediction. The features are designed to capture communication locality, physical layer costs, and placement geometry---the primary drivers of SNR.
+    \item \textbf{Training coverage}: Whether the training episodes sufficiently explore the space of partial mappings and candidate decisions.
+    \item \textbf{Generalization}: Whether patterns learned on training episodes transfer to unseen starting positions and mapping sequences.
+\end{itemize}
+
+The local improvement phase (\texttt{improvement}), which runs \emph{after} each placement, partially compensates for sub-optimal Q-learning decisions by swapping cores to improve worst-case SNR. This provides a ``safety net'' that bounds the quality degradation.
+
+% =============================================================================
+\section{Summary of Contributions}
+% =============================================================================
+
+\begin{enumerate}
+    \item \textbf{MDP formulation} of the SNR-aware task-to-tile mapping problem as an episodic reinforcement learning task with sparse terminal reward.
+
+    \item \textbf{Domain-informed feature engineering}: A 12-dimensional feature vector that captures communication locality, power loss, crosstalk exposure, mesh geometry, and placement flexibility---all computable in $O(N)$ time.
+
+    \item \textbf{Linear Q-function approximation} that reduces the per-decision time complexity from $O(P \cdot N^2 \cdot E)$ to $O(P \cdot N)$, yielding an asymptotic speedup of $O(N \cdot E)$ and an estimated $\sim\!1000\times$ practical speedup for 64-node meshes.
+
+    \item \textbf{Hybrid heuristic-RL architecture}: The Q-learning agent operates within the existing heuristic framework, using domain heuristics for candidate generation and local improvement, while learning to make better selection decisions among candidates.
+
+    \item \textbf{Practical two-phase workflow}: Offline training (one-time cost comparable to a single baseline run) produces a persistent weight file; online inference is multi-threaded and orders of magnitude faster than the baseline.
+\end{enumerate}
+
+% =============================================================================
+% References (example entries -- replace with actual citations)
+% =============================================================================
+\begin{thebibliography}{9}
+
+\bibitem{watkins1992}
+C.~J.~C.~H. Watkins and P. Dayan, ``Q-Learning,'' \emph{Machine Learning}, vol.~8, no.~3--4, pp.~279--292, 1992.
+
+\bibitem{sutton2018}
+R.~S. Sutton and A.~G. Barto, \emph{Reinforcement Learning: An Introduction}, 2nd ed. MIT Press, 2018.
+
+\bibitem{tsitsiklis1997analysis}
+J.~N. Tsitsiklis and B. Van~Roy, ``An analysis of temporal-difference learning with function approximation,'' \emph{IEEE Transactions on Automatic Control}, vol.~42, no.~5, pp.~674--690, 1997.
+
+\bibitem{melo2008}
+F.~S. Melo, ``Convergence of Q-learning: A simple proof,'' \emph{Institute of Systems and Robotics, Tech. Rep.}, 2001.
+
+\end{thebibliography}
+
+\end{document}
