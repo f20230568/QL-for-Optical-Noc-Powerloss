@@ -1,0 +1,39 @@
+Opening Powerloss file: ./OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph8_loss.txt
+Graph file: ./App/Graph8.txt
+Tasks: 16, edges: 20, routers: 16 (4x4), start core: 7
+Mode: PDPCompo (12 threads, Zobrist memo cache)
+
+Starting Optimization (all iterations will be shown below)...
+
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -2.4390 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -2.0840 dB
+Iteration Start Tile [13]: Worst-Case Power Loss = -2.0840 dB
+Iteration Start Tile [14]: Worst-Case Power Loss = -2.0840 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -2.0090 dB
+Iteration Start Tile [12]: Worst-Case Power Loss = -2.2040 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -2.0090 dB
+Iteration Start Tile [15]: Worst-Case Power Loss = -2.1690 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -2.2040 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -2.1390 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -2.2240 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.0840 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.2040 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -2.1690 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -2.0090 dB
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.2040 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 8 (PDPCompo)
+Best Worst-Case Power Loss Found: -2.0090 dB
+Optimization time: 0.0047 s
+Evaluations: 4623 (cache hits 391, misses 4232)
+Final Mapping (Grid):
+2	3	4	15
+1	0	6	7
+14	12	5	9
+10	13	11	8
+********************************************
+
+real	0m0.006s
+user	0m0.007s
+sys	0m0.031s

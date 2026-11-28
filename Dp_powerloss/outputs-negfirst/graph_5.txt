@@ -1,0 +1,33 @@
+Graph: 5
+--------------------
+Opening Powerloss file: OpticalData_Routing/Graphs-NegativeFirst/Powerloss/appGraph5_loss.txt
+
+Starting Optimization (all iterations will be shown below)...
+
+Launching 12 threads...
+
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -4.8880 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -3.6620 dB
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -3.2600 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -4.1420 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -4.0070 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -3.3770 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -4.5430 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -5.0230 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -4.1420 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -4.1420 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -3.6620 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -3.6170 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 5
+Best Worst-Case Power Loss Found: -3.2600 dB
+Final Mapping (Grid):
+11	3	1	
+4	10	0	
+5	2	6	
+7	8	9	
+********************************************
+real 0.00
+user 0.00
+sys 0.00

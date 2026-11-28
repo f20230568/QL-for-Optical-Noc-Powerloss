@@ -1,0 +1,5 @@
+Worst-Case Power Loss: -2.038 dB
+0	2	10
+1	9	8
+3	4	7
+6	5	11

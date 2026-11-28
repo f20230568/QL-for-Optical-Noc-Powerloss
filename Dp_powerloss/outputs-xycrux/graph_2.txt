@@ -1,0 +1,33 @@
+Graph: 2
+--------------------
+Opening Powerloss file: OpticalData_Routing/XY_Crux_opticalData/opticalData/powerloss/cruxrouter/appGraph2_loss.txt
+
+Starting Optimization (all iterations will be shown below)...
+
+Launching 12 threads...
+
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -2.7220 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -2.7670 dB
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -3.0630 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.7670 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -3.0630 dB
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.7220 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -2.7220 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -2.7220 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -2.7220 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -2.3800 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.7220 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -3.0630 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 2
+Best Worst-Case Power Loss Found: -2.3800 dB
+Final Mapping (Grid):
+6	7	9	
+5	11	3	
+10	8	1	
+2	0	4	
+********************************************
+real 0.00
+user 0.00
+sys 0.00

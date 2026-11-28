@@ -1,0 +1,99 @@
+Opening Powerloss file: ./OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph42_loss.txt
+Graph file: ./App/Graph42.txt
+Tasks: 72, edges: 134, routers: 72 (8x9), start core: 4
+Mode: PDPCompo (12 threads, Zobrist memo cache)
+
+Starting Optimization (all iterations will be shown below)...
+
+Iteration Start Tile [54]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [12]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [36]: Worst-Case Power Loss = -2.9060 dB
+Iteration Start Tile [24]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [18]: Worst-Case Power Loss = -3.1120 dB
+Iteration Start Tile [66]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [48]: Worst-Case Power Loss = -3.1120 dB
+Iteration Start Tile [30]: Worst-Case Power Loss = -3.2090 dB
+Iteration Start Tile [42]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [37]: Worst-Case Power Loss = -3.1120 dB
+Iteration Start Tile [60]: Worst-Case Power Loss = -2.7000 dB
+Iteration Start Tile [19]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [55]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [25]: Worst-Case Power Loss = -3.0480 dB
+Iteration Start Tile [13]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [67]: Worst-Case Power Loss = -2.7000 dB
+Iteration Start Tile [31]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [26]: Worst-Case Power Loss = -3.2090 dB
+Iteration Start Tile [49]: Worst-Case Power Loss = -2.9060 dB
+Iteration Start Tile [14]: Worst-Case Power Loss = -3.0480 dB
+Iteration Start Tile [38]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -2.5910 dB
+Iteration Start Tile [32]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [56]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [43]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [20]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [68]: Worst-Case Power Loss = -2.9060 dB
+Iteration Start Tile [61]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [27]: Worst-Case Power Loss = -3.1120 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [15]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [39]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [33]: Worst-Case Power Loss = -3.0480 dB
+Iteration Start Tile [21]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [50]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [57]: Worst-Case Power Loss = -3.2090 dB
+Iteration Start Tile [69]: Worst-Case Power Loss = -2.7000 dB
+Iteration Start Tile [28]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [44]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [16]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [62]: Worst-Case Power Loss = -2.7000 dB
+Iteration Start Tile [40]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [34]: Worst-Case Power Loss = -3.2090 dB
+Iteration Start Tile [22]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [29]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [17]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [58]: Worst-Case Power Loss = -3.1120 dB
+Iteration Start Tile [51]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [63]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [70]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -2.8420 dB
+Iteration Start Tile [45]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [23]: Worst-Case Power Loss = -3.2090 dB
+Iteration Start Tile [41]: Worst-Case Power Loss = -2.7970 dB
+Iteration Start Tile [35]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [64]: Worst-Case Power Loss = -2.6360 dB
+Iteration Start Tile [71]: Worst-Case Power Loss = -2.5910 dB
+Iteration Start Tile [59]: Worst-Case Power Loss = -2.5910 dB
+Iteration Start Tile [46]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [52]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [65]: Worst-Case Power Loss = -2.5910 dB
+Iteration Start Tile [47]: Worst-Case Power Loss = -3.0030 dB
+Iteration Start Tile [53]: Worst-Case Power Loss = -2.7970 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 42 (PDPCompo)
+Best Worst-Case Power Loss Found: -2.5910 dB
+Optimization time: 0.0735 s
+Evaluations: 428581 (cache hits 10143, misses 418438)
+Final Mapping (Grid):
+32	6	4	9	5	0	53	33	28
+11	8	31	1	2	18	43	51	54
+24	22	10	12	44	26	25	20	3
+13	7	57	30	60	58	56	34	40
+59	23	15	14	35	64	71	63	36
+27	19	29	16	68	69	49	21	37
+39	67	62	61	50	47	48	66	45
+42	38	70	65	17	55	41	46	52
+********************************************
+
+real	0m0.076s
+user	0m0.671s
+sys	0m0.016s

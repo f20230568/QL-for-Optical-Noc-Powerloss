@@ -1,0 +1,8 @@
+Mode: PDPCompo
+Worst-Case Power Loss: -1.6610 dB
+Optimization time: 0.0068 s
+1	0	11	10	17	16
+2	4	12	15	18	20
+3	6	13	14	22	19
+7	5	24	25	23	21
+9	8	26	27	28	29

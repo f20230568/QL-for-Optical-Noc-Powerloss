@@ -1,0 +1,40 @@
+Opening Powerloss file: ./OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph2_loss.txt
+Note: power-loss data is for 16 routers; mesh changed from 4x3 to 4x4
+Graph file: ./App/Graph2.txt
+Tasks: 12, edges: 13, routers: 16 (4x4), start core: 4
+Mode: PDPCompo (12 threads, Zobrist memo cache)
+
+Starting Optimization (all iterations will be shown below)...
+
+Iteration Start Tile [10]: Worst-Case Power Loss = -2.2640 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -2.1840 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -2.0040 dB
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -2.6240 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -2.3040 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -2.6240 dB
+Iteration Start Tile [15]: Worst-Case Power Loss = -2.2640 dB
+Iteration Start Tile [12]: Worst-Case Power Loss = -2.2640 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -2.6690 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -2.1840 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.2640 dB
+Iteration Start Tile [13]: Worst-Case Power Loss = -2.3190 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -2.1690 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.2640 dB
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.2640 dB
+Iteration Start Tile [14]: Worst-Case Power Loss = -2.2640 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 2 (PDPCompo)
+Best Worst-Case Power Loss Found: -2.0040 dB
+Optimization time: 0.0023 s
+Evaluations: 3075 (cache hits 346, misses 2729)
+Final Mapping (Grid):
+5	3	0	7
+2	4	10	6
+8	1	9	11
+X	X	X	X
+********************************************
+
+real	0m0.004s
+user	0m0.016s
+sys	0m0.000s

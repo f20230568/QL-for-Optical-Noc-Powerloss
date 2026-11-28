@@ -1,0 +1,5 @@
+Error: ./App/Graph52.txt ended early: read 6543 of 6561 values for a 81x81 matrix (a row is probably short)
+
+real	0m0.001s
+user	0m0.000s
+sys	0m0.001s

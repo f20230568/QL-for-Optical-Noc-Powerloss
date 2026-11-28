@@ -1,0 +1,47 @@
+Opening Powerloss file: ./OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph12_loss.txt
+Graph file: ./App/Graph12.txt
+Tasks: 24, edges: 21, routers: 24 (4x6), start core: 11
+Mode: PDPCompo (12 threads, Zobrist memo cache)
+
+Starting Optimization (all iterations will be shown below)...
+
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -1.7850 dB
+Iteration Start Tile [16]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [18]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [20]: Worst-Case Power Loss = -2.2300 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.1900 dB
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -2.2300 dB
+Iteration Start Tile [21]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [17]: Worst-Case Power Loss = -1.7500 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [14]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [19]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [22]: Worst-Case Power Loss = -1.7500 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -2.1900 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [15]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [23]: Worst-Case Power Loss = -1.7850 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [12]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [13]: Worst-Case Power Loss = -2.1100 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 12 (PDPCompo)
+Best Worst-Case Power Loss Found: -1.7500 dB
+Optimization time: 0.0067 s
+Evaluations: 15262 (cache hits 872, misses 14390)
+Final Mapping (Grid):
+21	20	18	17	16	15
+22	19	5	4	3	14
+23	7	6	2	10	13
+9	8	0	1	11	12
+********************************************
+
+real	0m0.008s
+user	0m0.045s
+sys	0m0.000s

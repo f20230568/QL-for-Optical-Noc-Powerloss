@@ -1,0 +1,35 @@
+Opening Powerloss file: ./OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph6_loss.txt
+Graph file: ./App/Graph6.txt
+Tasks: 12, edges: 12, routers: 12 (4x3), start core: 4
+Mode: PDPCompo (12 threads, Zobrist memo cache)
+
+Starting Optimization (all iterations will be shown below)...
+
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.3380 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -2.3380 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -2.3780 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -2.3780 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -2.3780 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.3930 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -2.0780 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -1.8980 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -2.0780 dB
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -2.3780 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -2.3780 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.3750 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 6 (PDPCompo)
+Best Worst-Case Power Loss Found: -1.8980 dB
+Optimization time: 0.0026 s
+Evaluations: 1973 (cache hits 208, misses 1765)
+Final Mapping (Grid):
+5	6	9
+1	2	8
+0	7	10
+4	3	11
+********************************************
+
+real	0m0.004s
+user	0m0.002s
+sys	0m0.015s

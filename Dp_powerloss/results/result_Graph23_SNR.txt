@@ -1,0 +1,4 @@
+Mapping Cost (SNR)= 43.162
+Powerloss= -4.303
+Mapping Cost (SNR)= 43.162
+Powerloss= -4.303

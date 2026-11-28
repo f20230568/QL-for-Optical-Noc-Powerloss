@@ -1,0 +1,47 @@
+Opening Powerloss file: ./OpticalData_Routing/Graphs-OddEven/powerloss/appGraph12_loss.txt
+Graph file: ./App/Graph12.txt
+Tasks: 24, edges: 21, routers: 24 (4x6), start core: 11
+Mode: PDPCompo (12 threads, Zobrist memo cache)
+
+Starting Optimization (all iterations will be shown below)...
+
+Iteration Start Tile [ 4]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [10]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [22]: Worst-Case Power Loss = -1.7500 dB
+Iteration Start Tile [18]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [ 8]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [ 5]: Worst-Case Power Loss = -2.0180 dB
+Iteration Start Tile [20]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [ 0]: Worst-Case Power Loss = -1.7850 dB
+Iteration Start Tile [11]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [12]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [14]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [16]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [21]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [19]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [23]: Worst-Case Power Loss = -1.8700 dB
+Iteration Start Tile [ 9]: Worst-Case Power Loss = -1.8700 dB
+Iteration Start Tile [ 1]: Worst-Case Power Loss = -2.0180 dB
+Iteration Start Tile [13]: Worst-Case Power Loss = -2.1900 dB
+Iteration Start Tile [15]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [17]: Worst-Case Power Loss = -1.7050 dB
+Iteration Start Tile [ 6]: Worst-Case Power Loss = -2.1100 dB
+Iteration Start Tile [ 2]: Worst-Case Power Loss = -1.9300 dB
+Iteration Start Tile [ 7]: Worst-Case Power Loss = -2.2300 dB
+Iteration Start Tile [ 3]: Worst-Case Power Loss = -2.0180 dB
+
+********************************************
+FINAL RESULTS FOR GRAPH 12 (PDPCompo)
+Best Worst-Case Power Loss Found: -1.7050 dB
+Optimization time: 0.0057 s
+Evaluations: 15290 (cache hits 897, misses 14393)
+Final Mapping (Grid):
+0	21	20	19	16	15
+1	22	23	18	17	14
+2	5	7	6	10	13
+3	4	8	9	11	12
+********************************************
+
+real	0m0.007s
+user	0m0.003s
+sys	0m0.036s
