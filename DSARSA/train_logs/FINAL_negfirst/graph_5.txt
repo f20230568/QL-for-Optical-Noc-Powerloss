@@ -1,0 +1,74 @@
+Graph 5: 12 tasks on a 4x3 mesh (12 cores)
+Graph 5: 12 task slots, 4x3 mesh, 22 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph5_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph5_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph5_crosstalk.txt
+Training Q-learning for 5000 episodes...
+Episode     0 | PL -4.1420 dB | best -4.1420 dB | eps 0.298
+Episode   100 | PL -4.1420 dB | best -2.8150 dB | eps 0.181
+Episode   200 | PL -4.5430 dB | best -2.8150 dB | eps 0.110
+Episode   300 | PL -4.1420 dB | best -2.8150 dB | eps 0.066
+Episode   400 | PL -4.1420 dB | best -2.8150 dB | eps 0.050
+Episode   500 | PL -4.1420 dB | best -2.8150 dB | eps 0.050
+Episode   600 | PL -3.6970 dB | best -2.8150 dB | eps 0.050
+Episode   700 | PL -3.6170 dB | best -2.8150 dB | eps 0.050
+Episode   800 | PL -4.5430 dB | best -2.8150 dB | eps 0.050
+Episode   900 | PL -3.6970 dB | best -2.8150 dB | eps 0.050
+Episode  1000 | PL -3.6970 dB | best -2.8150 dB | eps 0.050
+Episode  1100 | PL -4.5430 dB | best -2.8150 dB | eps 0.050
+Episode  1200 | PL -4.1420 dB | best -2.8150 dB | eps 0.050
+Episode  1300 | PL -3.6970 dB | best -2.7350 dB | eps 0.050
+Episode  1400 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  1500 | PL -3.6970 dB | best -2.7350 dB | eps 0.050
+Episode  1600 | PL -3.6970 dB | best -2.7350 dB | eps 0.050
+Episode  1700 | PL -3.6970 dB | best -2.7350 dB | eps 0.050
+Episode  1800 | PL -3.6170 dB | best -2.7350 dB | eps 0.050
+Episode  1900 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  2000 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  2100 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  2200 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  2300 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  2400 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  2500 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  2600 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  2700 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  2800 | PL -3.6170 dB | best -2.7350 dB | eps 0.050
+Episode  2900 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  3000 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  3100 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  3200 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  3300 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  3400 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  3500 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  3600 | PL -3.6970 dB | best -2.7350 dB | eps 0.050
+Episode  3700 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  3800 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  3900 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  4000 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  4100 | PL -3.6970 dB | best -2.7350 dB | eps 0.050
+Episode  4200 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  4300 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  4400 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  4500 | PL -5.0230 dB | best -2.7350 dB | eps 0.050
+Episode  4600 | PL -4.5430 dB | best -2.7350 dB | eps 0.050
+Episode  4700 | PL -4.1420 dB | best -2.7350 dB | eps 0.050
+Episode  4800 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  4900 | PL -3.2600 dB | best -2.7350 dB | eps 0.050
+Episode  4999 | PL -3.6170 dB | best -2.7350 dB | eps 0.050
+Weights saved to results/qweights_ploss_OpticalData_Routing_Graphs-NegativeFirst_Graph5.txt
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-NegativeFirst_Graph5_train.txt
+
+Optimization Complete (Q-learning, training, best from training).
+Best Worst-Case Power Loss: -2.7350 dB
+SNR at this Power Loss: 8.9632 dB
+
+Mapping: 
+[   6] [   3] [   8] 
+[   0] [   1] [   5] 
+[  10] [   4] [   7] 
+[   2] [  11] [   9] 
+
+real	0m0.045s
+user	0m0.045s
+sys	0m0.000s

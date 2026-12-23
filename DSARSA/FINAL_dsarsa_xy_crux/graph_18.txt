@@ -1,0 +1,92 @@
+Error: cannot open validcomm file OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph18_valid.txt
+Error: cannot open crosstalk file OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph18_crosstalk.txt
+Warning: crosstalk data incomplete - reported SNR values are not reliable.
+Graph 18: 64 tasks on a 8x8 mesh (64 cores)
+Graph 18: 64 task slots, 8x8 mesh, 91 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph18_loss.txt
+Start   0 | DSARSA PL   -3.0030 | Greedy PL   -4.0250
+Start   1 | DSARSA PL   -3.6840 | Greedy PL   -4.0250
+Start   2 | DSARSA PL   -4.7060 | Greedy PL   -3.2840
+Start   3 | DSARSA PL   -5.0460 | Greedy PL   -3.2840
+Start   4 | DSARSA PL   -3.1780 | Greedy PL   -3.3430
+Start   5 | DSARSA PL   -2.6920 | Greedy PL   -3.3640
+Start   6 | DSARSA PL   -3.5190 | Greedy PL   -4.3650
+Start   7 | DSARSA PL   -3.6840 | Greedy PL   -3.2840
+Start   8 | DSARSA PL   -3.9400 | Greedy PL   -4.3650
+Start   9 | DSARSA PL   -2.8430 | Greedy PL   -3.9400
+Start  10 | DSARSA PL   -3.0030 | Greedy PL   -4.0250
+Start  11 | DSARSA PL   -4.3650 | Greedy PL   -4.7060
+Start  12 | DSARSA PL   -4.7060 | Greedy PL   -5.0460
+Start  13 | DSARSA PL   -3.1830 | Greedy PL   -4.9020
+Start  14 | DSARSA PL   -3.9400 | Greedy PL   -4.0250
+Start  15 | DSARSA PL   -3.2840 | Greedy PL   -3.0030
+Start  16 | DSARSA PL   -2.9180 | Greedy PL   -3.6840
+Start  17 | DSARSA PL   -3.8650 | Greedy PL   -2.8430
+Start  18 | DSARSA PL   -3.5990 | Greedy PL   -3.5190
+Start  19 | DSARSA PL   -4.2000 | Greedy PL   -3.6840
+Start  20 | DSARSA PL   -4.7060 | Greedy PL   -4.0250
+Start  21 | DSARSA PL   -2.6920 | Greedy PL   -4.0450
+Start  22 | DSARSA PL   -3.8600 | Greedy PL   -4.3650
+Start  23 | DSARSA PL   -3.1780 | Greedy PL   -4.1200
+Start  24 | DSARSA PL   -3.1780 | Greedy PL   -3.3430
+Start  25 | DSARSA PL   -4.3810 | Greedy PL   -4.6410
+Start  26 | DSARSA PL   -3.9400 | Greedy PL   -2.9430
+Start  27 | DSARSA PL   -3.3430 | Greedy PL   -3.6840
+Start  28 | DSARSA PL   -5.0460 | Greedy PL   -3.5240
+Start  29 | DSARSA PL   -4.3650 | Greedy PL   -3.5240
+Start  30 | DSARSA PL   -3.3430 | Greedy PL   -3.6840
+Start  31 | DSARSA PL   -3.3430 | Greedy PL   -4.0250
+Start  32 | DSARSA PL   -3.1830 | Greedy PL   -3.5990
+Start  33 | DSARSA PL   -2.9180 | Greedy PL   -3.3430
+Start  34 | DSARSA PL   -3.6840 | Greedy PL   -3.1830
+Start  35 | DSARSA PL   -3.7050 | Greedy PL   -3.7850
+Start  36 | DSARSA PL   -4.9820 | Greedy PL   -5.0460
+Start  37 | DSARSA PL   -3.0030 | Greedy PL   -5.0460
+Start  38 | DSARSA PL   -5.0460 | Greedy PL   -4.3650
+Start  39 | DSARSA PL   -2.9430 | Greedy PL   -4.3650
+Start  40 | DSARSA PL   -3.9650 | Greedy PL   -3.5240
+Start  41 | DSARSA PL   -2.9430 | Greedy PL   -3.4390
+Start  42 | DSARSA PL   -3.6840 | Greedy PL   -3.9650
+Start  43 | DSARSA PL   -3.2840 | Greedy PL   -2.9430
+Start  44 | DSARSA PL   -2.6030 | Greedy PL   -3.3430
+Start  45 | DSARSA PL   -4.3650 | Greedy PL   -5.3870
+Start  46 | DSARSA PL   -4.7060 | Greedy PL   -3.6840
+Start  47 | DSARSA PL   -3.1030 | Greedy PL   -3.6840
+Start  48 | DSARSA PL   -3.5240 | Greedy PL   -4.9820
+Start  49 | DSARSA PL   -3.8600 | Greedy PL   -2.9430
+Start  50 | DSARSA PL   -4.9020 | Greedy PL   -2.9430
+Start  51 | DSARSA PL   -2.6920 | Greedy PL   -3.5240
+Start  52 | DSARSA PL   -3.3430 | Greedy PL   -3.4440
+Start  53 | DSARSA PL   -3.1030 | Greedy PL   -3.0030
+Start  54 | DSARSA PL   -3.1030 | Greedy PL   -4.0250
+Start  55 | DSARSA PL   -4.0250 | Greedy PL   -5.0460
+Start  56 | DSARSA PL   -2.9430 | Greedy PL   -2.9430
+Start  57 | DSARSA PL   -3.1030 | Greedy PL   -3.2580
+Start  58 | DSARSA PL   -3.0030 | Greedy PL   -3.2580
+Start  59 | DSARSA PL   -3.2840 | Greedy PL   -3.2840
+Start  60 | DSARSA PL   -3.3430 | Greedy PL   -3.3430
+Start  61 | DSARSA PL   -4.0250 | Greedy PL   -3.3430
+Start  62 | DSARSA PL   -4.0250 | Greedy PL   -3.6840
+Start  63 | DSARSA PL   -3.0030 | Greedy PL   -3.2840
+Best Deep SARSA construction (before any refinement): -2.6030 dB
+Best before perturbation search: -2.4320 dB (from greedy)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-XY-Crux_Graph18_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from greedy + perturbation search).
+Best Worst-Case Power Loss: -2.2370 dB
+SNR at this Power Loss: 100.0000 dB
+
+Mapping: 
+[  49] [  16] [  46] [  19] [  48] [  47] [  50] [  59] 
+[   8] [  12] [  60] [  32] [  62] [  63] [  55] [  61] 
+[  11] [  24] [  17] [   6] [  29] [  57] [  51] [  58] 
+[   9] [  10] [  18] [  14] [  13] [  54] [  39] [  53] 
+[   3] [   5] [   4] [  15] [  27] [  30] [  56] [  52] 
+[   0] [   1] [  20] [  23] [  21] [  40] [  28] [  25] 
+[   7] [   2] [  31] [  22] [  44] [  26] [  36] [  34] 
+[  33] [  45] [  43] [  42] [  37] [  35] [  41] [  38] 
+
+real	0m2.475s
+user	0m2.474s
+sys	0m0.000s

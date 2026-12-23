@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-WestFirst
+Mode infer
+SelectedFrom Q-learning
+WorstPowerLoss_dB -5.950000
+SNR_dB 1.223501
+Mapping (row-major, task per tile, -1 = empty)
+35	34	33	21	17	32	23	31
+15	59	10	19	2	22	3	30
+13	47	46	20	54	55	16	28
+9	51	11	50	1	40	41	5
+14	45	48	52	0	53	43	38
+58	57	49	56	18	7	42	36
+63	8	44	25	62	6	4	29
+12	27	61	26	39	24	37	60

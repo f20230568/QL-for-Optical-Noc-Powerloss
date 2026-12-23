@@ -15,6 +15,9 @@
 #
 # Usage: bash run_dp.sh [threads]
 #   MODE=1 Compo, 2 PDPCompo (default), 3 PCompo, 4 DPCompo, e.g. MODE=1 bash run_dp.sh
+#   Each mode writes to its own folders: FINAL_DP_<routing> for PDPCompo,
+#   FINAL_DP_<routing>_compo / _pcompo / _dpcompo for the others.
+#   All four modes:  for m in 1 2 3 4; do MODE=$m bash run_dp.sh; done
 
 # Data folders (inside OpticalData_Routing/) and matching output folders.
 # Output folders are separate from the Q-learning FINAL_* folders so neither
@@ -26,6 +29,13 @@ OUTPUT_DIRS=("FINAL_DP_oddeven" "FINAL_DP_negfirst" "FINAL_DP_westfirst" "FINAL_
 graphs=(1 2 3 4 5 6 7 8 12 13 14 18 19 20 21 22 23 40 41 50 51 52 64 100 101 102 103 104 105 106 107 108 112 117 42 62 110 113 118)  # <-- modify as needed
 
 MODE="${MODE:-2}"
+case "$MODE" in
+    1) MODE_TAG="_compo" ;;
+    2) MODE_TAG="" ;;          # PDPCompo keeps the plain folder names
+    3) MODE_TAG="_pcompo" ;;
+    4) MODE_TAG="_dpcompo" ;;
+    *) echo "MODE must be 1, 2, 3 or 4"; exit 1 ;;
+esac
 THREADS="$1"     # optional; empty = all hardware threads
 
 # Where App/ and OpticalData_Routing/ are
@@ -72,7 +82,7 @@ declare -A missing_count
 
 for i in "${!HEURISTICS[@]}"; do
     FOLDER="${HEURISTICS[$i]}"
-    OUTPUT_DIR="${OUTPUT_DIRS[$i]}"
+    OUTPUT_DIR="${OUTPUT_DIRS[$i]}${MODE_TAG}"
     DATA_DIR="$DATA_ROOT/OpticalData_Routing/$FOLDER"
 
     echo "============================================="

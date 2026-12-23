@@ -1,0 +1,36 @@
+Graph 103: 64 tasks on a 8x8 mesh (64 cores)
+Graph 103: 64 task slots, 8x8 mesh, 276 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-OddEven
+Power loss file : OpticalData_Routing/Graphs-OddEven/powerloss/appGraph103_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph103_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph103_crosstalk.txt
+Training Deep SARSA for 500 episodes...
+Episode     0 | PL -11.1230 dB | best -11.1230 dB | eps 0.298
+Episode   100 | PL -10.5980 dB | best -7.5960 dB | eps 0.181
+Episode   200 | PL -10.8230 dB | best -7.0700 dB | eps 0.110
+Eval after   250 episodes | greedy policy best -7.3560 dB, mean -9.7747 dB  <- kept
+Episode   300 | PL -10.5980 dB | best -7.0700 dB | eps 0.066
+Episode   400 | PL -11.1230 dB | best -7.0700 dB | eps 0.050
+Episode   499 | PL -8.8710 dB | best -7.0700 dB | eps 0.050
+Eval after   500 episodes | greedy policy best -7.5960 dB, mean -9.8608 dB
+Keeping the weights from episode 250 (greedy policy best -7.3560 dB, mean -9.7747 dB)
+Weights saved to results/dsarsa_ploss_OpticalData_Routing_Graphs-OddEven_Graph103.txt
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-OddEven_Graph103_train.txt
+
+Optimization Complete (Deep SARSA, training, best from training).
+Best Worst-Case Power Loss: -7.0700 dB
+SNR at this Power Loss: -1.6055 dB
+
+Mapping: 
+[  60] [  59] [  30] [  58] [  63] [  37] [  36] [  32] 
+[  31] [  29] [  51] [  61] [  48] [  24] [  27] [  28] 
+[  47] [   5] [  54] [  26] [  49] [  53] [  25] [  38] 
+[   4] [  41] [  50] [   1] [  62] [  52] [  17] [  39] 
+[  42] [   6] [  56] [  55] [   0] [  20] [  34] [  35] 
+[  45] [  44] [   7] [  40] [  57] [  18] [  16] [  33] 
+[   3] [  43] [  11] [   8] [  19] [  23] [   9] [  15] 
+[  12] [  46] [   2] [  22] [  21] [  10] [  13] [  14] 
+
+real	0m3.151s
+user	0m3.083s
+sys	0m0.068s

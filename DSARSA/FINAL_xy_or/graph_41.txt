@@ -1,0 +1,99 @@
+Graph 41: 72 tasks on a 8x9 mesh (72 cores)
+Graph 41: 72 task slots, 8x9 mesh, 135 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+Power loss file : OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph41_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph41_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph41_crosstalk.txt
+Start   0 | QL PL   -9.5670 | Greedy PL   -8.8210
+Start   1 | QL PL   -9.5670 | Greedy PL   -8.8210
+Start   2 | QL PL   -5.8370 | Greedy PL   -8.0750
+Start   3 | QL PL   -7.3290 | Greedy PL   -7.3290
+Start   4 | QL PL   -6.8490 | Greedy PL  -10.3130
+Start   5 | QL PL   -7.3290 | Greedy PL   -9.5670
+Start   6 | QL PL   -6.2830 | Greedy PL   -7.0290
+Start   7 | QL PL   -8.0750 | Greedy PL   -6.8490
+Start   8 | QL PL   -7.3290 | Greedy PL   -7.6300
+Start   9 | QL PL   -7.7750 | Greedy PL   -9.5670
+Start  10 | QL PL  -11.0590 | Greedy PL   -6.1380
+Start  11 | QL PL   -7.3290 | Greedy PL   -9.5670
+Start  12 | QL PL   -6.2830 | Greedy PL  -11.0590
+Start  13 | QL PL   -6.5830 | Greedy PL  -10.3130
+Start  14 | QL PL   -7.6300 | Greedy PL   -7.6300
+Start  15 | QL PL   -7.0290 | Greedy PL   -9.1220
+Start  16 | QL PL   -7.3290 | Greedy PL   -6.8840
+Start  17 | QL PL   -9.5670 | Greedy PL   -6.5830
+Start  18 | QL PL   -8.0750 | Greedy PL   -9.1220
+Start  19 | QL PL   -6.5830 | Greedy PL   -6.8840
+Start  20 | QL PL   -7.3290 | Greedy PL   -8.8210
+Start  21 | QL PL  -10.3130 | Greedy PL   -8.8210
+Start  22 | QL PL  -11.0590 | Greedy PL   -6.5830
+Start  23 | QL PL   -7.7750 | Greedy PL   -6.5830
+Start  24 | QL PL   -5.8370 | Greedy PL   -9.1220
+Start  25 | QL PL   -8.3760 | Greedy PL   -9.8680
+Start  26 | QL PL   -7.3290 | Greedy PL   -6.8840
+Start  27 | QL PL   -8.3760 | Greedy PL   -8.0750
+Start  28 | QL PL   -7.0290 | Greedy PL   -6.7180
+Start  29 | QL PL   -6.5830 | Greedy PL   -8.0750
+Start  30 | QL PL   -6.8840 | Greedy PL   -6.1380
+Start  31 | QL PL   -7.0290 | Greedy PL   -6.8840
+Start  32 | QL PL   -6.5830 | Greedy PL   -8.0750
+Start  33 | QL PL  -11.0590 | Greedy PL   -6.8840
+Start  34 | QL PL   -9.5670 | Greedy PL   -6.8840
+Start  35 | QL PL  -11.0590 | Greedy PL   -7.3290
+Start  36 | QL PL   -6.8840 | Greedy PL   -8.8210
+Start  37 | QL PL   -9.5670 | Greedy PL   -8.0750
+Start  38 | QL PL  -11.0590 | Greedy PL   -7.6300
+Start  39 | QL PL   -8.0750 | Greedy PL   -7.3290
+Start  40 | QL PL   -7.0290 | Greedy PL   -9.5670
+Start  41 | QL PL   -7.3290 | Greedy PL   -6.5830
+Start  42 | QL PL   -8.8210 | Greedy PL   -8.3760
+Start  43 | QL PL   -7.3290 | Greedy PL   -6.8490
+Start  44 | QL PL   -6.4630 | Greedy PL  -11.0590
+Start  45 | QL PL   -8.8210 | Greedy PL   -7.3290
+Start  46 | QL PL   -7.6300 | Greedy PL   -7.6300
+Start  47 | QL PL   -6.2830 | Greedy PL   -8.0750
+Start  48 | QL PL   -6.1380 | Greedy PL   -9.5670
+Start  49 | QL PL  -10.3130 | Greedy PL   -6.5830
+Start  50 | QL PL   -7.3290 | Greedy PL   -6.2830
+Start  51 | QL PL   -9.5670 | Greedy PL   -9.1220
+Start  52 | QL PL   -7.3290 | Greedy PL   -6.5830
+Start  53 | QL PL   -7.6300 | Greedy PL   -7.3290
+Start  54 | QL PL   -8.3760 | Greedy PL   -7.6300
+Start  55 | QL PL   -6.5830 | Greedy PL   -7.6300
+Start  56 | QL PL   -6.7180 | Greedy PL   -6.8840
+Start  57 | QL PL   -9.5670 | Greedy PL   -8.3760
+Start  58 | QL PL   -6.8840 | Greedy PL   -6.4630
+Start  59 | QL PL   -6.5830 | Greedy PL  -10.6140
+Start  60 | QL PL   -8.0750 | Greedy PL   -8.3760
+Start  61 | QL PL   -8.0750 | Greedy PL   -6.8840
+Start  62 | QL PL  -10.3130 | Greedy PL   -8.8210
+Start  63 | QL PL   -9.5670 | Greedy PL   -8.3760
+Start  64 | QL PL   -8.8210 | Greedy PL   -6.7180
+Start  65 | QL PL   -6.8840 | Greedy PL   -8.0750
+Start  66 | QL PL   -7.3290 | Greedy PL  -10.6140
+Start  67 | QL PL   -7.3290 | Greedy PL   -6.7180
+Start  68 | QL PL   -6.8840 | Greedy PL   -6.8490
+Start  69 | QL PL   -6.5830 | Greedy PL   -7.5950
+Start  70 | QL PL  -10.3130 | Greedy PL   -9.5670
+Start  71 | QL PL   -9.5670 | Greedy PL   -8.8210
+Best Q-learning construction (before any refinement): -5.8370 dB
+Best before perturbation search: -3.9000 dB (from greedy)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-OR_Graph41_infer.txt
+
+Optimization Complete (Q-learning, inference, best from greedy + perturbation search).
+Best Worst-Case Power Loss: -3.1540 dB
+SNR at this Power Loss: 3.1757 dB
+
+Mapping: 
+[  55] [  41] [  50] [  31] [   8] [  61] [  21] [  24] [  39] 
+[  38] [  62] [  70] [  59] [  30] [  22] [  18] [  69] [  11] 
+[  48] [  37] [  67] [   0] [  29] [   4] [   1] [   5] [   2] 
+[  49] [  14] [  13] [   7] [  10] [   9] [  26] [  44] [  64] 
+[  27] [  57] [  65] [  17] [  68] [   3] [  12] [  56] [  43] 
+[  60] [  35] [  28] [  63] [  15] [   6] [  20] [  40] [  25] 
+[  42] [  19] [  16] [  23] [  47] [  66] [  58] [  32] [  34] 
+[  51] [  52] [  54] [  53] [  71] [  36] [  45] [  33] [  46] 
+
+real	0m11.419s
+user	0m11.342s
+sys	0m0.076s

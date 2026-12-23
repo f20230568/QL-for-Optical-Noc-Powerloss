@@ -1,0 +1,79 @@
+Error: cannot open validcomm file OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph108_valid.txt
+Warning: crosstalk data incomplete - reported SNR values are not reliable.
+Graph 108: 64 tasks on a 8x8 mesh (64 cores)
+Graph 108: 64 task slots, 8x8 mesh, 2016 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph108_loss.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph108_crosstalk.txt
+Training Q-learning for 5000 episodes...
+Episode     0 | PL -4.3480 dB | best -4.3480 dB | eps 0.298
+Episode   100 | PL -4.3480 dB | best -4.3480 dB | eps 0.181
+Episode   200 | PL -4.4070 dB | best -4.3480 dB | eps 0.110
+Episode   300 | PL -4.4070 dB | best -4.3480 dB | eps 0.066
+Episode   400 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode   500 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode   600 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode   700 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode   800 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode   900 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  1000 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  1100 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  1200 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  1300 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  1400 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  1500 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  1600 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  1700 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  1800 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  1900 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  2000 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  2100 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  2200 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  2300 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  2400 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  2500 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  2600 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  2700 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  2800 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  2900 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  3000 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  3100 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  3200 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  3300 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  3400 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  3500 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  3600 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  3700 | PL -4.3480 dB | best -4.3480 dB | eps 0.050
+Episode  3800 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  3900 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4000 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  4100 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  4200 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4300 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4400 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4500 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Episode  4600 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4700 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4800 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4900 | PL -4.6180 dB | best -4.3480 dB | eps 0.050
+Episode  4999 | PL -4.4070 dB | best -4.3480 dB | eps 0.050
+Weights saved to results/qweights_ploss_OpticalData_Routing_Graphs-XY-Crux_Graph108.txt
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-Crux_Graph108_train.txt
+
+Optimization Complete (Q-learning, training, best from training).
+Best Worst-Case Power Loss: -4.3480 dB
+SNR at this Power Loss: 100.0000 dB
+
+Mapping: 
+[  62] [  24] [  41] [  57] [  49] [  58] [  46] [  44] 
+[  36] [  53] [  27] [  19] [  37] [  54] [  40] [  38] 
+[   9] [  63] [  61] [  60] [  51] [  39] [  56] [  48] 
+[  47] [   5] [  55] [  45] [  59] [  35] [  50] [  32] 
+[   3] [  21] [   7] [  13] [  17] [  31] [  52] [  34] 
+[  14] [  11] [  43] [   0] [  29] [  25] [  30] [  10] 
+[   4] [   8] [  23] [  12] [  33] [  20] [  18] [  26] 
+[   2] [  22] [  28] [  15] [   1] [   6] [  42] [  16] 
+
+real	0m11.930s
+user	0m11.889s
+sys	0m0.040s

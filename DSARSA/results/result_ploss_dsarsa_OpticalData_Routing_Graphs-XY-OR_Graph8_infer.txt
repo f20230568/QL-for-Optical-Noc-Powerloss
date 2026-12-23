@@ -1,0 +1,10 @@
+DataDir OpticalData_Routing/Graphs-XY-OR
+Mode infer
+SelectedFrom Deep SARSA + perturbation search
+WorstPowerLoss_dB -1.859000
+SNR_dB 13.290457
+Mapping (row-major, task per tile, -1 = empty)
+9	8	11	10
+7	5	12	14
+6	4	13	0
+15	3	2	1

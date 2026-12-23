@@ -1,0 +1,99 @@
+Graph 40: 72 tasks on a 8x9 mesh (72 cores)
+Graph 40: 72 task slots, 8x9 mesh, 135 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph40_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph40_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph40_crosstalk.txt
+Start   0 | DQL PL   -8.8210 | Greedy PL   -8.8210
+Start   1 | DQL PL   -8.0750 | Greedy PL   -8.8210
+Start   2 | DQL PL   -8.0750 | Greedy PL   -8.8210
+Start   3 | DQL PL   -7.3290 | Greedy PL  -10.3130
+Start   4 | DQL PL   -8.0750 | Greedy PL  -10.3130
+Start   5 | DQL PL   -6.7180 | Greedy PL  -10.3130
+Start   6 | DQL PL  -11.0590 | Greedy PL   -7.3290
+Start   7 | DQL PL   -5.8520 | Greedy PL   -8.8210
+Start   8 | DQL PL   -6.5830 | Greedy PL   -8.8210
+Start   9 | DQL PL   -8.8210 | Greedy PL   -6.7180
+Start  10 | DQL PL  -11.8050 | Greedy PL   -8.8210
+Start  11 | DQL PL   -9.5670 | Greedy PL  -10.3130
+Start  12 | DQL PL   -6.7180 | Greedy PL   -8.0750
+Start  13 | DQL PL   -5.9720 | Greedy PL   -9.5670
+Start  14 | DQL PL   -8.8210 | Greedy PL   -7.3290
+Start  15 | DQL PL   -8.0750 | Greedy PL  -11.0590
+Start  16 | DQL PL  -10.3130 | Greedy PL   -7.3290
+Start  17 | DQL PL   -8.0750 | Greedy PL   -6.5640
+Start  18 | DQL PL   -6.7180 | Greedy PL   -6.7180
+Start  19 | DQL PL   -5.6430 | Greedy PL   -8.8210
+Start  20 | DQL PL   -6.5410 | Greedy PL   -9.5670
+Start  21 | DQL PL   -5.9720 | Greedy PL   -8.0750
+Start  22 | DQL PL   -8.0750 | Greedy PL   -7.3290
+Start  23 | DQL PL   -8.8210 | Greedy PL   -9.5670
+Start  24 | DQL PL   -7.3290 | Greedy PL  -10.3130
+Start  25 | DQL PL   -8.0750 | Greedy PL   -7.3290
+Start  26 | DQL PL   -8.0750 | Greedy PL   -6.2230
+Start  27 | DQL PL   -9.5670 | Greedy PL   -9.5670
+Start  28 | DQL PL   -8.8210 | Greedy PL   -8.8210
+Start  29 | DQL PL   -8.8210 | Greedy PL   -8.0750
+Start  30 | DQL PL   -6.0580 | Greedy PL   -8.0750
+Start  31 | DQL PL   -6.5830 | Greedy PL   -8.0750
+Start  32 | DQL PL   -8.8210 | Greedy PL  -10.3130
+Start  33 | DQL PL   -5.8370 | Greedy PL   -7.3290
+Start  34 | DQL PL   -6.3090 | Greedy PL   -7.3290
+Start  35 | DQL PL   -8.0750 | Greedy PL   -7.3290
+Start  36 | DQL PL   -6.5830 | Greedy PL   -8.0750
+Start  37 | DQL PL   -7.7150 | Greedy PL   -8.8210
+Start  38 | DQL PL   -7.3290 | Greedy PL   -9.5670
+Start  39 | DQL PL   -8.0750 | Greedy PL   -8.8210
+Start  40 | DQL PL   -9.5670 | Greedy PL   -7.3290
+Start  41 | DQL PL   -7.3290 | Greedy PL   -8.0750
+Start  42 | DQL PL   -8.0750 | Greedy PL   -6.0580
+Start  43 | DQL PL   -6.9690 | Greedy PL   -7.3290
+Start  44 | DQL PL   -7.3290 | Greedy PL   -8.0750
+Start  45 | DQL PL   -7.3290 | Greedy PL   -7.3290
+Start  46 | DQL PL   -9.5670 | Greedy PL   -8.0750
+Start  47 | DQL PL   -6.0690 | Greedy PL   -8.0750
+Start  48 | DQL PL   -8.8210 | Greedy PL   -8.0750
+Start  49 | DQL PL   -6.7180 | Greedy PL   -8.8210
+Start  50 | DQL PL   -8.0750 | Greedy PL   -9.5670
+Start  51 | DQL PL   -6.5830 | Greedy PL   -6.0580
+Start  52 | DQL PL   -6.5410 | Greedy PL   -8.8210
+Start  53 | DQL PL   -8.8210 | Greedy PL   -8.6860
+Start  54 | DQL PL  -10.3130 | Greedy PL   -7.3290
+Start  55 | DQL PL   -7.3290 | Greedy PL   -8.0750
+Start  56 | DQL PL   -8.8210 | Greedy PL   -7.3290
+Start  57 | DQL PL   -6.5830 | Greedy PL   -7.3290
+Start  58 | DQL PL   -7.3290 | Greedy PL   -7.3290
+Start  59 | DQL PL   -6.8040 | Greedy PL   -8.6860
+Start  60 | DQL PL   -8.0750 | Greedy PL   -7.5500
+Start  61 | DQL PL   -8.8210 | Greedy PL   -8.0750
+Start  62 | DQL PL   -8.8210 | Greedy PL   -6.7180
+Start  63 | DQL PL  -11.0590 | Greedy PL   -6.0690
+Start  64 | DQL PL  -10.3130 | Greedy PL   -8.8210
+Start  65 | DQL PL   -6.5830 | Greedy PL   -6.7180
+Start  66 | DQL PL   -7.3290 | Greedy PL   -5.8180
+Start  67 | DQL PL   -6.0580 | Greedy PL   -6.5830
+Start  68 | DQL PL   -8.0750 | Greedy PL   -6.9690
+Start  69 | DQL PL   -9.5670 | Greedy PL   -6.7180
+Start  70 | DQL PL   -6.7180 | Greedy PL  -11.0590
+Start  71 | DQL PL   -9.5670 | Greedy PL   -6.3870
+Best Deep Q-learning construction (before any refinement): -5.6430 dB
+Best before perturbation search: -4.2100 dB (from Deep Q-learning)
+Result saved to results/result_ploss_dql_OpticalData_Routing_Graphs-NegativeFirst_Graph40_infer.txt
+
+Optimization Complete (Deep Q-learning, inference, best from Deep Q-learning + perturbation search).
+Best Worst-Case Power Loss: -3.5920 dB
+SNR at this Power Loss: 1.4517 dB
+
+Mapping: 
+[  43] [  58] [  40] [  20] [  26] [  66] [  11] [   2] [  34] 
+[  64] [  56] [  47] [   3] [  44] [   1] [  12] [  18] [  25] 
+[  45] [  36] [  63] [   5] [  15] [   9] [  16] [  68] [  33] 
+[  46] [  39] [  71] [  13] [  22] [  10] [  24] [   8] [  35] 
+[  27] [  69] [  17] [   0] [   4] [  19] [   6] [  21] [  32] 
+[  51] [  53] [  59] [  23] [  29] [  30] [   7] [  57] [  60] 
+[  28] [  42] [  67] [  70] [  65] [  14] [  31] [  55] [  38] 
+[  54] [  52] [  50] [  62] [  61] [  37] [  49] [  41] [  48] 
+
+real	0m8.073s
+user	0m7.996s
+sys	0m0.076s

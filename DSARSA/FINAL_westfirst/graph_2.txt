@@ -1,0 +1,35 @@
+Graph 2: 12 tasks on a 4x3 mesh (12 cores)
+Graph 2: 12 task slots, 4x3 mesh, 13 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph2_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph2_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph2_crosstalk.txt
+Start   0 | QL PL   -5.2380 | Greedy PL   -5.2380
+Start   1 | QL PL   -4.3930 | Greedy PL   -5.1080
+Start   2 | QL PL   -4.2480 | Greedy PL   -4.4280
+Start   3 | QL PL   -5.1080 | Greedy PL   -5.1080
+Start   4 | QL PL   -3.5490 | Greedy PL   -3.5840
+Start   5 | QL PL   -5.2380 | Greedy PL   -4.3930
+Start   6 | QL PL   -3.8590 | Greedy PL   -3.8590
+Start   7 | QL PL   -4.4280 | Greedy PL   -4.4280
+Start   8 | QL PL   -4.3930 | Greedy PL   -4.3930
+Start   9 | QL PL   -3.9940 | Greedy PL   -3.5490
+Start  10 | QL PL   -4.3930 | Greedy PL   -3.5840
+Start  11 | QL PL   -4.4430 | Greedy PL   -3.6790
+Best Q-learning construction (before any refinement): -3.5490 dB
+Best before perturbation search: -3.1090 dB (from Q-learning)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-WestFirst_Graph2_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning + perturbation search).
+Best Worst-Case Power Loss: -2.9740 dB
+SNR at this Power Loss: 9.2665 dB
+
+Mapping: 
+[   8] [  10] [   5] 
+[   7] [   9] [  11] 
+[   4] [   6] [   0] 
+[   1] [   2] [   3] 
+
+real	0m0.009s
+user	0m0.009s
+sys	0m0.000s

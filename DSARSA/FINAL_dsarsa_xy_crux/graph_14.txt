@@ -1,0 +1,35 @@
+Graph 14: 12 tasks on a 4x3 mesh (12 cores)
+Graph 14: 12 task slots, 4x3 mesh, 12 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph14_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph14_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph14_crosstalk.txt
+Start   0 | DSARSA PL   -2.8250 | Greedy PL   -2.4330
+Start   1 | DSARSA PL   -2.1580 | Greedy PL   -2.8250
+Start   2 | DSARSA PL   -2.4330 | Greedy PL   -3.1020
+Start   3 | DSARSA PL   -2.8250 | Greedy PL   -2.8250
+Start   4 | DSARSA PL   -3.0220 | Greedy PL   -3.2170
+Start   5 | DSARSA PL   -2.5550 | Greedy PL   -2.6300
+Start   6 | DSARSA PL   -2.3150 | Greedy PL   -3.1020
+Start   7 | DSARSA PL   -2.8250 | Greedy PL   -3.1020
+Start   8 | DSARSA PL   -3.2170 | Greedy PL   -3.6580
+Start   9 | DSARSA PL   -2.1580 | Greedy PL   -3.1020
+Start  10 | DSARSA PL   -2.5550 | Greedy PL   -2.4330
+Start  11 | DSARSA PL   -2.4330 | Greedy PL   -3.6580
+Best Deep SARSA construction (before any refinement): -2.1580 dB
+Best before perturbation search: -2.1580 dB (from Deep SARSA)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-XY-Crux_Graph14_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from Deep SARSA).
+Best Worst-Case Power Loss: -2.1580 dB
+SNR at this Power Loss: 13.6909 dB
+
+Mapping: 
+[   7] [   8] [   9] 
+[   3] [  10] [  11] 
+[   2] [   0] [   6] 
+[   4] [   1] [   5] 
+
+real	0m0.010s
+user	0m0.006s
+sys	0m0.003s

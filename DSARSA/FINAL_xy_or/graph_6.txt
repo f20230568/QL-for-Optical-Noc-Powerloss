@@ -1,0 +1,35 @@
+Graph 6: 12 tasks on a 4x3 mesh (12 cores)
+Graph 6: 12 task slots, 4x3 mesh, 12 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+Power loss file : OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph6_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph6_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph6_crosstalk.txt
+Start   0 | QL PL   -2.5130 | Greedy PL   -2.8150
+Start   1 | QL PL   -3.2600 | Greedy PL   -2.5130
+Start   2 | QL PL   -3.2600 | Greedy PL   -2.5130
+Start   3 | QL PL   -3.2750 | Greedy PL   -3.6970
+Start   4 | QL PL   -3.2600 | Greedy PL   -4.1420
+Start   5 | QL PL   -3.2750 | Greedy PL   -3.6970
+Start   6 | QL PL   -3.2750 | Greedy PL   -2.5130
+Start   7 | QL PL   -3.2600 | Greedy PL   -2.5130
+Start   8 | QL PL   -3.2750 | Greedy PL   -3.6970
+Start   9 | QL PL   -3.2600 | Greedy PL   -2.8150
+Start  10 | QL PL   -2.3930 | Greedy PL   -2.5130
+Start  11 | QL PL   -2.5130 | Greedy PL   -2.5130
+Best Q-learning construction (before any refinement): -2.3930 dB
+Best before perturbation search: -1.9330 dB (from greedy)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-OR_Graph6_infer.txt
+
+Optimization Complete (Q-learning, inference, best from greedy).
+Best Worst-Case Power Loss: -1.9330 dB
+SNR at this Power Loss: 14.6973 dB
+
+Mapping: 
+[   2] [   0] [   4] 
+[   1] [   7] [   3] 
+[   5] [   8] [  10] 
+[   6] [   9] [  11] 
+
+real	0m0.010s
+user	0m0.010s
+sys	0m0.000s

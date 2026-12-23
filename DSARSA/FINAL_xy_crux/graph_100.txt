@@ -1,0 +1,91 @@
+Graph 100: 64 tasks on a 8x8 mesh (64 cores)
+Graph 100: 64 task slots, 8x8 mesh, 186 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph100_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph100_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph100_crosstalk.txt
+Start   0 | QL PL   -4.3030 | Greedy PL   -4.3030
+Start   1 | QL PL   -4.1970 | Greedy PL   -4.0920
+Start   2 | QL PL   -3.8820 | Greedy PL   -4.3030
+Start   3 | QL PL   -3.7760 | Greedy PL   -4.0920
+Start   4 | QL PL   -3.9860 | Greedy PL   -3.9860
+Start   5 | QL PL   -4.1970 | Greedy PL   -4.1970
+Start   6 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start   7 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   8 | QL PL   -4.0920 | Greedy PL   -4.0920
+Start   9 | QL PL   -4.3030 | Greedy PL   -3.8820
+Start  10 | QL PL   -3.6710 | Greedy PL   -3.6710
+Start  11 | QL PL   -3.8820 | Greedy PL   -3.7760
+Start  12 | QL PL   -3.7760 | Greedy PL   -3.7760
+Start  13 | QL PL   -3.9860 | Greedy PL   -3.9860
+Start  14 | QL PL   -4.1970 | Greedy PL   -4.1970
+Start  15 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  16 | QL PL   -3.8820 | Greedy PL   -3.8820
+Start  17 | QL PL   -4.0920 | Greedy PL   -3.6710
+Start  18 | QL PL   -4.1970 | Greedy PL   -3.4610
+Start  19 | QL PL   -4.4070 | Greedy PL   -3.3550
+Start  20 | QL PL   -3.9860 | Greedy PL   -4.0920
+Start  21 | QL PL   -3.9860 | Greedy PL   -3.7760
+Start  22 | QL PL   -3.9860 | Greedy PL   -3.9860
+Start  23 | QL PL   -4.1970 | Greedy PL   -4.1970
+Start  24 | QL PL   -3.6710 | Greedy PL   -3.7160
+Start  25 | QL PL   -3.8820 | Greedy PL   -3.5060
+Start  26 | QL PL   -3.9270 | Greedy PL   -4.3480
+Start  27 | QL PL   -4.3030 | Greedy PL   -3.1440
+Start  28 | QL PL   -4.3480 | Greedy PL   -4.4070
+Start  29 | QL PL   -3.5650 | Greedy PL   -4.6180
+Start  30 | QL PL   -3.7760 | Greedy PL   -3.7760
+Start  31 | QL PL   -3.9860 | Greedy PL   -3.9860
+Start  32 | QL PL   -3.7160 | Greedy PL   -3.9270
+Start  33 | QL PL   -3.6710 | Greedy PL   -3.7160
+Start  34 | QL PL   -3.7160 | Greedy PL   -3.5060
+Start  35 | QL PL   -3.5060 | Greedy PL   -3.2950
+Start  36 | QL PL   -3.5650 | Greedy PL   -4.4070
+Start  37 | QL PL   -3.3550 | Greedy PL   -3.4610
+Start  38 | QL PL   -3.8820 | Greedy PL   -3.6710
+Start  39 | QL PL   -3.7760 | Greedy PL   -4.0920
+Start  40 | QL PL   -4.3480 | Greedy PL   -4.1370
+Start  41 | QL PL   -3.7160 | Greedy PL   -3.9270
+Start  42 | QL PL   -4.1370 | Greedy PL   -3.7160
+Start  43 | QL PL   -3.2950 | Greedy PL   -3.5060
+Start  44 | QL PL   -3.2500 | Greedy PL   -3.4610
+Start  45 | QL PL   -4.3030 | Greedy PL   -3.9860
+Start  46 | QL PL   -3.6710 | Greedy PL   -3.8820
+Start  47 | QL PL   -3.8820 | Greedy PL   -4.3030
+Start  48 | QL PL   -4.1370 | Greedy PL   -4.3480
+Start  49 | QL PL   -4.3480 | Greedy PL   -4.1370
+Start  50 | QL PL   -3.7160 | Greedy PL   -3.9270
+Start  51 | QL PL   -3.6710 | Greedy PL   -3.7160
+Start  52 | QL PL   -3.8820 | Greedy PL   -3.6710
+Start  53 | QL PL   -4.0920 | Greedy PL   -3.8820
+Start  54 | QL PL   -4.3030 | Greedy PL   -4.0920
+Start  55 | QL PL   -4.1970 | Greedy PL   -4.0920
+Start  56 | QL PL   -4.3480 | Greedy PL   -4.3480
+Start  57 | QL PL   -4.1370 | Greedy PL   -4.3480
+Start  58 | QL PL   -4.3480 | Greedy PL   -4.1370
+Start  59 | QL PL   -3.7160 | Greedy PL   -3.9270
+Start  60 | QL PL   -3.6710 | Greedy PL   -3.7160
+Start  61 | QL PL   -3.8820 | Greedy PL   -3.8820
+Start  62 | QL PL   -4.0920 | Greedy PL   -4.0920
+Start  63 | QL PL   -4.3030 | Greedy PL   -4.3030
+Best Q-learning construction (before any refinement): -3.2500 dB
+Best before perturbation search: -3.1440 dB (from Q-learning)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-Crux_Graph100_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning).
+Best Worst-Case Power Loss: -3.1440 dB
+SNR at this Power Loss: 2.3217 dB
+
+Mapping: 
+[  39] [  32] [  12] [   5] [  19] [  14] [  13] [  15] 
+[  37] [   4] [  34] [  51] [   2] [  33] [   3] [  31] 
+[  36] [  59] [  48] [  50] [  18] [  41] [  17] [  28] 
+[  38] [  57] [  63] [   1] [  53] [  43] [  42] [  35] 
+[  61] [  44] [  49] [   0] [  52] [  40] [  45] [  16] 
+[  62] [   8] [  25] [  21] [  55] [  26] [  27] [   9] 
+[  10] [  46] [  11] [   7] [  54] [  24] [  47] [  23] 
+[  60] [  56] [   6] [  20] [  58] [  22] [  29] [  30] 
+
+real	0m2.700s
+user	0m2.647s
+sys	0m0.052s

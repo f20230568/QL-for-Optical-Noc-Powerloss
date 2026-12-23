@@ -1,0 +1,99 @@
+Graph 42: 72 tasks on a 8x9 mesh (72 cores)
+Graph 42: 72 task slots, 8x9 mesh, 134 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-OddEven
+Power loss file : OpticalData_Routing/Graphs-OddEven/powerloss/appGraph42_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph42_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph42_crosstalk.txt
+Start   0 | DSARSA PL   -5.9720 | Greedy PL   -6.1380
+Start   1 | DSARSA PL   -6.7180 | Greedy PL   -6.5830
+Start   2 | DSARSA PL   -6.5640 | Greedy PL   -7.3290
+Start   3 | DSARSA PL   -6.0580 | Greedy PL  -10.3130
+Start   4 | DSARSA PL   -8.8210 | Greedy PL   -7.7150
+Start   5 | DSARSA PL   -5.5370 | Greedy PL   -8.8210
+Start   6 | DSARSA PL   -7.3290 | Greedy PL   -6.9690
+Start   7 | DSARSA PL   -9.5670 | Greedy PL   -5.8370
+Start   8 | DSARSA PL   -5.9720 | Greedy PL   -6.5830
+Start   9 | DSARSA PL   -6.5830 | Greedy PL   -8.0750
+Start  10 | DSARSA PL   -6.2830 | Greedy PL   -6.7180
+Start  11 | DSARSA PL   -6.7180 | Greedy PL   -6.9690
+Start  12 | DSARSA PL   -8.8210 | Greedy PL  -11.0590
+Start  13 | DSARSA PL   -6.1380 | Greedy PL   -7.3290
+Start  14 | DSARSA PL   -8.8210 | Greedy PL   -5.8520
+Start  15 | DSARSA PL   -6.8040 | Greedy PL   -7.3290
+Start  16 | DSARSA PL   -8.0750 | Greedy PL   -6.2830
+Start  17 | DSARSA PL   -5.9720 | Greedy PL   -8.0750
+Start  18 | DSARSA PL   -6.5830 | Greedy PL   -6.8040
+Start  19 | DSARSA PL   -6.2230 | Greedy PL   -7.3290
+Start  20 | DSARSA PL   -6.5830 | Greedy PL   -7.3290
+Start  21 | DSARSA PL   -8.0750 | Greedy PL   -6.5830
+Start  22 | DSARSA PL   -8.8210 | Greedy PL   -9.5670
+Start  23 | DSARSA PL   -6.9690 | Greedy PL   -9.5670
+Start  24 | DSARSA PL   -6.8040 | Greedy PL   -5.8370
+Start  25 | DSARSA PL   -7.0290 | Greedy PL   -6.5830
+Start  26 | DSARSA PL   -6.5830 | Greedy PL   -8.8210
+Start  27 | DSARSA PL   -8.4610 | Greedy PL   -6.5830
+Start  28 | DSARSA PL   -6.5830 | Greedy PL   -6.9690
+Start  29 | DSARSA PL   -6.9690 | Greedy PL   -7.3290
+Start  30 | DSARSA PL   -5.9720 | Greedy PL   -8.8210
+Start  31 | DSARSA PL   -7.3290 | Greedy PL   -8.0750
+Start  32 | DSARSA PL   -7.3290 | Greedy PL   -8.8210
+Start  33 | DSARSA PL   -7.3290 | Greedy PL   -6.0580
+Start  34 | DSARSA PL   -9.5670 | Greedy PL   -7.7150
+Start  35 | DSARSA PL   -7.7750 | Greedy PL   -8.2960
+Start  36 | DSARSA PL   -6.2230 | Greedy PL   -7.3290
+Start  37 | DSARSA PL   -8.8210 | Greedy PL   -7.8010
+Start  38 | DSARSA PL   -8.5210 | Greedy PL   -7.3290
+Start  39 | DSARSA PL   -9.0420 | Greedy PL   -8.8210
+Start  40 | DSARSA PL   -8.8020 | Greedy PL   -7.3290
+Start  41 | DSARSA PL   -9.5670 | Greedy PL   -6.2830
+Start  42 | DSARSA PL   -7.3290 | Greedy PL   -6.7180
+Start  43 | DSARSA PL   -6.5640 | Greedy PL   -6.5830
+Start  44 | DSARSA PL   -6.7180 | Greedy PL   -8.0750
+Start  45 | DSARSA PL   -6.2230 | Greedy PL   -8.8210
+Start  46 | DSARSA PL   -6.5830 | Greedy PL   -8.8210
+Start  47 | DSARSA PL   -7.3100 | Greedy PL   -8.8210
+Start  48 | DSARSA PL   -6.8040 | Greedy PL   -8.0750
+Start  49 | DSARSA PL   -5.9720 | Greedy PL   -7.3290
+Start  50 | DSARSA PL   -6.5830 | Greedy PL  -10.3130
+Start  51 | DSARSA PL   -5.8370 | Greedy PL   -9.5670
+Start  52 | DSARSA PL   -7.0290 | Greedy PL   -7.3290
+Start  53 | DSARSA PL   -7.3290 | Greedy PL   -7.3290
+Start  54 | DSARSA PL   -7.3290 | Greedy PL   -6.2830
+Start  55 | DSARSA PL   -8.8210 | Greedy PL  -11.0590
+Start  56 | DSARSA PL   -6.9690 | Greedy PL   -6.0580
+Start  57 | DSARSA PL   -6.9690 | Greedy PL   -7.5500
+Start  58 | DSARSA PL   -7.3290 | Greedy PL   -7.3290
+Start  59 | DSARSA PL   -8.8210 | Greedy PL   -7.0290
+Start  60 | DSARSA PL   -6.7180 | Greedy PL   -6.9690
+Start  61 | DSARSA PL   -5.8370 | Greedy PL   -8.4610
+Start  62 | DSARSA PL   -8.4610 | Greedy PL   -6.5830
+Start  63 | DSARSA PL   -6.5830 | Greedy PL   -6.9690
+Start  64 | DSARSA PL   -6.9690 | Greedy PL   -7.3290
+Start  65 | DSARSA PL   -8.0750 | Greedy PL   -8.0750
+Start  66 | DSARSA PL   -6.5830 | Greedy PL   -9.5670
+Start  67 | DSARSA PL   -8.0750 | Greedy PL   -7.3290
+Start  68 | DSARSA PL   -7.5500 | Greedy PL   -9.5670
+Start  69 | DSARSA PL   -7.3100 | Greedy PL   -8.0750
+Start  70 | DSARSA PL   -5.8370 | Greedy PL   -7.3290
+Start  71 | DSARSA PL   -6.7180 | Greedy PL   -6.5830
+Best Deep SARSA construction (before any refinement): -5.5370 dB
+Best before perturbation search: -3.9850 dB (from Deep SARSA)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-OddEven_Graph42_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from Deep SARSA + perturbation search).
+Best Worst-Case Power Loss: -3.5590 dB
+SNR at this Power Loss: 1.8695 dB
+
+Mapping: 
+[  41] [  43] [  58] [  40] [  39] [  70] [  44] [  21] [  64] 
+[  55] [  48] [  50] [  26] [  18] [  62] [  22] [  67] [  56] 
+[  47] [  38] [  37] [  66] [  14] [  49] [  20] [  59] [   8] 
+[  45] [  17] [  27] [  36] [  13] [  65] [  10] [  29] [  69] 
+[  46] [  42] [  60] [  12] [  15] [  30] [  24] [   9] [  31] 
+[  25] [  63] [  16] [   3] [  57] [   5] [   1] [   7] [   4] 
+[  34] [  35] [  53] [  52] [  68] [  19] [   6] [  61] [   2] 
+[  54] [  33] [  51] [  28] [  71] [  11] [   0] [  23] [  32] 
+
+real	0m9.183s
+user	0m9.119s
+sys	0m0.064s

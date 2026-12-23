@@ -1,0 +1,35 @@
+Graph 2: 12 tasks on a 4x3 mesh (12 cores)
+Graph 2: 12 task slots, 4x3 mesh, 13 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-OddEven
+Power loss file : OpticalData_Routing/Graphs-OddEven/powerloss/appGraph2_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph2_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph2_crosstalk.txt
+Start   0 | QL PL   -5.3230 | Greedy PL   -5.3230
+Start   1 | QL PL   -4.5380 | Greedy PL   -4.5380
+Start   2 | QL PL   -4.5380 | Greedy PL   -4.5380
+Start   3 | QL PL   -5.3830 | Greedy PL   -5.3830
+Start   4 | QL PL   -4.4780 | Greedy PL   -4.4780
+Start   5 | QL PL   -5.3230 | Greedy PL   -5.3230
+Start   6 | QL PL   -4.5380 | Greedy PL   -3.6940
+Start   7 | QL PL   -4.5380 | Greedy PL   -4.5380
+Start   8 | QL PL   -4.0730 | Greedy PL   -4.0730
+Start   9 | QL PL   -3.9940 | Greedy PL   -3.9940
+Start  10 | QL PL   -4.4780 | Greedy PL   -4.4780
+Start  11 | QL PL   -4.5380 | Greedy PL   -4.5380
+Best Q-learning construction (before any refinement): -3.9940 dB
+Best before perturbation search: -2.8490 dB (from greedy)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-OddEven_Graph2_infer.txt
+
+Optimization Complete (Q-learning, inference, best from greedy).
+Best Worst-Case Power Loss: -2.8490 dB
+SNR at this Power Loss: 7.4100 dB
+
+Mapping: 
+[   0] [   9] [   5] 
+[  11] [   8] [   1] 
+[   4] [   6] [  10] 
+[   7] [   2] [   3] 
+
+real	0m0.009s
+user	0m0.009s
+sys	0m0.000s

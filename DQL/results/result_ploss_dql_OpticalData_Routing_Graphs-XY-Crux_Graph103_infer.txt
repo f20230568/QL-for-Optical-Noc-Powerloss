@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-XY-Crux
+Mode infer
+SelectedFrom greedy
+WorstPowerLoss_dB -3.144000
+SNR_dB 0.663451
+Mapping (row-major, task per tile, -1 = empty)
+12	15	29	60	57	58	16	59
+9	14	11	13	27	61	23	21
+30	28	31	37	24	63	18	22
+33	2	10	8	7	26	6	5
+36	39	48	0	1	56	25	19
+51	50	49	52	53	3	62	55
+43	47	46	42	54	40	20	4
+32	34	35	38	41	44	17	45

@@ -1,0 +1,91 @@
+Graph 62: 64 tasks on a 8x8 mesh (64 cores)
+Graph 62: 64 task slots, 8x8 mesh, 2016 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-OddEven
+Power loss file : OpticalData_Routing/Graphs-OddEven/powerloss/appGraph62_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph62_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph62_crosstalk.txt
+Start   0 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   1 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   2 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   3 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   4 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   5 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   6 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   7 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   8 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start   9 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  10 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  11 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  12 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  13 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  14 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  15 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  16 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  17 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  18 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  19 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  20 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  21 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  22 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  23 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  24 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  25 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  26 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  27 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  28 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  29 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  30 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  31 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  32 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  33 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  34 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  35 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  36 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  37 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  38 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  39 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  40 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  41 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  42 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  43 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  44 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  45 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  46 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  47 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  48 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  49 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  50 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  51 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  52 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  53 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  54 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  55 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  56 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  57 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  58 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  59 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  60 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  61 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  62 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Start  63 | DQL PL  -11.1230 | Greedy PL  -11.1230
+Best Deep Q-learning construction (before any refinement): -11.1230 dB
+Best before perturbation search: -11.1230 dB (from Deep Q-learning)
+Result saved to results/result_ploss_dql_OpticalData_Routing_Graphs-OddEven_Graph62_infer.txt
+
+Optimization Complete (Deep Q-learning, inference, best from Deep Q-learning).
+Best Worst-Case Power Loss: -11.1230 dB
+SNR at this Power Loss: -17.8095 dB
+
+Mapping: 
+[  46] [  63] [  26] [  34] [  22] [   6] [  13] [  21] 
+[  61] [  24] [  33] [  29] [  30] [  48] [   1] [  12] 
+[  32] [  44] [  35] [  55] [   4] [  23] [  38] [  39] 
+[  11] [  51] [  53] [  37] [  45] [  42] [  27] [  18] 
+[   0] [  50] [  49] [  59] [  52] [  41] [  28] [  20] 
+[   5] [  58] [  57] [  36] [  43] [  56] [   9] [  19] 
+[  17] [  54] [  60] [  40] [   2] [  31] [  10] [  16] 
+[   8] [  47] [  25] [  62] [   7] [  14] [   3] [  15] 
+
+real	0m6.561s
+user	0m6.513s
+sys	0m0.048s

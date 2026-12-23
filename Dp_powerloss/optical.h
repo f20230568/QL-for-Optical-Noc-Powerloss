@@ -13,8 +13,20 @@
 double** load_powerloss(const char* graph_number);
 void free_powerloss(double** powerloss);
 
-/* Worst-case (most negative) power loss over every edge whose two IP cores are
-   mapped. mapping is tile-indexed: mapping[tile] = IP core, or (unsigned short)-1. */
+/* Power loss of one edge placed on tiles ts (source) and td (destination):
+   the worse of the directions that carry traffic, since turn-model routes
+   from ts to td and from td to ts differ. */
+static inline double edgePowerLoss(double** powerlossmatrix, unsigned char dir, int ts, int td)
+{
+    double l = 0.0;
+    if (dir & 1) l = powerlossmatrix[ts][td];
+    if (dir & 2) { double b = powerlossmatrix[td][ts]; if (b < l) l = b; }
+    return l;
+}
+
+/* Worst-case (most negative) power loss over every directed communication
+   whose two IP cores are mapped. mapping is tile-indexed:
+   mapping[tile] = IP core, or (unsigned short)-1. */
 double evaluatePowerLoss(unsigned short* mapping, double** powerlossmatrix);
 
 /* ---------------- Zobrist memo cache (Algorithm 2) ----------------

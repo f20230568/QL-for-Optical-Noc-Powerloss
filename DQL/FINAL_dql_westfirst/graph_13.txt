@@ -1,0 +1,54 @@
+Graph 13: 30 tasks on a 5x6 mesh (30 cores)
+Graph 13: 30 task slots, 5x6 mesh, 24 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph13_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph13_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph13_crosstalk.txt
+Start   0 | DQL PL   -4.5670 | Greedy PL   -3.7920
+Start   1 | DQL PL   -3.3320 | Greedy PL   -3.7920
+Start   2 | DQL PL   -2.9860 | Greedy PL   -7.7290
+Start   3 | DQL PL   -4.9130 | Greedy PL   -2.2110
+Start   4 | DQL PL   -3.9120 | Greedy PL   -5.7030
+Start   5 | DQL PL   -2.9860 | Greedy PL   -6.9390
+Start   6 | DQL PL   -2.3310 | Greedy PL   -5.3580
+Start   7 | DQL PL   -4.7020 | Greedy PL   -4.7020
+Start   8 | DQL PL   -2.5410 | Greedy PL   -4.7020
+Start   9 | DQL PL   -4.9130 | Greedy PL   -3.0010
+Start  10 | DQL PL   -3.7920 | Greedy PL   -4.9130
+Start  11 | DQL PL   -4.1220 | Greedy PL   -6.9390
+Start  12 | DQL PL   -2.5410 | Greedy PL   -7.2840
+Start  13 | DQL PL   -3.1210 | Greedy PL   -4.7020
+Start  14 | DQL PL   -3.7770 | Greedy PL   -3.3320
+Start  15 | DQL PL   -5.7030 | Greedy PL   -4.9130
+Start  16 | DQL PL   -3.9120 | Greedy PL   -4.9130
+Start  17 | DQL PL   -3.0010 | Greedy PL   -6.9390
+Start  18 | DQL PL   -2.5410 | Greedy PL   -4.5670
+Start  19 | DQL PL   -2.5410 | Greedy PL   -3.7920
+Start  20 | DQL PL   -3.1210 | Greedy PL   -6.1480
+Start  21 | DQL PL   -2.5410 | Greedy PL   -4.7020
+Start  22 | DQL PL   -3.0010 | Greedy PL   -6.9390
+Start  23 | DQL PL   -3.0010 | Greedy PL   -4.7020
+Start  24 | DQL PL   -2.2110 | Greedy PL   -2.3310
+Start  25 | DQL PL   -3.3320 | Greedy PL   -2.3310
+Start  26 | DQL PL   -3.3320 | Greedy PL   -7.7290
+Start  27 | DQL PL   -3.0010 | Greedy PL   -3.3320
+Start  28 | DQL PL   -4.1220 | Greedy PL   -6.4940
+Start  29 | DQL PL   -4.9130 | Greedy PL   -6.4940
+Best Deep Q-learning construction (before any refinement): -2.2110 dB
+Best before perturbation search: -1.7510 dB (from Deep Q-learning)
+Result saved to results/result_ploss_dql_OpticalData_Routing_Graphs-WestFirst_Graph13_infer.txt
+
+Optimization Complete (Deep Q-learning, inference, best from Deep Q-learning).
+Best Worst-Case Power Loss: -1.7510 dB
+SNR at this Power Loss: 14.4142 dB
+
+Mapping: 
+[   0] [  24] [  25] [  15] [  12] [  11] 
+[   1] [   3] [   4] [  14] [  13] [  10] 
+[   2] [   5] [  27] [  23] [  22] [  21] 
+[   7] [   6] [  26] [  29] [  19] [  20] 
+[   9] [   8] [  28] [  16] [  17] [  18] 
+
+real	0m0.196s
+user	0m0.196s
+sys	0m0.000s

@@ -1,0 +1,35 @@
+Graph 5: 12 tasks on a 4x3 mesh (12 cores)
+Graph 5: 12 task slots, 4x3 mesh, 22 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-OddEven
+Power loss file : OpticalData_Routing/Graphs-OddEven/powerloss/appGraph5_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph5_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-OddEven/crosstalk/appGraph5_crosstalk.txt
+Start   0 | DSARSA PL   -3.2750 | Greedy PL   -4.1420
+Start   1 | DSARSA PL   -3.7820 | Greedy PL   -3.6170
+Start   2 | DSARSA PL   -3.2600 | Greedy PL   -3.6170
+Start   3 | DSARSA PL   -3.2750 | Greedy PL   -5.0230
+Start   4 | DSARSA PL   -3.2600 | Greedy PL   -4.1420
+Start   5 | DSARSA PL   -3.6170 | Greedy PL   -3.2750
+Start   6 | DSARSA PL   -3.2750 | Greedy PL   -4.1420
+Start   7 | DSARSA PL   -3.6170 | Greedy PL   -3.2600
+Start   8 | DSARSA PL   -3.2600 | Greedy PL   -3.6170
+Start   9 | DSARSA PL   -3.2750 | Greedy PL   -3.2600
+Start  10 | DSARSA PL   -5.0230 | Greedy PL   -3.7820
+Start  11 | DSARSA PL   -3.7820 | Greedy PL   -4.1420
+Best Deep SARSA construction (before any refinement): -3.2600 dB
+Best before perturbation search: -2.5130 dB (from greedy)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-OddEven_Graph5_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from greedy).
+Best Worst-Case Power Loss: -2.5130 dB
+SNR at this Power Loss: 10.1183 dB
+
+Mapping: 
+[  11] [   4] [   7] 
+[   2] [   5] [   3] 
+[   9] [   1] [   8] 
+[  10] [   0] [   6] 
+
+real	0m0.017s
+user	0m0.017s
+sys	0m0.000s

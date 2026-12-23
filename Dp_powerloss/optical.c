@@ -96,11 +96,11 @@ double evaluatePowerLoss(unsigned short* mapping, double** powerlossmatrix)
         if (task != (unsigned short)-1 && task < Gr.nodes) inv_map[task] = (unsigned short)i;
     }
 
-    /* Edges have source < destination: loss is powerloss[tile(src)][tile(dst)] */
+    /* Every direction that carries traffic is checked */
     for (int i = 0; i < Gr.edges; i++) {
         unsigned short s = edges[i].source, d = edges[i].destination;
         if (inv_map[s] != (unsigned short)-1 && inv_map[d] != (unsigned short)-1) {
-            double loss = powerlossmatrix[inv_map[s]][inv_map[d]];
+            double loss = edgePowerLoss(powerlossmatrix, edges[i].dir, inv_map[s], inv_map[d]);
             if (loss < loss_wc) loss_wc = loss;
         }
     }

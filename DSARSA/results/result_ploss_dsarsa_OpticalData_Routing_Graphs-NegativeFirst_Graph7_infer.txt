@@ -1,0 +1,10 @@
+DataDir OpticalData_Routing/Graphs-NegativeFirst
+Mode infer
+SelectedFrom Deep SARSA
+WorstPowerLoss_dB -1.933000
+SNR_dB 14.815862
+Mapping (row-major, task per tile, -1 = empty)
+6	5	4
+2	0	1
+3	7	8
+9	10	11

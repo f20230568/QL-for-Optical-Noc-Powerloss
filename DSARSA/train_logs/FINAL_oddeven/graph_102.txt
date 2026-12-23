@@ -1,0 +1,8 @@
+Error: cannot open powerloss file OpticalData_Routing/Graphs-OddEven/powerloss/appGraph102_loss.txt
+Graph 102: 64 tasks on a 8x8 mesh (64 cores)
+Graph 102: 64 task slots, 8x8 mesh, 2015 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-OddEven
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

@@ -1,0 +1,55 @@
+Graph 4: 32 tasks on a 4x8 mesh (32 cores)
+Graph 4: 32 task slots, 4x8 mesh, 42 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+Power loss file : OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph4_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph4_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph4_crosstalk.txt
+Start   0 | QL PL   -3.7660 | Greedy PL   -5.3420
+Start   1 | QL PL   -3.3210 | Greedy PL   -4.8970
+Start   2 | QL PL   -3.7660 | Greedy PL   -4.5540
+Start   3 | QL PL   -3.9010 | Greedy PL   -4.6890
+Start   4 | QL PL   -3.7660 | Greedy PL   -5.4770
+Start   5 | QL PL   -4.1090 | Greedy PL   -6.9170
+Start   6 | QL PL   -3.7660 | Greedy PL   -6.9170
+Start   7 | QL PL   -3.1130 | Greedy PL   -6.4720
+Start   8 | QL PL   -3.7660 | Greedy PL   -5.3420
+Start   9 | QL PL   -3.7660 | Greedy PL   -5.3420
+Start  10 | QL PL   -3.9010 | Greedy PL   -4.1090
+Start  11 | QL PL   -3.7660 | Greedy PL   -6.1300
+Start  12 | QL PL   -3.7660 | Greedy PL   -5.4770
+Start  13 | QL PL   -3.1130 | Greedy PL   -6.4720
+Start  14 | QL PL   -3.1130 | Greedy PL   -6.9170
+Start  15 | QL PL   -4.5540 | Greedy PL   -5.4770
+Start  16 | QL PL   -4.5540 | Greedy PL   -4.5540
+Start  17 | QL PL   -3.1130 | Greedy PL   -4.8970
+Start  18 | QL PL   -3.1130 | Greedy PL   -3.7660
+Start  19 | QL PL   -3.7660 | Greedy PL   -4.5540
+Start  20 | QL PL   -3.7660 | Greedy PL   -5.6850
+Start  21 | QL PL   -3.9010 | Greedy PL   -5.6850
+Start  22 | QL PL   -3.7660 | Greedy PL   -5.3420
+Start  23 | QL PL   -3.7660 | Greedy PL   -6.2650
+Start  24 | QL PL   -3.1130 | Greedy PL   -4.5540
+Start  25 | QL PL   -3.7660 | Greedy PL   -5.4770
+Start  26 | QL PL   -4.1090 | Greedy PL   -3.9010
+Start  27 | QL PL   -3.7660 | Greedy PL   -6.1300
+Start  28 | QL PL   -3.9010 | Greedy PL   -5.6850
+Start  29 | QL PL   -3.7660 | Greedy PL   -6.9170
+Start  30 | QL PL   -3.3210 | Greedy PL   -7.2600
+Start  31 | QL PL   -3.7660 | Greedy PL   -5.4770
+Best Q-learning construction (before any refinement): -3.1130 dB
+Best before perturbation search: -2.3260 dB (from Q-learning)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-OR_Graph4_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning + perturbation search).
+Best Worst-Case Power Loss: -2.2060 dB
+SNR at this Power Loss: 11.2125 dB
+
+Mapping: 
+[  29] [  19] [  21] [  26] [  27] [  12] [   9] [   7] 
+[  18] [  22] [  20] [  28] [  13] [  11] [   8] [   6] 
+[  17] [  24] [  23] [  25] [  31] [  10] [   5] [   4] 
+[  16] [  15] [  30] [   0] [   1] [   2] [   3] [  14] 
+
+real	0m0.449s
+user	0m0.445s
+sys	0m0.004s

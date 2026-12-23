@@ -1,0 +1,8 @@
+Error: cannot open powerloss file OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph18_loss.txt
+Graph 18: 64 tasks on a 8x8 mesh (64 cores)
+Graph 18: 64 task slots, 8x8 mesh, 91 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+
+real	0m0.002s
+user	0m0.001s
+sys	0m0.000s

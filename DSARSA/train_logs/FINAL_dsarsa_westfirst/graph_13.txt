@@ -1,0 +1,33 @@
+Graph 13: 30 tasks on a 5x6 mesh (30 cores)
+Graph 13: 30 task slots, 5x6 mesh, 24 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph13_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph13_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph13_crosstalk.txt
+Training Deep SARSA for 500 episodes...
+Episode     0 | PL -2.5410 dB | best -2.5410 dB | eps 0.298
+Episode   100 | PL -3.9120 dB | best -2.2110 dB | eps 0.181
+Episode   200 | PL -6.9390 dB | best -1.7510 dB | eps 0.110
+Eval after   250 episodes | greedy policy best -2.2110 dB, mean -3.0888 dB  <- kept
+Episode   300 | PL -2.2110 dB | best -1.7510 dB | eps 0.066
+Episode   400 | PL -2.1960 dB | best -1.7510 dB | eps 0.050
+Episode   499 | PL -5.3580 dB | best -1.7510 dB | eps 0.050
+Eval after   500 episodes | greedy policy best -2.3310 dB, mean -4.3457 dB
+Keeping the weights from episode 250 (greedy policy best -2.2110 dB, mean -3.0888 dB)
+Weights saved to results/dsarsa_ploss_OpticalData_Routing_Graphs-WestFirst_Graph13.txt
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-WestFirst_Graph13_train.txt
+
+Optimization Complete (Deep SARSA, training, best from training).
+Best Worst-Case Power Loss: -1.7510 dB
+SNR at this Power Loss: 13.3735 dB
+
+Mapping: 
+[   8] [   9] [  22] [  23] [  29] [  28] 
+[   6] [   7] [  26] [  27] [  18] [  17] 
+[   5] [   4] [   0] [   1] [  16] [  10] 
+[  20] [  19] [   2] [   3] [  11] [  13] 
+[  21] [  24] [  25] [  12] [  15] [  14] 
+
+real	0m0.321s
+user	0m0.314s
+sys	0m0.004s

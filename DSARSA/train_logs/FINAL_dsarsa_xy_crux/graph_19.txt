@@ -1,0 +1,36 @@
+Graph 19: 64 tasks on a 8x8 mesh (64 cores)
+Graph 19: 64 task slots, 8x8 mesh, 89 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph19_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph19_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph19_crosstalk.txt
+Training Deep SARSA for 500 episodes...
+Episode     0 | PL -4.6460 dB | best -4.6460 dB | eps 0.298
+Episode   100 | PL -3.5990 dB | best -3.1030 dB | eps 0.181
+Episode   200 | PL -3.6840 dB | best -3.1030 dB | eps 0.110
+Eval after   250 episodes | greedy policy best -2.9430 dB, mean -3.9211 dB  <- kept
+Episode   300 | PL -3.5190 dB | best -2.9430 dB | eps 0.066
+Episode   400 | PL -4.3010 dB | best -2.9430 dB | eps 0.050
+Episode   499 | PL -4.5660 dB | best -2.9430 dB | eps 0.050
+Eval after   500 episodes | greedy policy best -3.2840 dB, mean -3.9214 dB
+Keeping the weights from episode 250 (greedy policy best -2.9430 dB, mean -3.9211 dB)
+Weights saved to results/dsarsa_ploss_OpticalData_Routing_Graphs-XY-Crux_Graph19.txt
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-XY-Crux_Graph19_train.txt
+
+Optimization Complete (Deep SARSA, training, best from training).
+Best Worst-Case Power Loss: -2.9430 dB
+SNR at this Power Loss: 3.3843 dB
+
+Mapping: 
+[  10] [  14] [   7] [  19] [   8] [  13] [  26] [  60] 
+[   3] [  15] [   0] [   9] [  17] [  46] [  21] [  52] 
+[   6] [  11] [   1] [  20] [  27] [  18] [  40] [  47] 
+[   5] [   4] [   2] [  54] [  35] [  39] [  45] [  56] 
+[  12] [  41] [  58] [  55] [  43] [  34] [  33] [  61] 
+[  23] [  25] [  59] [  57] [  48] [  36] [  44] [  49] 
+[  22] [  16] [  29] [  24] [  30] [  50] [  62] [  53] 
+[  31] [  28] [  42] [  51] [  63] [  37] [  38] [  32] 
+
+real	0m3.228s
+user	0m3.166s
+sys	0m0.060s

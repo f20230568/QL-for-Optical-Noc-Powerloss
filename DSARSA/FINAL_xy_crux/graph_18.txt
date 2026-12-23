@@ -1,0 +1,92 @@
+Error: cannot open validcomm file OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph18_valid.txt
+Error: cannot open crosstalk file OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph18_crosstalk.txt
+Warning: crosstalk data incomplete - reported SNR values are not reliable.
+Graph 18: 64 tasks on a 8x8 mesh (64 cores)
+Graph 18: 64 task slots, 8x8 mesh, 91 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph18_loss.txt
+Start   0 | QL PL   -3.2840 | Greedy PL   -4.0250
+Start   1 | QL PL   -3.3430 | Greedy PL   -4.0250
+Start   2 | QL PL   -4.3650 | Greedy PL   -3.2840
+Start   3 | QL PL   -3.0030 | Greedy PL   -3.2840
+Start   4 | QL PL   -3.6840 | Greedy PL   -3.3430
+Start   5 | QL PL   -3.1030 | Greedy PL   -3.3640
+Start   6 | QL PL   -3.2840 | Greedy PL   -4.3650
+Start   7 | QL PL   -3.3640 | Greedy PL   -3.2840
+Start   8 | QL PL   -2.9180 | Greedy PL   -4.3650
+Start   9 | QL PL   -3.2840 | Greedy PL   -3.9400
+Start  10 | QL PL   -5.7270 | Greedy PL   -4.0250
+Start  11 | QL PL   -3.2840 | Greedy PL   -4.7060
+Start  12 | QL PL   -3.1830 | Greedy PL   -5.0460
+Start  13 | QL PL   -3.8600 | Greedy PL   -4.9020
+Start  14 | QL PL   -3.1780 | Greedy PL   -4.0250
+Start  15 | QL PL   -4.0400 | Greedy PL   -3.0030
+Start  16 | QL PL   -3.6840 | Greedy PL   -3.6840
+Start  17 | QL PL   -4.1200 | Greedy PL   -2.8430
+Start  18 | QL PL   -3.2840 | Greedy PL   -3.5190
+Start  19 | QL PL   -3.8650 | Greedy PL   -3.6840
+Start  20 | QL PL   -2.9430 | Greedy PL   -4.0250
+Start  21 | QL PL   -3.0030 | Greedy PL   -4.0450
+Start  22 | QL PL   -3.9650 | Greedy PL   -4.3650
+Start  23 | QL PL   -4.0450 | Greedy PL   -4.1200
+Start  24 | QL PL   -3.6840 | Greedy PL   -3.3430
+Start  25 | QL PL   -3.3430 | Greedy PL   -4.6410
+Start  26 | QL PL   -4.3650 | Greedy PL   -2.9430
+Start  27 | QL PL   -3.4440 | Greedy PL   -3.6840
+Start  28 | QL PL   -3.2840 | Greedy PL   -3.5240
+Start  29 | QL PL   -3.2840 | Greedy PL   -3.5240
+Start  30 | QL PL   -3.3430 | Greedy PL   -3.6840
+Start  31 | QL PL   -3.8650 | Greedy PL   -4.0250
+Start  32 | QL PL   -3.8650 | Greedy PL   -3.5990
+Start  33 | QL PL   -3.3430 | Greedy PL   -3.3430
+Start  34 | QL PL   -3.2840 | Greedy PL   -3.1830
+Start  35 | QL PL   -3.8650 | Greedy PL   -3.7850
+Start  36 | QL PL   -3.4440 | Greedy PL   -5.0460
+Start  37 | QL PL   -4.0450 | Greedy PL   -5.0460
+Start  38 | QL PL   -3.3430 | Greedy PL   -4.3650
+Start  39 | QL PL   -3.6840 | Greedy PL   -4.3650
+Start  40 | QL PL   -4.0450 | Greedy PL   -3.5240
+Start  41 | QL PL   -3.9650 | Greedy PL   -3.4390
+Start  42 | QL PL   -3.0030 | Greedy PL   -3.9650
+Start  43 | QL PL   -2.9430 | Greedy PL   -2.9430
+Start  44 | QL PL   -3.8650 | Greedy PL   -3.3430
+Start  45 | QL PL   -3.2840 | Greedy PL   -5.3870
+Start  46 | QL PL   -3.9400 | Greedy PL   -3.6840
+Start  47 | QL PL   -3.6840 | Greedy PL   -3.6840
+Start  48 | QL PL   -4.0400 | Greedy PL   -4.9820
+Start  49 | QL PL   -3.1780 | Greedy PL   -2.9430
+Start  50 | QL PL   -3.8600 | Greedy PL   -2.9430
+Start  51 | QL PL   -3.7050 | Greedy PL   -3.5240
+Start  52 | QL PL   -3.2840 | Greedy PL   -3.4440
+Start  53 | QL PL   -5.7270 | Greedy PL   -3.0030
+Start  54 | QL PL   -3.2840 | Greedy PL   -4.0250
+Start  55 | QL PL   -2.9180 | Greedy PL   -5.0460
+Start  56 | QL PL   -3.3640 | Greedy PL   -2.9430
+Start  57 | QL PL   -3.2840 | Greedy PL   -3.2580
+Start  58 | QL PL   -3.1030 | Greedy PL   -3.2580
+Start  59 | QL PL   -3.4440 | Greedy PL   -3.2840
+Start  60 | QL PL   -4.7060 | Greedy PL   -3.3430
+Start  61 | QL PL   -4.3650 | Greedy PL   -3.3430
+Start  62 | QL PL   -3.3430 | Greedy PL   -3.6840
+Start  63 | QL PL   -3.2840 | Greedy PL   -3.2840
+Best Q-learning construction (before any refinement): -2.9180 dB
+Best before perturbation search: -2.4320 dB (from greedy)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-Crux_Graph18_infer.txt
+
+Optimization Complete (Q-learning, inference, best from greedy + perturbation search).
+Best Worst-Case Power Loss: -2.2620 dB
+SNR at this Power Loss: 100.0000 dB
+
+Mapping: 
+[  60] [  16] [  32] [  63] [  55] [  47] [  56] [  62] 
+[  12] [  14] [  17] [  29] [  54] [  39] [  58] [  53] 
+[   8] [  10] [  15] [  13] [  30] [  49] [  52] [  51] 
+[   4] [   3] [  18] [   9] [  27] [  19] [  50] [  46] 
+[  11] [   5] [  24] [  21] [   6] [  28] [  25] [  57] 
+[  31] [   1] [  20] [  36] [  44] [  23] [  59] [  40] 
+[   0] [   2] [  22] [  34] [  38] [  48] [  61] [  33] 
+[  35] [   7] [  43] [  26] [  37] [  41] [  42] [  45] 
+
+real	0m2.755s
+user	0m2.749s
+sys	0m0.004s

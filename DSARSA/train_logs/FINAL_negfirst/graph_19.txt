@@ -1,0 +1,78 @@
+Graph 19: 64 tasks on a 8x8 mesh (64 cores)
+Graph 19: 64 task slots, 8x8 mesh, 89 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph19_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph19_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph19_crosstalk.txt
+Training Q-learning for 5000 episodes...
+Episode     0 | PL -8.1210 dB | best -8.1210 dB | eps 0.298
+Episode   100 | PL -6.1750 dB | best -4.6380 dB | eps 0.181
+Episode   200 | PL -9.6220 dB | best -4.6380 dB | eps 0.110
+Episode   300 | PL -7.3700 dB | best -4.5930 dB | eps 0.066
+Episode   400 | PL -7.3700 dB | best -4.5930 dB | eps 0.050
+Episode   500 | PL -7.3700 dB | best -4.5930 dB | eps 0.050
+Episode   600 | PL -8.1210 dB | best -4.5930 dB | eps 0.050
+Episode   700 | PL -10.3720 dB | best -4.5930 dB | eps 0.050
+Episode   800 | PL -7.3700 dB | best -4.5930 dB | eps 0.050
+Episode   900 | PL -7.3700 dB | best -4.5030 dB | eps 0.050
+Episode  1000 | PL -8.1210 dB | best -4.5030 dB | eps 0.050
+Episode  1100 | PL -8.8710 dB | best -4.5030 dB | eps 0.050
+Episode  1200 | PL -10.3720 dB | best -4.5030 dB | eps 0.050
+Episode  1300 | PL -8.8710 dB | best -4.5030 dB | eps 0.050
+Episode  1400 | PL -6.6200 dB | best -4.5030 dB | eps 0.050
+Episode  1500 | PL -6.0040 dB | best -4.5030 dB | eps 0.050
+Episode  1600 | PL -7.3700 dB | best -4.5030 dB | eps 0.050
+Episode  1700 | PL -8.1210 dB | best -4.5030 dB | eps 0.050
+Episode  1800 | PL -5.8690 dB | best -4.5030 dB | eps 0.050
+Episode  1900 | PL -9.6220 dB | best -4.5030 dB | eps 0.050
+Episode  2000 | PL -8.8710 dB | best -4.5030 dB | eps 0.050
+Episode  2100 | PL -6.0040 dB | best -4.5030 dB | eps 0.050
+Episode  2200 | PL -6.6200 dB | best -4.5030 dB | eps 0.050
+Episode  2300 | PL -5.1180 dB | best -4.5030 dB | eps 0.050
+Episode  2400 | PL -6.6200 dB | best -4.5030 dB | eps 0.050
+Episode  2500 | PL -6.4850 dB | best -4.5030 dB | eps 0.050
+Episode  2600 | PL -6.2600 dB | best -4.5030 dB | eps 0.050
+Episode  2700 | PL -9.6220 dB | best -4.5030 dB | eps 0.050
+Episode  2800 | PL -7.3700 dB | best -4.5030 dB | eps 0.050
+Episode  2900 | PL -7.3700 dB | best -4.5030 dB | eps 0.050
+Episode  3000 | PL -9.6220 dB | best -4.5030 dB | eps 0.050
+Episode  3100 | PL -7.3700 dB | best -4.5030 dB | eps 0.050
+Episode  3200 | PL -8.1210 dB | best -4.5030 dB | eps 0.050
+Episode  3300 | PL -9.6220 dB | best -4.5030 dB | eps 0.050
+Episode  3400 | PL -6.0040 dB | best -4.5030 dB | eps 0.050
+Episode  3500 | PL -8.1210 dB | best -4.5030 dB | eps 0.050
+Episode  3600 | PL -9.6220 dB | best -4.5030 dB | eps 0.050
+Episode  3700 | PL -5.1330 dB | best -4.5030 dB | eps 0.050
+Episode  3800 | PL -10.3720 dB | best -4.3680 dB | eps 0.050
+Episode  3900 | PL -5.8690 dB | best -4.3680 dB | eps 0.050
+Episode  4000 | PL -7.3700 dB | best -4.3680 dB | eps 0.050
+Episode  4100 | PL -5.8410 dB | best -4.3680 dB | eps 0.050
+Episode  4200 | PL -5.7050 dB | best -4.3680 dB | eps 0.050
+Episode  4300 | PL -11.1230 dB | best -4.3680 dB | eps 0.050
+Episode  4400 | PL -7.3700 dB | best -4.3680 dB | eps 0.050
+Episode  4500 | PL -7.1010 dB | best -4.3680 dB | eps 0.050
+Episode  4600 | PL -7.3700 dB | best -4.3680 dB | eps 0.050
+Episode  4700 | PL -6.1310 dB | best -4.3680 dB | eps 0.050
+Episode  4800 | PL -5.8690 dB | best -4.3680 dB | eps 0.050
+Episode  4900 | PL -9.6220 dB | best -4.3680 dB | eps 0.050
+Episode  4999 | PL -7.3700 dB | best -4.3680 dB | eps 0.050
+Weights saved to results/qweights_ploss_OpticalData_Routing_Graphs-NegativeFirst_Graph19.txt
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-NegativeFirst_Graph19_train.txt
+
+Optimization Complete (Q-learning, training, best from training).
+Best Worst-Case Power Loss: -4.3680 dB
+SNR at this Power Loss: 3.2985 dB
+
+Mapping: 
+[  44] [  49] [  28] [  38] [  30] [  32] [  31] [  29] 
+[  45] [  60] [  56] [  61] [  37] [  16] [  22] [  24] 
+[  40] [  21] [  52] [  47] [  51] [  33] [  25] [  26] 
+[  34] [  53] [  18] [  39] [  14] [  10] [  13] [   5] 
+[  62] [  48] [  46] [  19] [  58] [  15] [   6] [  12] 
+[  50] [  59] [  57] [  55] [  41] [   4] [   3] [  23] 
+[  20] [   9] [  43] [  54] [  11] [   2] [   0] [  42] 
+[  17] [  35] [  27] [   8] [   1] [   7] [  36] [  63] 
+
+real	0m3.287s
+user	0m3.230s
+sys	0m0.056s

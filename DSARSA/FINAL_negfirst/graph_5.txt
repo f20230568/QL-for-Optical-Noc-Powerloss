@@ -1,0 +1,35 @@
+Graph 5: 12 tasks on a 4x3 mesh (12 cores)
+Graph 5: 12 task slots, 4x3 mesh, 22 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph5_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph5_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph5_crosstalk.txt
+Start   0 | QL PL   -4.5430 | Greedy PL   -4.1420
+Start   1 | QL PL   -4.1420 | Greedy PL   -3.6970
+Start   2 | QL PL   -4.1420 | Greedy PL   -3.6170
+Start   3 | QL PL   -3.2600 | Greedy PL   -5.0230
+Start   4 | QL PL   -3.2750 | Greedy PL   -4.1420
+Start   5 | QL PL   -3.6170 | Greedy PL   -3.2750
+Start   6 | QL PL   -3.6970 | Greedy PL   -4.1420
+Start   7 | QL PL   -4.1420 | Greedy PL   -3.2600
+Start   8 | QL PL   -3.2600 | Greedy PL   -3.6970
+Start   9 | QL PL   -4.5430 | Greedy PL   -3.2600
+Start  10 | QL PL   -3.6970 | Greedy PL   -3.6970
+Start  11 | QL PL   -4.5430 | Greedy PL   -4.1420
+Best Q-learning construction (before any refinement): -3.2600 dB
+Best before perturbation search: -2.5130 dB (from greedy)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-NegativeFirst_Graph5_infer.txt
+
+Optimization Complete (Q-learning, inference, best from greedy).
+Best Worst-Case Power Loss: -2.5130 dB
+SNR at this Power Loss: 9.0555 dB
+
+Mapping: 
+[  11] [   4] [   7] 
+[   2] [   5] [   3] 
+[   9] [   1] [   8] 
+[  10] [   0] [   6] 
+
+real	0m0.031s
+user	0m0.027s
+sys	0m0.004s

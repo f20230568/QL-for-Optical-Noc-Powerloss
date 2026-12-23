@@ -1,0 +1,47 @@
+Graph 12: 24 tasks on a 4x6 mesh (24 cores)
+Graph 12: 24 task slots, 4x6 mesh, 21 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph12_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph12_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph12_crosstalk.txt
+Start   0 | QL PL   -2.2450 | Greedy PL   -4.1730
+Start   1 | QL PL   -2.5130 | Greedy PL   -4.1730
+Start   2 | QL PL   -2.5930 | Greedy PL   -7.0750
+Start   3 | QL PL   -2.5930 | Greedy PL   -4.7880
+Start   4 | QL PL   -2.6780 | Greedy PL   -3.8880
+Start   5 | QL PL   -1.8700 | Greedy PL   -4.7880
+Start   6 | QL PL   -2.5930 | Greedy PL   -4.6530
+Start   7 | QL PL   -2.3650 | Greedy PL   -4.7880
+Start   8 | QL PL   -3.0380 | Greedy PL   -5.4600
+Start   9 | QL PL   -3.8450 | Greedy PL   -6.2680
+Start  10 | QL PL   -2.3650 | Greedy PL   -3.1730
+Start  11 | QL PL   -2.6780 | Greedy PL   -3.1730
+Start  12 | QL PL   -2.5930 | Greedy PL   -4.6530
+Start  13 | QL PL   -2.3650 | Greedy PL   -4.6530
+Start  14 | QL PL   -3.0380 | Greedy PL   -5.9080
+Start  15 | QL PL   -3.8450 | Greedy PL   -6.2680
+Start  16 | QL PL   -2.3650 | Greedy PL   -4.7880
+Start  17 | QL PL   -2.6780 | Greedy PL   -6.5500
+Start  18 | QL PL   -1.7850 | Greedy PL   -2.3650
+Start  19 | QL PL   -2.5130 | Greedy PL   -2.3650
+Start  20 | QL PL   -2.5130 | Greedy PL   -5.4600
+Start  21 | QL PL   -2.5130 | Greedy PL   -4.6530
+Start  22 | QL PL   -2.2730 | Greedy PL   -5.4600
+Start  23 | QL PL   -3.8450 | Greedy PL   -3.1730
+Best Q-learning construction (before any refinement): -1.7850 dB
+Best before perturbation search: -1.7850 dB (from Q-learning)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-NegativeFirst_Graph12_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning).
+Best Worst-Case Power Loss: -1.7850 dB
+SNR at this Power Loss: 16.2531 dB
+
+Mapping: 
+[  16] [  17] [  18] [   3] [   2] [   1] 
+[  15] [  14] [   4] [  22] [  23] [   0] 
+[  10] [  13] [   5] [  21] [   9] [   6] 
+[  11] [  12] [  19] [  20] [   8] [   7] 
+
+real	0m0.096s
+user	0m0.096s
+sys	0m0.000s

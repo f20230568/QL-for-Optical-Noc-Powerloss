@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-XY-OR
+Mode train
+SelectedFrom training
+WorstPowerLoss_dB -5.357000
+SNR_dB 1.243320
+Mapping (row-major, task per tile, -1 = empty)
+48	50	64	56	33	25	18	43	34
+41	37	69	21	40	58	44	49	39
+55	14	20	47	26	12	8	5	6
+38	45	16	66	22	24	10	4	32
+62	70	13	59	3	1	0	7	23
+61	67	27	29	2	11	31	9	57
+46	42	36	63	30	65	15	68	19
+54	51	53	35	17	28	71	60	52

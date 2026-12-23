@@ -1,0 +1,91 @@
+Graph 19: 64 tasks on a 8x8 mesh (64 cores)
+Graph 19: 64 task slots, 8x8 mesh, 89 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph19_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph19_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph19_crosstalk.txt
+Start   0 | DSARSA PL   -6.9250 | Greedy PL   -6.0040
+Start   1 | DSARSA PL   -5.8690 | Greedy PL   -6.0040
+Start   2 | DSARSA PL   -5.4240 | Greedy PL   -8.8710
+Start   3 | DSARSA PL   -5.8690 | Greedy PL   -5.4240
+Start   4 | DSARSA PL   -5.2530 | Greedy PL   -6.9250
+Start   5 | DSARSA PL   -5.8840 | Greedy PL   -6.6200
+Start   6 | DSARSA PL   -5.8690 | Greedy PL   -7.6760
+Start   7 | DSARSA PL   -8.1210 | Greedy PL   -9.6220
+Start   8 | DSARSA PL   -5.2530 | Greedy PL   -6.1750
+Start   9 | DSARSA PL   -6.1750 | Greedy PL   -5.8840
+Start  10 | DSARSA PL   -5.1330 | Greedy PL   -6.9250
+Start  11 | DSARSA PL   -5.2530 | Greedy PL   -7.3700
+Start  12 | DSARSA PL   -4.5030 | Greedy PL   -7.6760
+Start  13 | DSARSA PL   -5.8840 | Greedy PL   -5.8690
+Start  14 | DSARSA PL   -7.3700 | Greedy PL   -5.8690
+Start  15 | DSARSA PL   -5.8690 | Greedy PL   -7.3700
+Start  16 | DSARSA PL   -6.6200 | Greedy PL   -5.4240
+Start  17 | DSARSA PL   -6.1750 | Greedy PL   -7.3700
+Start  18 | DSARSA PL   -5.8690 | Greedy PL   -5.8690
+Start  19 | DSARSA PL   -6.6200 | Greedy PL   -6.6200
+Start  20 | DSARSA PL   -8.1210 | Greedy PL   -6.1750
+Start  21 | DSARSA PL   -6.6200 | Greedy PL   -8.4260
+Start  22 | DSARSA PL   -7.3700 | Greedy PL   -6.6200
+Start  23 | DSARSA PL   -6.6200 | Greedy PL   -7.3700
+Start  24 | DSARSA PL   -9.1770 | Greedy PL   -8.8710
+Start  25 | DSARSA PL   -7.3700 | Greedy PL   -8.1210
+Start  26 | DSARSA PL   -5.4240 | Greedy PL   -6.0040
+Start  27 | DSARSA PL   -8.8710 | Greedy PL   -5.4240
+Start  28 | DSARSA PL   -5.8840 | Greedy PL   -5.8690
+Start  29 | DSARSA PL   -6.6200 | Greedy PL   -6.0040
+Start  30 | DSARSA PL   -7.3700 | Greedy PL   -8.1210
+Start  31 | DSARSA PL   -5.8690 | Greedy PL   -6.1750
+Start  32 | DSARSA PL   -8.1210 | Greedy PL   -8.1210
+Start  33 | DSARSA PL   -8.8710 | Greedy PL   -8.8710
+Start  34 | DSARSA PL   -5.4240 | Greedy PL   -5.1330
+Start  35 | DSARSA PL   -5.8690 | Greedy PL   -5.8840
+Start  36 | DSARSA PL   -6.1750 | Greedy PL   -8.1210
+Start  37 | DSARSA PL   -6.6200 | Greedy PL   -7.3700
+Start  38 | DSARSA PL   -5.8690 | Greedy PL   -7.3700
+Start  39 | DSARSA PL   -8.1210 | Greedy PL   -6.0040
+Start  40 | DSARSA PL   -7.3700 | Greedy PL   -8.1210
+Start  41 | DSARSA PL   -7.3700 | Greedy PL   -6.6200
+Start  42 | DSARSA PL   -5.2530 | Greedy PL   -5.8690
+Start  43 | DSARSA PL   -6.6200 | Greedy PL   -5.8690
+Start  44 | DSARSA PL   -8.1210 | Greedy PL   -5.8690
+Start  45 | DSARSA PL   -6.6200 | Greedy PL   -6.6200
+Start  46 | DSARSA PL   -9.1770 | Greedy PL   -6.9250
+Start  47 | DSARSA PL   -5.8690 | Greedy PL   -6.6200
+Start  48 | DSARSA PL   -6.6200 | Greedy PL   -6.6200
+Start  49 | DSARSA PL   -7.3700 | Greedy PL   -5.8690
+Start  50 | DSARSA PL   -6.6200 | Greedy PL   -6.1750
+Start  51 | DSARSA PL   -7.3700 | Greedy PL   -5.8690
+Start  52 | DSARSA PL   -7.3700 | Greedy PL   -8.8710
+Start  53 | DSARSA PL   -6.9250 | Greedy PL   -8.8710
+Start  54 | DSARSA PL   -7.3700 | Greedy PL   -6.1750
+Start  55 | DSARSA PL   -6.1750 | Greedy PL   -6.0040
+Start  56 | DSARSA PL   -7.3700 | Greedy PL   -6.6200
+Start  57 | DSARSA PL   -5.8690 | Greedy PL   -5.8690
+Start  58 | DSARSA PL   -6.0040 | Greedy PL   -5.1180
+Start  59 | DSARSA PL   -8.1210 | Greedy PL   -5.1330
+Start  60 | DSARSA PL   -8.8710 | Greedy PL   -8.8710
+Start  61 | DSARSA PL   -6.0040 | Greedy PL   -6.6200
+Start  62 | DSARSA PL   -7.3700 | Greedy PL   -5.4240
+Start  63 | DSARSA PL   -9.6220 | Greedy PL   -6.1750
+Best Deep SARSA construction (before any refinement): -4.5030 dB
+Best before perturbation search: -3.1720 dB (from Deep SARSA)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-WestFirst_Graph19_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from Deep SARSA + perturbation search).
+Best Worst-Case Power Loss: -2.8820 dB
+SNR at this Power Loss: 6.1450 dB
+
+Mapping: 
+[  63] [  42] [  58] [  55] [  35] [  57] [  62] [  59] 
+[   7] [   8] [  30] [  27] [  43] [  54] [  36] [  51] 
+[   4] [  48] [  41] [  19] [  25] [  24] [  23] [  29] 
+[   1] [  34] [  11] [  20] [  17] [   9] [  22] [  31] 
+[   2] [  33] [  14] [  21] [  15] [  12] [  16] [  38] 
+[   0] [  47] [  10] [   6] [   5] [  32] [  28] [  37] 
+[  26] [  13] [   3] [  18] [  40] [  46] [  39] [  53] 
+[  56] [  52] [  45] [  60] [  50] [  61] [  44] [  49] 
+
+real	0m6.230s
+user	0m6.181s
+sys	0m0.048s

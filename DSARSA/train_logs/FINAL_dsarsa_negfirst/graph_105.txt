@@ -1,0 +1,36 @@
+Graph 105: 64 tasks on a 8x8 mesh (64 cores)
+Graph 105: 64 task slots, 8x8 mesh, 156 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph105_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph105_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph105_crosstalk.txt
+Training Deep SARSA for 500 episodes...
+Episode     0 | PL -11.1230 dB | best -11.1230 dB | eps 0.298
+Episode   100 | PL -9.8920 dB | best -6.1400 dB | eps 0.181
+Episode   200 | PL -7.9860 dB | best -6.1400 dB | eps 0.110
+Eval after   250 episodes | greedy policy best -5.8690 dB, mean -8.7792 dB  <- kept
+Episode   300 | PL -7.3700 dB | best -6.1400 dB | eps 0.066
+Episode   400 | PL -7.3700 dB | best -6.1400 dB | eps 0.050
+Episode   499 | PL -8.7360 dB | best -5.8690 dB | eps 0.050
+Eval after   500 episodes | greedy policy best -6.6200 dB, mean -8.8478 dB
+Keeping the weights from episode 250 (greedy policy best -5.8690 dB, mean -8.7792 dB)
+Weights saved to results/dsarsa_ploss_OpticalData_Routing_Graphs-NegativeFirst_Graph105.txt
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-NegativeFirst_Graph105_train.txt
+
+Optimization Complete (Deep SARSA, training, best from training).
+Best Worst-Case Power Loss: -5.8690 dB
+SNR at this Power Loss: -0.3575 dB
+
+Mapping: 
+[  21] [  31] [  26] [  42] [  57] [  10] [  30] [   4] 
+[  37] [  23] [  17] [  46] [  18] [  22] [  33] [  14] 
+[  25] [  43] [  24] [  48] [  53] [  34] [  12] [  58] 
+[  19] [  20] [  49] [  55] [   0] [  40] [  51] [  54] 
+[  47] [  27] [  56] [   1] [  52] [  38] [   7] [  45] 
+[  16] [  60] [  11] [  61] [  50] [  44] [   5] [  28] 
+[  63] [  36] [  13] [  39] [   2] [  41] [  32] [  59] 
+[   9] [   3] [   8] [  62] [   6] [  29] [  35] [  15] 
+
+real	0m3.330s
+user	0m3.239s
+sys	0m0.088s

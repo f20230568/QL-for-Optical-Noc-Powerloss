@@ -1,0 +1,10 @@
+DataDir OpticalData_Routing/Graphs-NegativeFirst
+Mode train
+SelectedFrom training
+WorstPowerLoss_dB -1.933000
+SNR_dB 14.216306
+Mapping (row-major, task per tile, -1 = empty)
+11	10	9
+8	5	3
+7	0	2
+4	1	6

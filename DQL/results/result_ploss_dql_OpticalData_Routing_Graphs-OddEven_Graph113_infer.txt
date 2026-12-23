@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-OddEven
+Mode infer
+SelectedFrom Deep Q-learning
+WorstPowerLoss_dB -11.123000
+SNR_dB -17.809524
+Mapping (row-major, task per tile, -1 = empty)
+32	42	33	1	35	21	9	16
+41	23	38	13	14	12	5	62
+34	40	15	57	28	37	39	11
+30	45	50	8	22	10	31	46
+59	63	53	6	51	58	55	18
+0	60	49	54	7	47	24	25
+44	29	48	43	56	20	27	3
+2	17	36	52	4	26	19	61

@@ -1,0 +1,47 @@
+Graph 12: 24 tasks on a 4x6 mesh (24 cores)
+Graph 12: 24 task slots, 4x6 mesh, 21 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-NegativeFirst
+Power loss file : OpticalData_Routing/Graphs-NegativeFirst/powerloss/appGraph12_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph12_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-NegativeFirst/crosstalk/appGraph12_crosstalk.txt
+Start   0 | DQL PL   -3.9800 | Greedy PL   -4.1730
+Start   1 | DQL PL   -5.1000 | Greedy PL   -4.1730
+Start   2 | DQL PL   -1.8700 | Greedy PL   -7.0750
+Start   3 | DQL PL   -2.5130 | Greedy PL   -4.7880
+Start   4 | DQL PL   -3.0380 | Greedy PL   -3.8880
+Start   5 | DQL PL   -3.0380 | Greedy PL   -4.7880
+Start   6 | DQL PL   -4.7880 | Greedy PL   -4.6530
+Start   7 | DQL PL   -4.7880 | Greedy PL   -4.7880
+Start   8 | DQL PL   -3.0380 | Greedy PL   -5.4600
+Start   9 | DQL PL   -5.4600 | Greedy PL   -6.2680
+Start  10 | DQL PL   -3.8450 | Greedy PL   -3.1730
+Start  11 | DQL PL   -3.0530 | Greedy PL   -3.1730
+Start  12 | DQL PL   -4.2930 | Greedy PL   -4.6530
+Start  13 | DQL PL   -3.9800 | Greedy PL   -4.6530
+Start  14 | DQL PL   -3.1730 | Greedy PL   -5.9080
+Start  15 | DQL PL   -3.8880 | Greedy PL   -6.2680
+Start  16 | DQL PL   -4.6530 | Greedy PL   -4.7880
+Start  17 | DQL PL   -2.5930 | Greedy PL   -6.5500
+Start  18 | DQL PL   -5.1000 | Greedy PL   -2.3650
+Start  19 | DQL PL   -4.7880 | Greedy PL   -2.3650
+Start  20 | DQL PL   -2.3650 | Greedy PL   -5.4600
+Start  21 | DQL PL   -2.6780 | Greedy PL   -4.6530
+Start  22 | DQL PL   -2.5930 | Greedy PL   -5.4600
+Start  23 | DQL PL   -4.2930 | Greedy PL   -3.1730
+Best Deep Q-learning construction (before any refinement): -1.8700 dB
+Best before perturbation search: -1.7850 dB (from greedy)
+Result saved to results/result_ploss_dql_OpticalData_Routing_Graphs-NegativeFirst_Graph12_infer.txt
+
+Optimization Complete (Deep Q-learning, inference, best from greedy).
+Best Worst-Case Power Loss: -1.7850 dB
+SNR at this Power Loss: 16.2682 dB
+
+Mapping: 
+[  16] [  17] [  18] [   2] [   8] [   9] 
+[  15] [  14] [   3] [   1] [   7] [   6] 
+[  13] [  10] [   4] [   0] [  19] [  20] 
+[  12] [  11] [   5] [  23] [  22] [  21] 
+
+real	0m0.090s
+user	0m0.090s
+sys	0m0.000s

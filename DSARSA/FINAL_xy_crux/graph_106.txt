@@ -1,0 +1,92 @@
+Graph 106: 64 tasks on a 8x8 mesh (64 cores)
+Graph 106: 64 task slots, 8x8 mesh, 2016 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph106_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph106_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph106_crosstalk.txt
+Start   0 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start   1 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start   2 | QL PL   -4.4070 | Greedy PL   -4.6180
+Start   3 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   4 | QL PL   -4.3480 | Greedy PL   -4.3480
+Start   5 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start   6 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   7 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   8 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start   9 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  10 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  11 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  12 | QL PL   -4.3480 | Greedy PL   -4.4070
+Start  13 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  14 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  15 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  16 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  17 | QL PL   -4.4070 | Greedy PL   -4.3480
+Start  18 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  19 | QL PL   -4.4070 | Greedy PL   -4.6180
+Start  20 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  21 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  22 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  23 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  24 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  25 | QL PL   -4.6180 | Greedy PL   -4.3480
+Start  26 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  27 | QL PL   -4.3480 | Greedy PL   -4.6180
+Start  28 | QL PL   -4.6180 | Greedy PL   -4.3480
+Start  29 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  30 | QL PL   -4.3480 | Greedy PL   -4.4070
+Start  31 | QL PL   -4.3480 | Greedy PL   -4.3480
+Start  32 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  33 | QL PL   -4.6180 | Greedy PL   -4.3480
+Start  34 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  35 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  36 | QL PL   -4.3480 | Greedy PL   -4.4070
+Start  37 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  38 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  39 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  40 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  41 | QL PL   -4.4070 | Greedy PL   -4.3480
+Start  42 | QL PL   -4.3480 | Greedy PL   -4.3480
+Start  43 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  44 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  45 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  46 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  47 | QL PL   -4.4070 | Greedy PL   -4.6180
+Start  48 | QL PL   -4.4070 | Greedy PL   -4.3480
+Start  49 | QL PL   -4.4070 | Greedy PL   -4.3480
+Start  50 | QL PL   -4.3480 | Greedy PL   -4.3480
+Start  51 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  52 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  53 | QL PL   -4.4070 | Greedy PL   -4.6180
+Start  54 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  55 | QL PL   -4.4070 | Greedy PL   -4.4070
+Start  56 | QL PL   -4.3480 | Greedy PL   -4.3480
+Start  57 | QL PL   -4.4070 | Greedy PL   -4.3480
+Start  58 | QL PL   -4.4070 | Greedy PL   -4.3480
+Start  59 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  60 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  61 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  62 | QL PL   -4.6180 | Greedy PL   -4.4070
+Start  63 | QL PL   -4.4070 | Greedy PL   -4.4070
+Best Q-learning construction (before any refinement): -4.3480 dB
+Best before perturbation search: -4.3480 dB (from Q-learning)
+Perturbation search stopped by time budget after 3807 kicks.
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-Crux_Graph106_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning).
+Best Worst-Case Power Loss: -4.3480 dB
+SNR at this Power Loss: -11.1052 dB
+
+Mapping: 
+[  44] [  48] [  50] [  42] [  52] [  39] [  49] [  63] 
+[  40] [  56] [  28] [  41] [  35] [  31] [  37] [  47] 
+[  24] [  54] [  14] [  17] [  19] [  15] [  57] [  59] 
+[  32] [  20] [   9] [  12] [  60] [  45] [   3] [  13] 
+[  10] [  34] [  11] [   7] [  55] [  29] [  51] [  61] 
+[  46] [  22] [   8] [  23] [  27] [  43] [  33] [  25] 
+[  26] [  18] [   4] [  30] [  21] [   5] [  53] [  62] 
+[   0] [   2] [  38] [   6] [  36] [   1] [  58] [  16] 
+
+real	0m12.113s
+user	0m12.070s
+sys	0m0.040s

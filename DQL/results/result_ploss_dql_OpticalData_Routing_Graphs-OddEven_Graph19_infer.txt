@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-OddEven
+Mode infer
+SelectedFrom greedy + perturbation search
+WorstPowerLoss_dB -2.867000
+SNR_dB 6.171279
+Mapping (row-major, task per tile, -1 = empty)
+1	0	60	3	61	5	50	22
+52	2	10	6	14	46	39	12
+7	47	13	11	18	15	25	31
+56	26	4	34	19	30	37	23
+45	8	33	27	20	24	16	38
+44	40	41	48	17	9	32	36
+49	21	42	35	55	43	29	28
+53	63	58	59	57	54	62	51

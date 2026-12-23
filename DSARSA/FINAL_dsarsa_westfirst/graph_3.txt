@@ -1,0 +1,29 @@
+Graph 3: 8 tasks on a 2x4 mesh (8 cores)
+Graph 3: 8 task slots, 2x4 mesh, 8 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph3_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph3_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph3_crosstalk.txt
+Start   0 | DSARSA PL   -2.1000 | Greedy PL   -2.6800
+Start   1 | DSARSA PL   -2.6800 | Greedy PL   -3.6460
+Start   2 | DSARSA PL   -2.5450 | Greedy PL   -3.6460
+Start   3 | DSARSA PL   -2.6800 | Greedy PL   -2.6800
+Start   4 | DSARSA PL   -2.6800 | Greedy PL   -2.6800
+Start   5 | DSARSA PL   -2.6800 | Greedy PL   -3.6460
+Start   6 | DSARSA PL   -2.1000 | Greedy PL   -3.6460
+Start   7 | DSARSA PL   -2.1000 | Greedy PL   -2.6800
+Best Deep SARSA construction (before any refinement): -2.1000 dB
+Best before perturbation search: -2.1000 dB (from Deep SARSA)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-WestFirst_Graph3_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from Deep SARSA).
+Best Worst-Case Power Loss: -2.1000 dB
+SNR at this Power Loss: 16.3815 dB
+
+Mapping: 
+[   7] [   6] [   3] [   2] 
+[   5] [   4] [   0] [   1] 
+
+real	0m0.005s
+user	0m0.004s
+sys	0m0.000s

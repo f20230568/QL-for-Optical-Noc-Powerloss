@@ -1,0 +1,36 @@
+Graph 20: 64 tasks on a 8x8 mesh (64 cores)
+Graph 20: 64 task slots, 8x8 mesh, 98 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph20_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph20_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph20_crosstalk.txt
+Training Deep SARSA for 500 episodes...
+Episode     0 | PL -9.6220 dB | best -9.6220 dB | eps 0.298
+Episode   100 | PL -7.3700 dB | best -5.2530 dB | eps 0.181
+Episode   200 | PL -6.0040 dB | best -5.2530 dB | eps 0.110
+Eval after   250 episodes | greedy policy best -4.6730 dB, mean -7.6952 dB  <- kept
+Episode   300 | PL -9.6220 dB | best -5.2530 dB | eps 0.066
+Episode   400 | PL -8.1210 dB | best -4.6730 dB | eps 0.050
+Episode   499 | PL -8.8710 dB | best -4.6730 dB | eps 0.050
+Eval after   500 episodes | greedy policy best -5.1180 dB, mean -7.7636 dB
+Keeping the weights from episode 250 (greedy policy best -4.6730 dB, mean -7.6952 dB)
+Weights saved to results/dsarsa_ploss_OpticalData_Routing_Graphs-WestFirst_Graph20.txt
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-WestFirst_Graph20_train.txt
+
+Optimization Complete (Deep SARSA, training, best from training).
+Best Worst-Case Power Loss: -4.6730 dB
+SNR at this Power Loss: 1.2014 dB
+
+Mapping: 
+[  35] [  37] [  49] [  18] [  44] [  52] [  20] [  47] 
+[  40] [  63] [  61] [  11] [  19] [  48] [  43] [  62] 
+[  38] [  39] [   3] [  50] [  17] [  42] [  51] [  41] 
+[  21] [   0] [  26] [   4] [   2] [  60] [  46] [  53] 
+[  25] [   8] [  23] [  13] [   1] [  12] [  15] [  22] 
+[   9] [  30] [  14] [   7] [   6] [  24] [  27] [  56] 
+[  10] [  36] [  28] [   5] [  59] [  45] [  16] [  58] 
+[  34] [  32] [  29] [  31] [  33] [  57] [  55] [  54] 
+
+real	0m2.636s
+user	0m2.543s
+sys	0m0.092s

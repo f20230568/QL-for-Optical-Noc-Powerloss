@@ -1,6 +1,6 @@
 #!/bin/bash
 # Collects the DP run outputs (written by run_dp.sh) into one Excel file,
-# one sheet per routing heuristic.
+# one sheet per routing heuristic and mode.
 #
 # Usage: bash convert_dp.sh            -> dp.xlsx
 #        bash convert_dp.sh other.xlsx -> other.xlsx
@@ -21,14 +21,11 @@ from openpyxl.styles import Alignment, Font
 
 OUTPUT = sys.argv[1]
 
-# Same order as the Q-learning workbook
-folders = [
-    "FINAL_DP_negfirst",
-    "FINAL_DP_oddeven",
-    "FINAL_DP_westfirst",
-    "FINAL_DP_xy_or",
-    "FINAL_DP_xy_crux"
-]
+# Same routing order as the Q-learning workbook; each mode found gets its own
+# sheets (PDPCompo first, then Compo, PCompo, DPCompo).
+routings = ["FINAL_DP_negfirst", "FINAL_DP_oddeven", "FINAL_DP_westfirst",
+            "FINAL_DP_xy_or", "FINAL_DP_xy_crux"]
+folders = [r + tag for tag in ["", "_compo", "_pcompo", "_dpcompo"] for r in routings]
 
 NUM = r'([-+]?\d*\.?\d+(?:[eE][-+]?\d+)?)'
 

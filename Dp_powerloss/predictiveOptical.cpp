@@ -40,6 +40,8 @@
 // Algorithm 3: N start routers split into T blocks, floor(N/T) each and one
 //   extra for the first N mod T; T = min(hardware_concurrency (20 if 0), N).
 // Active edges A: an edge becomes active once both of its IP cores are mapped.
+// Every direction of an edge that carries traffic in Graph<N>.txt is checked,
+// because turn-model routes from s to d and from d to s differ.
 
 #include <iostream>
 #include <fstream>
@@ -68,8 +70,9 @@ static vector<vector<pair<int,int> > > g_adj;       // core -> (neighbour, edge)
 static vector<float> g_cumbw;                       // cumulative bandwidth
 static int g_start_core = 0;
 
+// Loss of edge e: the worse of its directions that carry traffic.
 static inline double edge_loss(int e, const unsigned short* inv) {
-    return g_powerloss[inv[edges[e].source]][inv[edges[e].destination]];
+    return edgePowerLoss(g_powerloss, edges[e].dir, inv[edges[e].source], inv[edges[e].destination]);
 }
 
 // --- Setup: SORTEDGESDECN and SELSTARTCORE ---
@@ -212,7 +215,9 @@ int find_positions(const MapState& s, int core, vector<unsigned short>& P) {
         for(size_t k = 0; k < g_adj[core].size(); k++) {
             int other = g_adj[core][k].first;
             if(!s.mapped[other]) continue;
-            double l = (core < other) ? g_powerloss[t][s.inv[other]] : g_powerloss[s.inv[other]][t];
+            int e = g_adj[core][k].second;
+            double l = (core < other) ? edgePowerLoss(g_powerloss, edges[e].dir, t, s.inv[other])
+                                      : edgePowerLoss(g_powerloss, edges[e].dir, s.inv[other], t);
             if(l < v) v = l;
         }
         if(v > best + EPS) { best = v; count = 0; P[count++] = t; }

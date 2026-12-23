@@ -1,0 +1,32 @@
+Graph 6: 12 tasks on a 4x3 mesh (12 cores)
+Graph 6: 12 task slots, 4x3 mesh, 12 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+Power loss file : OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph6_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph6_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph6_crosstalk.txt
+Training Deep SARSA for 500 episodes...
+Episode     0 | PL -3.6970 dB | best -3.6970 dB | eps 0.298
+Episode   100 | PL -3.2600 dB | best -1.9330 dB | eps 0.181
+Episode   200 | PL -2.5130 dB | best -1.9330 dB | eps 0.110
+Eval after   250 episodes | greedy policy best -2.3930 dB, mean -3.1254 dB  <- kept
+Episode   300 | PL -2.5130 dB | best -1.9330 dB | eps 0.066
+Episode   400 | PL -3.2750 dB | best -1.9330 dB | eps 0.050
+Episode   499 | PL -3.6970 dB | best -1.9330 dB | eps 0.050
+Eval after   500 episodes | greedy policy best -2.3930 dB, mean -3.0532 dB  <- kept
+Keeping the weights from episode 500 (greedy policy best -2.3930 dB, mean -3.0532 dB)
+Weights saved to results/dsarsa_ploss_OpticalData_Routing_Graphs-XY-OR_Graph6.txt
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-XY-OR_Graph6_train.txt
+
+Optimization Complete (Deep SARSA, training, best from training).
+Best Worst-Case Power Loss: -1.9330 dB
+SNR at this Power Loss: 16.2536 dB
+
+Mapping: 
+[   6] [   5] [   1] 
+[   9] [   2] [   0] 
+[   8] [   7] [   4] 
+[  10] [  11] [   3] 
+
+real	0m0.048s
+user	0m0.043s
+sys	0m0.004s

@@ -1,0 +1,39 @@
+Graph 8: 16 tasks on a 4x4 mesh (16 cores)
+Graph 8: 16 task slots, 4x4 mesh, 20 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph8_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph8_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph8_crosstalk.txt
+Start   0 | DSARSA PL   -5.2380 | Greedy PL   -3.1640
+Start   1 | DSARSA PL   -5.6830 | Greedy PL   -3.5490
+Start   2 | DSARSA PL   -5.6830 | Greedy PL   -5.6830
+Start   3 | DSARSA PL   -4.8380 | Greedy PL   -5.6830
+Start   4 | DSARSA PL   -5.6830 | Greedy PL   -3.9940
+Start   5 | DSARSA PL   -5.6830 | Greedy PL   -3.5490
+Start   6 | DSARSA PL   -3.9940 | Greedy PL   -4.8380
+Start   7 | DSARSA PL   -2.7040 | Greedy PL   -3.5490
+Start   8 | DSARSA PL   -4.8380 | Greedy PL   -5.6830
+Start   9 | DSARSA PL   -3.5490 | Greedy PL   -3.1640
+Start  10 | DSARSA PL   -4.3930 | Greedy PL   -5.2380
+Start  11 | DSARSA PL   -4.8380 | Greedy PL   -4.3930
+Start  12 | DSARSA PL   -2.3040 | Greedy PL   -4.8380
+Start  13 | DSARSA PL   -4.3930 | Greedy PL   -3.1640
+Start  14 | DSARSA PL   -5.6830 | Greedy PL   -5.2380
+Start  15 | DSARSA PL   -3.2840 | Greedy PL   -5.2380
+Best Deep SARSA construction (before any refinement): -2.3040 dB
+Best before perturbation search: -2.3040 dB (from Deep SARSA)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-WestFirst_Graph8_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from Deep SARSA + perturbation search).
+Best Worst-Case Power Loss: -1.8590 dB
+SNR at this Power Loss: 12.6197 dB
+
+Mapping: 
+[   9] [   8] [  11] [  10] 
+[   7] [   5] [  12] [  14] 
+[   6] [   4] [  13] [   0] 
+[  15] [   3] [   2] [   1] 
+
+real	0m0.036s
+user	0m0.036s
+sys	0m0.000s

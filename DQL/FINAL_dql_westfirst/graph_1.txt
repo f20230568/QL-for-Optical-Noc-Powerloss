@@ -1,0 +1,8 @@
+Error: cannot open powerloss file OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph1_loss.txt
+Graph 1: 16 tasks on a 4x4 mesh (16 cores)
+Graph 1: 16 task slots, 4x4 mesh, 20 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

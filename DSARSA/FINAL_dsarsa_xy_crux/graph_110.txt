@@ -1,0 +1,93 @@
+Error: OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph110_valid.txt is missing 7902346 values.
+Warning: crosstalk data incomplete - reported SNR values are not reliable.
+Graph 110: 64 tasks on a 8x8 mesh (64 cores)
+Graph 110: 64 task slots, 8x8 mesh, 2016 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph110_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph110_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph110_crosstalk.txt
+Start   0 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   1 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   2 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   3 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   4 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   5 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   6 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   7 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   8 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start   9 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  10 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  11 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  12 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  13 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  14 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  15 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  16 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  17 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  18 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  19 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  20 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  21 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  22 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  23 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  24 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  25 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  26 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  27 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  28 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  29 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  30 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  31 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  32 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  33 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  34 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  35 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  36 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  37 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  38 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  39 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  40 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  41 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  42 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  43 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  44 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  45 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  46 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  47 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  48 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  49 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  50 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  51 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  52 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  53 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  54 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  55 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  56 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  57 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  58 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  59 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  60 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  61 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  62 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Start  63 | DSARSA PL   -4.6180 | Greedy PL   -4.6180
+Best Deep SARSA construction (before any refinement): -4.6180 dB
+Best before perturbation search: -4.6180 dB (from Deep SARSA)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-XY-Crux_Graph110_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from Deep SARSA).
+Best Worst-Case Power Loss: -4.6180 dB
+SNR at this Power Loss: -14.3110 dB
+
+Mapping: 
+[  20] [  22] [  18] [  13] [   5] [  14] [   3] [  48] 
+[  32] [   2] [  36] [  17] [  38] [   1] [  19] [  12] 
+[  45] [  62] [  49] [  55] [  58] [  43] [   6] [  28] 
+[  53] [  57] [  60] [  50] [  23] [  56] [  39] [  37] 
+[   0] [  52] [  54] [  34] [  59] [  41] [  24] [  16] 
+[  63] [  21] [  46] [  51] [  40] [  30] [  61] [  27] 
+[   9] [  25] [  44] [  42] [   7] [  47] [  31] [  35] 
+[  33] [  10] [   4] [   8] [  15] [  29] [  26] [  11] 
+
+real	0m6.800s
+user	0m6.767s
+sys	0m0.032s

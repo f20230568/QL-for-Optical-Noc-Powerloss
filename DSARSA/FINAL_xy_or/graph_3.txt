@@ -1,0 +1,29 @@
+Graph 3: 8 tasks on a 2x4 mesh (8 cores)
+Graph 3: 8 task slots, 2x4 mesh, 8 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+Power loss file : OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph3_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph3_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph3_crosstalk.txt
+Start   0 | QL PL   -2.6800 | Greedy PL   -2.6800
+Start   1 | QL PL   -2.1000 | Greedy PL   -3.6460
+Start   2 | QL PL   -2.6800 | Greedy PL   -3.6460
+Start   3 | QL PL   -2.6800 | Greedy PL   -2.6800
+Start   4 | QL PL   -2.6800 | Greedy PL   -2.6800
+Start   5 | QL PL   -2.6800 | Greedy PL   -3.6460
+Start   6 | QL PL   -2.1000 | Greedy PL   -3.6460
+Start   7 | QL PL   -2.6800 | Greedy PL   -2.6800
+Best Q-learning construction (before any refinement): -2.1000 dB
+Best before perturbation search: -2.1000 dB (from Q-learning)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-OR_Graph3_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning).
+Best Worst-Case Power Loss: -2.1000 dB
+SNR at this Power Loss: 16.3815 dB
+
+Mapping: 
+[   7] [   6] [   3] [   2] 
+[   5] [   4] [   0] [   1] 
+
+real	0m0.003s
+user	0m0.003s
+sys	0m0.000s

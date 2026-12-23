@@ -1,0 +1,8 @@
+Error: cannot open powerloss file OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph106_loss.txt
+Graph 106: 64 tasks on a 8x8 mesh (64 cores)
+Graph 106: 64 task slots, 8x8 mesh, 2016 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

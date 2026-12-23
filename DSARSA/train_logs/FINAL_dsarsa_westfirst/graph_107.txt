@@ -1,0 +1,8 @@
+Error: cannot open powerloss file OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph107_loss.txt
+Graph 107: 64 tasks on a 8x8 mesh (64 cores)
+Graph 107: 64 task slots, 8x8 mesh, 2016 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+
+real	0m0.001s
+user	0m0.000s
+sys	0m0.001s

@@ -1,0 +1,5 @@
+Error: App/Graph50.txt declares 81 tasks but has 6543 matrix values (expected 6561).
+
+real	0m0.001s
+user	0m0.001s
+sys	0m0.000s

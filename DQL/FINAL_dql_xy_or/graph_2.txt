@@ -1,0 +1,35 @@
+Graph 2: 12 tasks on a 4x3 mesh (12 cores)
+Graph 2: 12 task slots, 4x3 mesh, 13 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-OR
+Power loss file : OpticalData_Routing/Graphs-XY-OR/powerloss/appGraph2_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph2_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-OR/crosstalk/appGraph2_crosstalk.txt
+Start   0 | DQL PL   -3.6940 | Greedy PL   -5.2380
+Start   1 | DQL PL   -4.3930 | Greedy PL   -5.3830
+Start   2 | DQL PL   -3.6940 | Greedy PL   -4.5380
+Start   3 | DQL PL   -3.6940 | Greedy PL   -5.3830
+Start   4 | DQL PL   -3.5490 | Greedy PL   -4.3930
+Start   5 | DQL PL   -5.2380 | Greedy PL   -5.2380
+Start   6 | DQL PL   -3.6940 | Greedy PL   -3.6940
+Start   7 | DQL PL   -3.6940 | Greedy PL   -4.5380
+Start   8 | DQL PL   -4.3930 | Greedy PL   -4.3930
+Start   9 | DQL PL   -3.9940 | Greedy PL   -3.9940
+Start  10 | DQL PL   -3.6940 | Greedy PL   -4.3930
+Start  11 | DQL PL   -4.5380 | Greedy PL   -4.5380
+Best Deep Q-learning construction (before any refinement): -3.5490 dB
+Best before perturbation search: -2.8490 dB (from Deep Q-learning)
+Result saved to results/result_ploss_dql_OpticalData_Routing_Graphs-XY-OR_Graph2_infer.txt
+
+Optimization Complete (Deep Q-learning, inference, best from Deep Q-learning).
+Best Worst-Case Power Loss: -2.8490 dB
+SNR at this Power Loss: 8.3674 dB
+
+Mapping: 
+[   0] [   1] [   5] 
+[   7] [  11] [   8] 
+[   4] [   6] [  10] 
+[   9] [   3] [   2] 
+
+real	0m0.010s
+user	0m0.010s
+sys	0m0.000s

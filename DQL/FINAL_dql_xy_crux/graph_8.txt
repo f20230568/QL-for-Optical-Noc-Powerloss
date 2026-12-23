@@ -1,0 +1,39 @@
+Graph 8: 16 tasks on a 4x4 mesh (16 cores)
+Graph 8: 16 task slots, 4x4 mesh, 20 edges | agent: Deep Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph8_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph8_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph8_crosstalk.txt
+Start   0 | DQL PL   -3.9080 | Greedy PL   -2.4440
+Start   1 | DQL PL   -3.2330 | Greedy PL   -2.7140
+Start   2 | DQL PL   -2.7140 | Greedy PL   -3.6630
+Start   3 | DQL PL   -3.0690 | Greedy PL   -3.0690
+Start   4 | DQL PL   -3.6630 | Greedy PL   -3.9080
+Start   5 | DQL PL   -2.7140 | Greedy PL   -2.7140
+Start   6 | DQL PL   -3.0690 | Greedy PL   -3.0690
+Start   7 | DQL PL   -3.0690 | Greedy PL   -3.2330
+Start   8 | DQL PL   -2.7140 | Greedy PL   -3.0690
+Start   9 | DQL PL   -2.7140 | Greedy PL   -2.9540
+Start  10 | DQL PL   -3.0690 | Greedy PL   -3.9080
+Start  11 | DQL PL   -3.0690 | Greedy PL   -3.0690
+Start  12 | DQL PL   -2.7140 | Greedy PL   -2.4440
+Start  13 | DQL PL   -2.8790 | Greedy PL   -2.4440
+Start  14 | DQL PL   -2.4440 | Greedy PL   -3.9080
+Start  15 | DQL PL   -2.3590 | Greedy PL   -2.9540
+Best Deep Q-learning construction (before any refinement): -2.3590 dB
+Best before perturbation search: -2.0840 dB (from greedy)
+Result saved to results/result_ploss_dql_OpticalData_Routing_Graphs-XY-Crux_Graph8_infer.txt
+
+Optimization Complete (Deep Q-learning, inference, best from greedy + perturbation search).
+Best Worst-Case Power Loss: -1.8690 dB
+SNR at this Power Loss: 11.7385 dB
+
+Mapping: 
+[   6] [   5] [   2] [   1] 
+[   7] [   4] [   3] [  15] 
+[   8] [  11] [  10] [   0] 
+[   9] [  12] [  14] [  13] 
+
+real	0m0.027s
+user	0m0.027s
+sys	0m0.000s

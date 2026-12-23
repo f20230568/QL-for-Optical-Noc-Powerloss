@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-XY-OR
+Mode infer
+SelectedFrom Deep Q-learning + perturbation search
+WorstPowerLoss_dB -3.559000
+SNR_dB 3.416336
+Mapping (row-major, task per tile, -1 = empty)
+41	50	37	49	42	48	34	25	33
+55	62	67	14	7	27	61	21	46
+38	31	13	57	29	19	17	15	45
+60	70	59	65	10	23	12	63	18
+30	8	6	68	4	44	47	36	71
+35	16	22	69	64	26	56	40	58
+39	24	9	52	66	5	3	53	43
+2	11	32	1	0	28	20	54	51

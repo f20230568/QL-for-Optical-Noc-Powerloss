@@ -1,0 +1,14 @@
+DataDir OpticalData_Routing/Graphs-WestFirst
+Mode train
+SelectedFrom training
+WorstPowerLoss_dB -5.118000
+SNR_dB 2.005903
+Mapping (row-major, task per tile, -1 = empty)
+62	9	49	61	8	48	52	10
+63	46	0	50	17	2	12	53
+37	39	3	4	1	6	5	51
+40	21	11	13	7	60	24	59
+38	18	19	23	14	42	45	16
+20	43	26	30	15	44	54	56
+47	41	28	25	33	27	57	58
+35	36	32	29	31	55	34	22

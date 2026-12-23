@@ -1,0 +1,93 @@
+Error: OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph110_valid.txt is missing 7902346 values.
+Warning: crosstalk data incomplete - reported SNR values are not reliable.
+Graph 110: 64 tasks on a 8x8 mesh (64 cores)
+Graph 110: 64 task slots, 8x8 mesh, 2016 edges | agent: Q-learning
+Optical data dir: OpticalData_Routing/Graphs-XY-Crux
+Power loss file : OpticalData_Routing/Graphs-XY-Crux/powerloss/appGraph110_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph110_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-XY-Crux/crosstalk/appGraph110_crosstalk.txt
+Start   0 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   1 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   2 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   3 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   4 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   5 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   6 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   7 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   8 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start   9 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  10 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  11 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  12 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  13 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  14 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  15 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  16 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  17 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  18 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  19 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  20 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  21 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  22 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  23 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  24 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  25 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  26 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  27 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  28 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  29 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  30 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  31 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  32 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  33 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  34 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  35 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  36 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  37 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  38 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  39 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  40 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  41 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  42 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  43 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  44 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  45 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  46 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  47 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  48 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  49 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  50 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  51 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  52 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  53 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  54 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  55 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  56 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  57 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  58 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  59 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  60 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  61 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  62 | QL PL   -4.6180 | Greedy PL   -4.6180
+Start  63 | QL PL   -4.6180 | Greedy PL   -4.6180
+Best Q-learning construction (before any refinement): -4.6180 dB
+Best before perturbation search: -4.6180 dB (from Q-learning)
+Result saved to results/result_ploss_ql_OpticalData_Routing_Graphs-XY-Crux_Graph110_infer.txt
+
+Optimization Complete (Q-learning, inference, best from Q-learning).
+Best Worst-Case Power Loss: -4.6180 dB
+SNR at this Power Loss: -14.3110 dB
+
+Mapping: 
+[  32] [  38] [   6] [  14] [  12] [   4] [  10] [  48] 
+[  20] [  58] [  41] [  24] [  22] [  29] [  35] [  33] 
+[  45] [  50] [  46] [  40] [   7] [  15] [   3] [   8] 
+[  53] [  54] [  36] [  17] [  42] [   1] [   5] [  25] 
+[   0] [  52] [  34] [  59] [  18] [  39] [  47] [  28] 
+[  63] [  60] [  55] [  51] [  56] [  30] [  16] [  31] 
+[  57] [  49] [  23] [  44] [  43] [  61] [  19] [   9] 
+[  62] [   2] [  21] [  13] [  37] [  27] [  26] [  11] 
+
+real	0m6.721s
+user	0m6.655s
+sys	0m0.064s

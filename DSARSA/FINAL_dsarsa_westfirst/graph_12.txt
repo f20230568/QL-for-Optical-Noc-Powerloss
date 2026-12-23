@@ -1,0 +1,47 @@
+Graph 12: 24 tasks on a 4x6 mesh (24 cores)
+Graph 12: 24 task slots, 4x6 mesh, 21 edges | agent: Deep SARSA
+Optical data dir: OpticalData_Routing/Graphs-WestFirst
+Power loss file : OpticalData_Routing/Graphs-WestFirst/powerloss/appGraph12_loss.txt
+Valid-comm file : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph12_valid.txt
+Crosstalk file  : OpticalData_Routing/Graphs-WestFirst/crosstalk/appGraph12_crosstalk.txt
+Start   0 | DSARSA PL   -3.8450 | Greedy PL   -4.2080
+Start   1 | DSARSA PL   -6.2680 | Greedy PL   -4.2080
+Start   2 | DSARSA PL   -1.7850 | Greedy PL   -7.0750
+Start   3 | DSARSA PL   -2.3650 | Greedy PL   -4.7880
+Start   4 | DSARSA PL   -4.7880 | Greedy PL   -5.0150
+Start   5 | DSARSA PL   -4.2080 | Greedy PL   -4.7880
+Start   6 | DSARSA PL   -5.4600 | Greedy PL   -4.6530
+Start   7 | DSARSA PL   -3.9800 | Greedy PL   -4.7880
+Start   8 | DSARSA PL   -4.2080 | Greedy PL   -5.8230
+Start   9 | DSARSA PL   -3.4000 | Greedy PL   -3.9800
+Start  10 | DSARSA PL   -3.0530 | Greedy PL   -2.5930
+Start  11 | DSARSA PL   -3.0530 | Greedy PL   -3.1730
+Start  12 | DSARSA PL   -3.1730 | Greedy PL   -3.0530
+Start  13 | DSARSA PL   -3.9800 | Greedy PL   -3.0530
+Start  14 | DSARSA PL   -3.1730 | Greedy PL   -5.0150
+Start  15 | DSARSA PL   -5.0150 | Greedy PL   -6.2680
+Start  16 | DSARSA PL   -5.0150 | Greedy PL   -4.7880
+Start  17 | DSARSA PL   -4.2080 | Greedy PL   -4.2080
+Start  18 | DSARSA PL   -6.2680 | Greedy PL   -4.6530
+Start  19 | DSARSA PL   -3.4000 | Greedy PL   -4.6530
+Start  20 | DSARSA PL   -4.2080 | Greedy PL   -4.7880
+Start  21 | DSARSA PL   -4.2080 | Greedy PL   -4.6530
+Start  22 | DSARSA PL   -3.0530 | Greedy PL   -5.4600
+Start  23 | DSARSA PL   -4.2080 | Greedy PL   -3.1730
+Best Deep SARSA construction (before any refinement): -1.7850 dB
+Best before perturbation search: -1.7850 dB (from greedy)
+Result saved to results/result_ploss_dsarsa_OpticalData_Routing_Graphs-WestFirst_Graph12_infer.txt
+
+Optimization Complete (Deep SARSA, inference, best from greedy).
+Best Worst-Case Power Loss: -1.7850 dB
+SNR at this Power Loss: 18.9133 dB
+
+Mapping: 
+[  16] [  17] [  18] [   3] [   2] [   6] 
+[  15] [  10] [   5] [   4] [   1] [   7] 
+[  14] [  11] [  20] [  21] [   0] [   8] 
+[  13] [  12] [  19] [  22] [  23] [   9] 
+
+real	0m0.118s
+user	0m0.118s
+sys	0m0.000s
